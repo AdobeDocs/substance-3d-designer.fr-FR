@@ -42,7 +42,7 @@ Collection de termes et définitions pertinents pour l’utilisation de Designer
 </td>
 <td width="50%" style="border: 0;" valign="top">
 
-[![Guide PBR](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![Guide PBR](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/fr/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 Familiarisez-vous avec le rendu physique (PBR) et apprenez à appliquer ses principes lors de la création de matériaux.
 
