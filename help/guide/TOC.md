@@ -3,9 +3,9 @@ user-guide-title: Substance 3D Designer
 breadcrumb-title: Substance 3D Designer
 user-guide-description: Substance 3D Designer
 nudge: true
-source-git-commit: 4790fe9a3e4ad3a136dd903aac71df90bc792ef2
+source-git-commit: 3e030048b00779c5f22145a39924613d51747b83
 workflow-type: tm+mt
-source-wordcount: '1992'
+source-wordcount: '1993'
 ht-degree: 22%
 ---
 
@@ -16,6 +16,7 @@ ht-degree: 22%
   + [Centre d’apprentissage](/help/learning-tutorials/learning-hub.md)
   + [Prise en main](/help/learning-tutorials/getting-started/getting-started.md)
   + Essentials{#essentials}
+    + [Essentials](/help/learning-tutorials/essentials/essentials.md)
     + Concepts clés{#key-concepts}
       + [Concepts clés du graphe Substance](/help/learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
     + Bonnes pratiques{#best-practices}
