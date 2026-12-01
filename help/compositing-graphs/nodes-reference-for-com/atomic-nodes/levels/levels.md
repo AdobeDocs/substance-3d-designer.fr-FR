@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/levels.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/levels.html"
 breadcrumb-title: ""
 description: Utilisez le nœud Niveaux pour régler la luminosité, le contraste et la gamme de tons des textures de correction et d’amélioration des couleurs.
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Niveaux
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '552'
 ht-degree: 3%
@@ -22,7 +23,7 @@ ht-degree: 3%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Noeud atomique : Levels](levels.resources/comp_levels_1.png "Noeud atomique : Levels"){width="100%"}
+![Noeud atomique : Levels](../atomic-nodes.resources/comp_levels.png "Noeud atomique : Levels"){width="200px"}
 
 <b>Entrée :</b> Noeuds atomiques
 

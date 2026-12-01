@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/uniform-color.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/uniform-color.html"
 breadcrumb-title: ""
 description: Utilisez le nœud Couleur uniforme pour générer des textures de couleur uniforme afin de créer des remplissages de couleur unie et des calques de base.
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Couleur uniforme
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '179'
 ht-degree: 7%
@@ -22,7 +23,7 @@ ht-degree: 7%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Noeud atomique : Couleur uniforme](uniform-color.resources/comp_uniform_1.png "Noeud atomique : Couleur uniforme"){width="100%"}
+![Noeud atomique : Couleur uniforme](../atomic-nodes.resources/comp_uniform.png "Noeud atomique : Couleur uniforme"){width="200px"}
 
 <b>Entrée :</b> Noeuds atomiques
 

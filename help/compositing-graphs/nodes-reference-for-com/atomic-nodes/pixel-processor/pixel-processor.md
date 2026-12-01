@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
 breadcrumb-title: ""
 description: Utilisez le nœud Processeur de pixels pour traiter des pixels individuels à l’aide d’expressions personnalisées pour une manipulation avancée des textures.
 helpx_creative_field: ""
@@ -10,9 +10,10 @@ helpx_tags: ""
 title: Processeur de pixels
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '359'
 ht-degree: 1%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Noeud atomique : Processeur de pixels](pixel-processor.resources/comp_pixelprocessor_1.png "Noeud atomique : Processeur de pixels"){width="100%"}
+![Noeud atomique : Processeur de pixels](../atomic-nodes.resources/comp_pixelprocessor.png "Noeud atomique : Processeur de pixels"){width="200px"}
 
 <b>Entrée :</b> Noeuds atomiques
 
@@ -51,18 +52,16 @@ Comme pour [FX-Map](../../../../function-graphs/fxmaps/fxmaps.md), il nécessite
 
 Le Processeur de pixels est similaire au [Processeur de valeurs](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md), qui s&#39;exécute sur des valeurs uniques et peut fournir une optimisation agréable par rapport au Processeur de pixels.
 
-Pour toute personne habituée à créer des fonctions [shader](../../../../glossary/glossary.md) dans des éditeurs basés sur les nœuds, le Processeur de pixels doit offrir un environnement familier.
-
+Pour toute personne habituée à créer des fonctions [shader](../../../../learning-tutorials/essentials/glossary/glossary.md#s) dans des éditeurs basés sur les nœuds, le Processeur de pixels doit offrir un environnement familier.
 
 >[!TIP]
 >
-> Un fichier de projet annoté démontrant les utilisations simples du nœud de Processeur de pixels est disponible dans la section [Exemples de graphes de Substance](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) de cette documentation.
+> Consultez la section [Exemples de projets](#sample-projects) ci-dessous pour prendre en main les Processeurs de pixels et les [graphes de fonction de Substance](../../../../function-graphs/the-function-graph/the-function-graph.md).
+> Travailler avec ce type de graphe et effectuer des opérations mathématiques est obligatoire pour obtenir n&#39;importe quoi de ce nœud.
+>
+> Le nœud [Processeur de valeurs](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) est également un bon point de départ pour en savoir plus sur .
 > 
-> Le nœud [Processeur de valeurs](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) est un bon point de départ pour découvrir les [graphes de fonction de Substance](../../../../function-graphs/the-function-graph/the-function-graph.md).
-> 
-> Considérez également que travailler avec ce type de graphe et effectuer des opérations mathématiques est obligatoire pour obtenir quoi que ce soit de ce nœud.
-> 
-> Nous vous recommandons également de vous familiariser avec le concept des [UV](../../../../glossary/glossary.md), de l&#39;[échantillonnage de textures](../../../../glossary/glossary.md) et des vecteurs.
+> Nous vous recommandons également de vous familiariser avec le concept des [UV](../../../../learning-tutorials/essentials/glossary/glossary.md#u), de l&#39;[échantillonnage de textures](../../../../learning-tutorials/essentials/glossary/glossary.md#t) et des vecteurs.
 
 
 ## Paramètres
@@ -70,7 +69,7 @@ Pour toute personne habituée à créer des fonctions [shader](../../../../gloss
 |  |  |
 | --- | --- |
 | <b>Mode colorimétrique</b> *Booléen* | Permet de basculer entre une image en niveaux de gris et une image en couleur. |
-| <b>Par fonction de pixel</b> *Flottant/Flottant 4* | [graphe de fonction de Substance](../../../../function-graphs/the-function-graph/the-function-graph.md) évalué par pixel dans l&#39;image de sortie.   Utilisez le nœud [Get Flottant 2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) défini sur la variable <b>$pos</b> pour accéder à la position [normalisée](../../../../glossary/glossary.md) du pixel actif. |
+| <b>Par fonction de pixel</b> *Flottant/Flottant 4* | [graphe de fonction de Substance](../../../../function-graphs/the-function-graph/the-function-graph.md) évalué par pixel dans l&#39;image de sortie.   Utilisez le nœud [Get Flottant 2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) défini sur la variable <b>$pos</b> pour accéder à la position [normalisée](../../../../learning-tutorials/essentials/glossary/glossary.md#n) du pixel actif. |
 
 ## Connecteurs d’entrée
 
@@ -82,3 +81,13 @@ Pour toute personne habituée à créer des fonctions [shader](../../../../gloss
 ## Exemples
 
 *Bientôt disponible.*
+
+
+## Exemples de projets
+
+<table style="border: 0">
+{{sample-pixel-processor}}
+{{sample-pixel-processor-convolution}}
+{{sample-pixel-processor-loop}}
+{{sample-features-in-sbs-graphes}}
+</table>

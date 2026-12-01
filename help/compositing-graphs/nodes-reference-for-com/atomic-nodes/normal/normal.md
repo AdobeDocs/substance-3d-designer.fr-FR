@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/normal.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/normal.html"
 breadcrumb-title: ""
 description: Utilisez le nœud Normal pour traiter et manipuler les textures de map normal afin de contrôler les détails de la surface et l'éclairage.
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Normale
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '220'
 ht-degree: 7%
@@ -22,7 +23,7 @@ ht-degree: 7%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Noeud atomique : Normal](normal.resources/comp_normal_1.png "Noeud atomique : Normal"){width="100%"}
+![Noeud atomique : Normal](../atomic-nodes.resources/comp_normal.png "Noeud atomique : Normal"){width="200px"}
 
 <b>Entrée :</b> Noeuds atomiques
 
