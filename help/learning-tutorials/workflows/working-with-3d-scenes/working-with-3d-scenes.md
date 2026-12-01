@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/working-with-3d-scenes.html"
+helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/working-with-3d-scenes.html"
 breadcrumb-title: ""
 description: Apprenez à importer, modifier et utiliser des scènes 3D dans Substance 3D Designer pour prévisualiser et tester vos matériaux.
 helpx_creative_field: ""
@@ -21,7 +21,7 @@ ht-degree: 0%
 
 ![Utilisation des scènes 3D](working-with-3d-scenes.resources/workingWith3DScenes.png "Utilisation des scènes 3D"){zoomable="yes"}
 
-Designer vous permet de charger des [scènes 3D](../../essentials/glossary/glossary.md#0-9) pour travailler sur des matériaux en contexte. Vous trouverez une liste des formats de fichiers pris en charge pour les scènes 3D [ici](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats).
+Designer vous permet de charger des [scènes 3D](../../essentials/glossary/glossary.md#0-9) pour travailler sur des matériaux en contexte. Vous trouverez une liste des formats de fichiers pris en charge pour les scènes 3D [ici](https://experienceleague.adobe.com/fr/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats).
 
 Travailler en contexte implique de [remplacer](overriding-scene-materials/overriding-scene-materials.md) l&#39;un des [matériaux](../../essentials/glossary/glossary.md#m) de la scène pour la remplacer par un matériau créé dans Designer.\
 Vous pouvez partir de zéro en utilisant l&#39;un des modèles de graphe de Substance disponibles dans Designer ou [extraire des valeurs et des textures](extracting-materials/extracting-materials.md) du matériau de Scène 3D comme point de départ.

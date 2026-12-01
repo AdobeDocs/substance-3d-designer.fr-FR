@@ -21,7 +21,7 @@ ht-degree: 0%
 
 Designer prend en charge l&#39;extraction du canevas et des calques des fichiers Adobe Photoshop (`.psd`) en [ressources bitmap](../../resources/bitmap-resource/bitmap-resource.md).
 
-Les [calques](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) sont le composant individuel d’une illustration dans un fichier Photoshop. Chaque calque est extrait dans une ressource bitmap distincte.
+Les [calques](https://helpx.adobe.com/fr/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) sont le composant individuel d’une illustration dans un fichier Photoshop. Chaque calque est extrait dans une ressource bitmap distincte.
 
 </td>
 </tr>

@@ -21,7 +21,7 @@ ht-degree: 0%
 
 Designer prend en charge l&#39;extraction des plans de travail des fichiers Adobe Illustrator (`.ai`) dans [ressources bitmap](../../resources/bitmap-resource/bitmap-resource.md).
 
-Les [plans de travail](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) sont les zones de travail individuelles d’un fichier Illustrator. Chaque plan de travail est extrait dans une ressource bitmap distincte.
+Les [plans de travail](https://helpx.adobe.com/fr/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) sont les zones de travail individuelles d’un fichier Illustrator. Chaque plan de travail est extrait dans une ressource bitmap distincte.
 
 </td>
 </tr>
