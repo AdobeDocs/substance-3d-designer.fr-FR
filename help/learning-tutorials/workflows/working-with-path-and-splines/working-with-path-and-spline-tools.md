@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: Apprenez à utiliser des tracés et des outils spline pour créer des motifs procéduraux et des formes organiques dans vos graphes.
 helpx_creative_field: ""
@@ -11,7 +11,7 @@ title: Utilisation des Outils spline de tracé
 user-guide-description: ""
 user-guide-title: ""
 hold: true
-source-git-commit: f9d18a20cc884fa5d010504bbd081d0f89c9f268
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -85,7 +85,7 @@ Les tracés et les outils spline nécessitent des calculs intensifs, à tel poin
 
 Vous remarquerez une amélioration significative des performances lorsque vous modifierez l’un de ces deux paramètres sur l’état recommandé.
 
-![Outils de tracé dans la bibliothèque](working-with-path-and-spline-tools.resources/PathsTools.jpg "Outils de tracé dans la bibliothèque")
+![Outils de tracé dans la bibliothèque](working-with-path-and-spline-tools.resources/PathsTools.jpg "Outils de tracé dans la bibliothèque"){align="center" width="80%" zoomable="yes"}
 
 ## Outils Path
 
@@ -96,7 +96,7 @@ Le [polygone des tracés](../../../compositing-graphs/nodes-reference-for-com/no
 Vous pouvez également extraire des tracés d&#39;une image en niveaux de gris à l&#39;aide du nœud [Masquer sur les tracés](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md).\
 Il s&#39;agit actuellement de la seule façon de produire des formes complexes. Elle vous permet d&#39;exploiter l&#39;ensemble de la bibliothèque de [nœuds de graphe de Substance](../../../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md) pour produire les formes qui seront converties en tracés.
 
-![Nœuds de génération de tracés](working-with-path-and-spline-tools.resources/paths_generation.png "Nœuds de génération de tracés"){width="600px"}
+![Nœuds de génération de tracés](working-with-path-and-spline-tools.resources/paths_generation.png "Nœuds de génération de tracés"){align="center" width="80%" zoomable="yes"}
 
 ### Modification des tracés
 
@@ -136,7 +136,7 @@ Une combinaison très utile pour exploiter l&#39;ensemble d&#39;outils de spline
 
 <b>Masquer > Masquer sur tracés > Tracés sur spline</b>
 
-![Tracés vers spline](working-with-path-and-spline-tools.resources/paths_to_spline.png "Tracés vers spline")
+![Tracés vers spline](working-with-path-and-spline-tools.resources/paths_to_spline.png "Tracés vers spline"){align="center" width="80%" zoomable="yes"}
 
 ### Spécifications de format de chemin d’accès
 
@@ -145,7 +145,7 @@ Ce codage suit une spécification décrite dans la page [Spécifications de form
 
 Vous pouvez utiliser cette spécification pour produire vos propres nœuds en utilisant ce format et tirer le meilleur parti des nœuds du [processeur de Vertex Paths](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md).
 
-![Outils spline dans la bibliothèque](working-with-path-and-spline-tools.resources/SplineTools.jpg "Outils spline dans la bibliothèque")
+![Outils spline dans la bibliothèque](working-with-path-and-spline-tools.resources/SplineTools.jpg "Outils spline dans la bibliothèque"){align="center" width="80%" zoomable="yes"}
 
 ## Outils Spline
 
@@ -184,7 +184,7 @@ Par conséquent, il est très important de tenir compte de l&#39;ordre dans lequ
 
 Cela a un impact sur les nœuds qui doivent combiner des splines, tels que [Spline Bridge (List)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md), [Spline Bridge Mapper](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md) et [Spline Merge List](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-merge-list/spline-merge-list.md).
 
-![Ajout de splines avec des modes de création de liens](working-with-path-and-spline-tools.resources/splines_link_modes.gif "Ajout de splines avec des modes de création de liens")
+![Ajout de splines avec des modes de création de liens](working-with-path-and-spline-tools.resources/splines_link_modes.gif "Ajout de splines avec des modes de création de liens"){align="center" width="80%" zoomable="yes"}
 
 ### Entrées et sorties splines
 
@@ -211,7 +211,7 @@ Cet aperçu peut être modifié dans les paramètres du nœud, à l&#39;aide des
 </td>
 <td style="border: 0;" valign="top">
 
-![Aperçu de la sortie sur le nœud spline](working-with-path-and-spline-tools.resources/spline_preview_output.png "Aperçu de la sortie sur le nœud spline")
+![Aperçu de la sortie sur le nœud spline](working-with-path-and-spline-tools.resources/spline_preview_output.png "Aperçu de la sortie sur le nœud spline"){zoomable="yes"}
 
 </td>
 </tr>
@@ -219,7 +219,7 @@ Cet aperçu peut être modifié dans les paramètres du nœud, à l&#39;aide des
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 ### Rendu sous forme de segments
 
@@ -228,7 +228,7 @@ Les splines sont des courbes sans résolution inhérente, ce qui signifie qu&#39
 Pour dessiner une spline en pixels, l&#39;outil les simplifie en lignes ou en segments dessinés le long de la trajectoire des splines.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![Spline rendue en tant que segments](working-with-path-and-spline-tools.resources/Spline_Segments.jpg "Spline rendue en tant que segments")
 

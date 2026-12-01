@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/home.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/home.html"
 breadcrumb-title: ""
 description: Apprenez à utiliser Substance 3D Designer pour créer des matériaux, des textures et des ressources 3D procéduraux à l’aide de workflows basés sur les nœuds.
 helpx_creative_field: ""
@@ -11,24 +11,24 @@ title: Guide de l’utilisateur de Substance 3D Designer
 user-guide-description: ""
 user-guide-title: ""
 hold: true
-source-git-commit: 2932a9f9faa178cfeb1391fcf6701568c87d1302
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
-source-wordcount: '345'
-ht-degree: 49%
+source-wordcount: '267'
+ht-degree: 37%
 ---
 
 # Guide de l’utilisateur de Substance 3D Designer
 
-![Fenêtre principale de Substance 3D Designer](home.resources/ds-main-window.png "Fenêtre principale de Substance 3D Designer")
+![Fenêtre principale de Substance 3D Designer](home.resources/ds-main-window.png "Fenêtre principale de Substance 3D Designer"){zoomable="yes"}
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="15%" style="border: 0;" valign="top">
+<td width="10%" style="border: 0;" valign="top">
 
 Icône ![Substance 3D Designer](../assets/icons/ds-icon.png)
 
 </td>
-<td width="85%" style="border: 0;" valign="top">
+<td width="90%" style="border: 0;" valign="top">
 
 [Substance 3D Designer](https://www.adobe.com/fr/products/substance3d-designer.html) est un logiciel de création de matériaux qui vous permet **de générer des textures** à partir de modèles et de bruits procéduraux à l&#39;aide d&#39;un **graphe de nœuds**. Il comprenait également des solutions puissantes pour visualiser les scènes 3D et les **textures de baking**.
 
@@ -36,13 +36,9 @@ Icône ![Substance 3D Designer](../assets/icons/ds-icon.png)
 </tr>
 </table>
 
-Un mot ou un concept de Designer vous échappe ? Accédez à notre [glossaire](../learning-tutorials/essentials/glossary/glossary.md) pour en savoir plus.
-
-Si vous avez une question à laquelle ce manuel ne répond pas, n’hésitez pas à la poser sur notre [forum d’assistance de la communauté](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer). Vous pouvez également télécharger notre [guide Rendu physique réaliste](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1) si vous souhaitez en savoir plus sur le PBR.
-
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![home-before-you-start-card.png](home.resources/home-before-you-start-card.png)](../before-you-start/before-you-start.md)
 
@@ -52,7 +48,7 @@ Si vous avez une question à laquelle ce manuel ne répond pas, n’hésitez pas
 * [Présentation du workflow](../before-you-start/workflow-overview/workflow-overview.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Centre d’apprentissage](home.resources/home-learning-hub-card.png)](../learning-tutorials/learning-hub.md)
 
@@ -69,13 +65,13 @@ Si vous avez une question à laquelle ce manuel ne répond pas, n’hésitez pas
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Interface](home.resources/home-interface-card.png)](../interface/interface.md)
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [Écran d’accueil](../interface/home-screen/home-screen.md)
 * [Organisation de l’espace de travail](../interface/customizing-your-wor/customizing-your-workspace.md)
@@ -85,7 +81,7 @@ Si vous avez une question à laquelle ce manuel ne répond pas, n’hésitez pas
 * [Vue du graphe](../interface/the-graph-view/the-graph-view.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [Bibliothèque](../interface/the-library/the-library.md)
 * [Propriétés](../interface/properties/properties.md)
@@ -99,13 +95,13 @@ Si vous avez une question à laquelle ce manuel ne répond pas, n’hésitez pas
 </table>
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![graphes de Substance](home.resources/home-substance-graphs-card.png)](../compositing-graphs/substance-compositing-graphs.md)
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [Concepts clés](../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
 * [Création d’un graphe](../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
@@ -115,7 +111,7 @@ Si vous avez une question à laquelle ce manuel ne répond pas, n’hésitez pas
 * [Taille de sortie](../compositing-graphs/output-size/output-size.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [Valeurs](../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md)
 * [Publication dans SBSAR](../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
@@ -134,7 +130,7 @@ Si vous avez une question à laquelle ce manuel ne répond pas, n’hésitez pas
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Ressources](home.resources/home-resources-card.png)](../resources/resources.md)
 
@@ -147,7 +143,7 @@ Si vous avez une question à laquelle ce manuel ne répond pas, n’hésitez pas
 * [Avertissements des dépendances](../resources/warnings-from-dep/warnings-from-dependencies.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Configuration du pipeline et du projet](home.resources/home-pipeline-project-config-card.png)](../pipeline-and-project-con/pipeline-and-project-configuration.md)
 
@@ -163,7 +159,7 @@ Si vous avez une question à laquelle ce manuel ne répond pas, n’hésitez pas
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Problèmes techniques](home.resources/home-technical-issues-card.png)](../technical-issues/technical-issues.md)
 
@@ -177,7 +173,7 @@ Si vous avez une question à laquelle ce manuel ne répond pas, n’hésitez pas
 * [Problèmes avec l’interface utilisateur](../technical-issues/user-interface-issues/user-interface-issues.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 ![Notre communauté](home.resources/home-our-community-card.png)
 
