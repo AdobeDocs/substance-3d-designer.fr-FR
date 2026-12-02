@@ -23,5 +23,5 @@ Nous recommandons aux nouveaux utilisateurs de suivre notre [série de tutoriels
 ## Fichiers de projet
 
 <table style="border: 0">
-{{sample-orange-fabric}}
+{{sample-ornate-fabric}}
 </table>
