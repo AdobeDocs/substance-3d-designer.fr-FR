@@ -89,6 +89,6 @@ Gardez à l&#39;esprit que, contrairement à d&#39;autres nœuds, la majorité d
 ## Exemples de projets
 
 <table style="border: 0">
-{{sample-fx-maps-grille}}
-{{sample-fx-maps-bruit}}
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
 </table>
