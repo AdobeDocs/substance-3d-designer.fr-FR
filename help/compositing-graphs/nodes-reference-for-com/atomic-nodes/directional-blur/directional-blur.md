@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Flou directionnel
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '200'
 ht-degree: 8%
@@ -22,7 +23,7 @@ ht-degree: 8%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Noeud atomique : Flou directionnel](directional-blur.resources/comp_dirmotionblur_1.png "Noeud atomique : Flou directionnel"){width="100%"}
+![Noeud atomique : Flou directionnel](../atomic-nodes.resources/comp_dirmotionblur.png "Noeud atomique : Flou directionnel"){width="200px"}
 
 <b>Entrée :</b> Noeuds atomiques
 
@@ -83,7 +84,7 @@ Les images ci-dessous montrent le flou directionnel et le flou [anisotrope](../.
 
 |  |  |
 | --- | --- |
-| <b>Entrée</b> *Niveaux de gris/Couleur* [PRIMAIRE](../../../../glossary/glossary.md) | Image à traiter. |
+| <b>Entrée</b> *Niveaux de gris/Couleur* [PRIMAIRE](../../../../learning-tutorials/essentials/glossary/glossary.md#p) | Image à traiter. |
 
 
 ## Exemples

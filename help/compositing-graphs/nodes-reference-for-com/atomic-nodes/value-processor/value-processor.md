@@ -10,9 +10,10 @@ helpx_tags: ""
 title: Processeur de valeurs
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '156'
+source-wordcount: '170'
 ht-degree: 3%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 3%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Noeud atomique : Processeur de valeurs](value-processor.resources/comp_valueprocessor_1.png "Noeud atomique : Processeur de valeurs"){width="100%"}
+![Noeud atomique : Processeur de valeurs](../atomic-nodes.resources/comp_valueprocessor.png "Noeud atomique : Processeur de valeurs"){width="200px"}
 
 <b>Entrée :</b> Noeuds atomiques
 
@@ -49,8 +50,9 @@ Elle est comparable à un [Processeur de pixels](../../../../compositing-graphs/
 >[!TIP]
 >
 > Ce nœud est un bon point de départ pour découvrir les [graphes de fonction de Substance](../../../../function-graphs/the-function-graph/the-function-graph.md).
-> 
 > Considérez également que travailler avec ce type de graphe et effectuer des opérations mathématiques est obligatoire pour obtenir quoi que ce soit de ce nœud.
+> 
+> La page de nœuds [Processeur de pixels](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) fournit des exemples de projets utiles pour travailler avec des graphes de fonctions.
 
 
 ## Paramètres

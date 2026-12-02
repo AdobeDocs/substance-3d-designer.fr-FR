@@ -10,10 +10,11 @@ helpx_tags: ""
 title: Nœuds atomiques
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '353'
-ht-degree: 12%
+ht-degree: 13%
 ---
 
 # Nœuds atomiques
@@ -22,11 +23,11 @@ Les noeuds atomiques sont les éléments de base des graphes de Substance.
 
 Tous les autres nœuds de graphe de Substance de la [bibliothèque](../../../interface/the-library/the-library.md) sont construits à partir de noeuds atomiques, si vous les décomposez en fonction de leur niveau le plus bas.
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Noeud atomique : Bitmap](atomic-nodes.resources/comp_bitmap_1.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
+[![Noeud atomique : Bitmap](atomic-nodes.resources/comp_bitmap.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
 
 [Bitmap](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
 
@@ -62,7 +63,7 @@ Tous les autres nœuds de graphe de Substance de la [bibliothèque](../../../int
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -102,7 +103,7 @@ Tous les autres nœuds de graphe de Substance de la [bibliothèque](../../../int
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -142,7 +143,7 @@ Tous les autres nœuds de graphe de Substance de la [bibliothèque](../../../int
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -182,7 +183,7 @@ Tous les autres nœuds de graphe de Substance de la [bibliothèque](../../../int
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -193,7 +194,7 @@ Tous les autres nœuds de graphe de Substance de la [bibliothèque](../../../int
 </td>
 <td style="border: 0;" valign="top">
 
-[![Noeud atomique : Permutation de canaux](atomic-nodes.resources/comp_shuffle_1.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
+[![Noeud atomique : Permutation de canaux](atomic-nodes.resources/comp_shuffle.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
 
 [Permutation de canaux](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
 
@@ -222,7 +223,7 @@ Tous les autres nœuds de graphe de Substance de la [bibliothèque](../../../int
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -247,12 +248,8 @@ Tous les autres nœuds de graphe de Substance de la [bibliothèque](../../../int
 </td>
 <td style="border: 0;" valign="top">
 
-
-
 </td>
 <td style="border: 0;" valign="top">
-
-
 
 </td>
 </tr>
@@ -262,28 +259,28 @@ Tous les autres nœuds de graphe de Substance de la [bibliothèque](../../../int
 
 Il existe plusieurs façons de créer des noeuds atomiques dans des graphes de Substance :
 
-### <b>La palette de noeuds</b>
+### La palette de noeuds
 
-![](atomic-nodes.resources/atomic-bar.png)
+![](atomic-nodes.resources/node-palette.png)
 
 La palette de noeuds se trouve dans la [barre d&#39;outils de Vue du graphe](../../../interface/the-graph-view/the-graph-view.md) et permet d&#39;accéder facilement aux noeuds atomiques : cliquez simplement sur un nœud ou faites-le glisser dans le graphe.
 
 La palette est basculée à l&#39;aide de ce bouton : ![](atomic-nodes.resources/node-palette-toggle.png)
 
-### <b>Menu du nœud</b>
+### Le menu Nœud
 
 Appuyez sur *Barre d&#39;espace* ou sur *Onglet* dans la Vue du graphe pour afficher une liste de nœuds pouvant être recherchée et répertorie tous les noeuds atomiques par défaut.
 
 Le champ de recherche vous permet de parcourir [tous les autres nœuds de la bibliothèque](../../../compositing-graphs/nodes-reference-for-com/node-library/node-library.md), y compris [votre propre contenu](../../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) (si ajouté).
 
-### <b>Menu contextuel par graphe</b>
+### Le menu contextuel du graphe
 
 Cliquez avec le bouton droit de la souris dans le graphe et accédez au sous-menu Ajouter un nœud pour accéder à une liste de noeuds atomiques.
 
-### <b>Bibliothèque</b>
+### La bibliothèque
 
 La catégorie Noeuds atomiques de la [bibliothèque](../../../interface/the-library/the-library.md) héberge tous les noeuds atomiques. Ils peuvent être glissés et déposés dans un graphe de Substance.
 
-### <b>Raccourcis clavier</b>
+### Raccourcis clavier
 
 Vous pouvez définir [vos propres raccourcis clavier](../../../interface/preferences-window/preferences-window.md) pour créer instantanément n&#39;importe quel nœud dans un graphe, y compris les noeuds atomiques.

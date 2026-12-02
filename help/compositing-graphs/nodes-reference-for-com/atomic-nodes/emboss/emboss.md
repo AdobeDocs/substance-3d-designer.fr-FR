@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Estampage
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '258'
 ht-degree: 9%
@@ -22,7 +23,7 @@ ht-degree: 9%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Noeud atomique : Embossage](emboss.resources/comp_emboss_1.png "Noeud atomique : Embossage"){width="100%"}
+![Noeud atomique : Embossage](../atomic-nodes.resources/comp_emboss.png "Noeud atomique : Embossage"){width="200px"}
 
 <b>Entrée :</b> Noeuds atomiques
 

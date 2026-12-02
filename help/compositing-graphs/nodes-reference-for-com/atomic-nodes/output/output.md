@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Sortie
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '793'
 ht-degree: 0%
@@ -22,7 +23,7 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Noeud atomique : Sortie](output.resources/comp_output_1.png "Noeud atomique : Sortie"){width="100%"}
+![Noeud atomique : Sortie](../atomic-nodes.resources/comp_output.png "Noeud atomique : Sortie"){width="200px"}
 
 <b>Entrée :</b> Noeuds atomiques
 

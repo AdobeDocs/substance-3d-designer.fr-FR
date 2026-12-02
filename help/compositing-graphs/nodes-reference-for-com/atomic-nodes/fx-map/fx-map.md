@@ -10,9 +10,10 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '321'
+source-wordcount: '331'
 ht-degree: 1%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Noeud atomique : FX-Map](fx-map.resources/fxmap.png "Noeud atomique : FX-Map"){width="100%"}
+![Noeud atomique : FX-Map](../atomic-nodes.resources/comp_fxmaps.png "Noeud atomique : FX-Map"){width="200px"}
 
 <b>Entrée :</b> Noeuds atomiques
 
@@ -65,7 +66,7 @@ Gardez à l&#39;esprit que, contrairement à d&#39;autres nœuds, la majorité d
 | <b>Arrière-plan</b> *Flottant/Flottant 4* | Définit la couleur de départ de l’arrière-plan sur laquelle composer les résultats. |
 | <b>Zone de rendu</b> *Flottant4* | Permet de définir la plage de pixels de départ de chaque côté du FX-Map, ce qui produit un effet de étiré. |
 | <b>Zone de Répétition</b> *Flottant4* | Permet de décaler la distance de répétition du FX-Map. |
-| <b>Abattre à l&#39;extérieur</b> *Booléen* | Effectue une optimisation en [éliminant](../../../../glossary/glossary.md) les motifs qui se trouvent en dehors de la plage normale. |
+| <b>Abattre à l&#39;extérieur</b> *Booléen* | Effectue une optimisation en [éliminant](../../../../learning-tutorials/essentials/glossary/glossary.md#c) les motifs qui se trouvent en dehors de la plage normale. |
 | <b>Rugosité</b> *Flottant* | Fonctionne comme un multiplicateur de profondeur et d’opacité. Il applique un biais au processus de fusion FX-map. |
 | <b>Opacité globale</b> *Flottant* | Définit l’opacité globale de la sortie du mappage FX. |
 
@@ -84,3 +85,10 @@ Gardez à l&#39;esprit que, contrairement à d&#39;autres nœuds, la majorité d
 ## Exemples
 
 ![](fx-map.resources/image2015-9-10-17-28-32.png)
+
+## Exemples de projets
+
+<table style="border: 0">
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
+</table>
