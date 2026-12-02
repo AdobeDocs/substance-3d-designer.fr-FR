@@ -89,5 +89,5 @@ Pour toute personne habituée à créer des fonctions [shader](../../../../learn
 {{sample-pixel-processor}}
 {{sample-pixel-processor-convolution}}
 {{sample-pixel-processor-loop}}
-{{sample-features-in-sbs-graphes}}
+{{sample-functions-in-sbs-graphs}}
 </table>
