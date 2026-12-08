@@ -172,7 +172,7 @@ Pour dessiner une primitive, maintenez la touche LMB enfoncée n&#39;importe où
 
 ![Outil Stylet](vector-editing-tools.resources/2dview-vectorediting-pen.png "Outil Stylet"){zoomable="yes"}
 
-![](vector-editing-tools.resources/2dview-vectorediting-icon-pen.png) L&#39;outil **Stylet** (P) vous permet de dessiner une nouvelle forme personnalisée, en utilisant la couleur actuelle de *remplissage*. Deux modes sont disponibles : **Chemin** et ****.
+![](vector-editing-tools.resources/2dview-vectorediting-icon-pen.png) L&#39;outil **Stylet** (P) vous permet de dessiner une nouvelle forme personnalisée, en utilisant la couleur actuelle de *remplissage*. Deux modes sont disponibles : **Chemin** et **&#x200B;**.
 
 **CHEMIN**
 
@@ -188,7 +188,7 @@ La forme est dessinée vertex par . Les commandes suivantes sont disponibles :
 | **Fermer la forme sur le vertex suivant** | Maintenir la touche Ctrl enfoncée |
 | **Fermer la forme sur le vertex actuel** | Appuyez sur Entrée ou cliquez sur LMB sur le *premier vertex* de la forme active |
 
-****
+**&#x200B;**
 
 Permet de dessiner des formes directement en faisant glisser le stylet sur la zone de travail tout en maintenant la touche LMB enfoncée.
 
