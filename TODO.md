@@ -88,7 +88,7 @@ ht-degree: 0%
 - [X] Découvrez comment tester en direct des pages sans être visibles pour le public ni inclus dans les conditions d’utilisation :
   - Page : ajouter `hold: true` à la page de garde
   - Table des matières : ajouter la balise `{hide-from-toc}` aux éléments de la table des matières
-- [X] Explorer les options de filtrage pour la liste des échantillons : Microsite ? ([Exemple](https://experienceleague.adobe.com/en/tools/campaign-error-codes))
+- [X] Explorer les options de filtrage pour la liste des échantillons : Microsite ? ([Exemple](https://experienceleague.adobe.com/fr/tools/campaign-error-codes))
   - Évaluation de la disponibilité d’une bibliothèque intégrée à l’application
 - [ ] Exemple d&#39;élément de création automatique
   - [ ] Assimiler les métadonnées à partir d&#39;un fichier (JSON, YAML, ...) —> Utiliser les informations SBS (utiliser les attributs de graphe + métadonnées le cas échéant)

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-main-toolbar.html"
+helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/interface/the-main-toolbar.html"
 breadcrumb-title: ""
 description: Découvrez la barre d’outils principale de Substance 3D Designer pour accéder aux outils et commandes courants de votre workflow.
 helpx_creative_field: ""
@@ -112,8 +112,8 @@ La barre d’outils principale de Designer en haut de la fenêtre principale se 
 | **Se connecter/Se déconnecter** \* | Vous permet de vous connecter à/hors de votre compte Adobe. |
 | **Écran d’accueil** | Affiche la boîte de dialogue [Écran d&#39;accueil](../../interface/home-screen/home-screen.md). |
 | **Nouveautés** | Affiche un écran qui met en évidence les fonctionnalités ajoutées à la dernière version de Designer |
-| **Écran d&#39;accueil** \* | Affiche l&#39;écran a qui guide les nouveaux utilisateurs à travers l&#39;objectif de Designer et sa place dans l&#39;[écosystème Substance 3D](https://helpx.adobe.com/substance-3d.html) |
+| **Écran d&#39;accueil** \* | Affiche l&#39;écran a qui guide les nouveaux utilisateurs à travers l&#39;objectif de Designer et sa place dans l&#39;[écosystème Substance 3D](https://helpx.adobe.com/fr/substance-3d.html) |
 | **Partenaires** | Vous permet d’accéder aux avis de non-responsabilité et aux avis pour les intégrations tierces de nos partenaires dans Designer. |
 | **À propos de Substance 3D Designer** | Affiche des informations sur l’application et ses composants, telles que le numéro de version. |
 
-\* : ces options sont uniquement disponibles dans la version de Designer installée via [Adobe Creative Cloud pour poste de travail](https://creativecloud.adobe.com/en/apps/download/creative-cloud), qui nécessite un [abonnement Substance 3D](https://www.adobe.com/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar).
+\* : ces options sont uniquement disponibles dans la version de Designer installée via [Adobe Creative Cloud pour poste de travail](https://creativecloud.adobe.com/en/apps/download/creative-cloud), qui nécessite un [abonnement Substance 3D](https://www.adobe.com/fr/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar).

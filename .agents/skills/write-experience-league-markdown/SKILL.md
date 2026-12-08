@@ -1,7 +1,7 @@
 ---
 name: write-experience-league-markdown
 description: |
-  Règles de syntaxe, extensions personnalisées et pièges pour l’écriture de contenu Markdown publié sur Adobe Experience League. Utilisez cette compétence lors de la création ou de la modification d’une page sous help/ dans ce référentiel (ou tout autre référentiel de contenu Experience League) : en-têtes, liens, images, tableaux, blocs de notes/d’alertes, balises UICONTROL/DNL, incorporations vidéo, ancres et pièges de rendu connus. Source : https://experienceleague.adobe.com/en/docs/contributor/contributor-guide/writing-essentials/markdown
+  Règles de syntaxe, extensions personnalisées et pièges pour l’écriture de contenu Markdown publié sur Adobe Experience League. Utilisez cette compétence lors de la création ou de la modification d’une page sous help/ dans ce référentiel (ou tout autre référentiel de contenu Experience League) : en-têtes, liens, images, tableaux, blocs de notes/d’alertes, balises UICONTROL/DNL, incorporations vidéo, ancres et pièges de rendu connus. Source : https://experienceleague.adobe.com/fr/docs/contributor/contributor-guide/writing-essentials/markdown
 source-git-commit: e704973ca22166966ce2b9036f60f7770be4dbed
 workflow-type: tm+mt
 source-wordcount: '1265'

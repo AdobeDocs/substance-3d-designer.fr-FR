@@ -24,7 +24,7 @@ Les graphes de Substance sont dynamiques, car contrairement à un fichier bitmap
 
 Par exemple, il est possible de modifier directement la quantité de dust sur un objet, la couleur du maillot d’une équipe de football ou le motif d’un sol en pierre de taille. Votre imagination est pratiquement la seule limite.
 
-Un package peut être *publié* dans un **fichier d&#39;archive Substance 3D** (`*.sbsar`) compilé et autonome afin que le graphe qu&#39;il contient puisse ensuite être utilisé dans des applications externes pour lesquelles une [intégration de Substance de données](https://www.adobe.com/products/substance3d/plugins.html) existe.
+Un package peut être *publié* dans un **fichier d&#39;archive Substance 3D** (`*.sbsar`) compilé et autonome afin que le graphe qu&#39;il contient puisse ensuite être utilisé dans des applications externes pour lesquelles une [intégration de Substance de données](https://www.adobe.com/fr/products/substance3d/plugins.html) existe.
 
 Les graphes de Substance peuvent produire des textures **100 % procédurales**, ce qui se traduit par des fichiers d&#39;assemblage très légers.
 

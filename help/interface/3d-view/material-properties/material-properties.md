@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view/material-properties.html"
+helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/interface/3d-view/material-properties.html"
 breadcrumb-title: ""
 description: Configurez les propriétés du matériau dans la vue 3D pour prévisualiser et ajuster l’apparence de vos matériaux de Substance sur les objets 3D.
 helpx_creative_field: ""
@@ -205,7 +205,7 @@ jusqu’à la version 15.1.
 Designer est passé à OpenPBR en tant que nouveau modèle par défaut, mais ASM est toujours inclus et ses propriétés sont également partagées
 sur la pixellisation, le traceur de chemin GPU et les [rendus 3D](../3d-renderers/3d-renderers.md) OpenGL.
 
-Le modèle est documenté [ici](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material).
+Le modèle est documenté [ici](https://experienceleague.adobe.com/fr/docs/substance-3d/general-knowledge/asm/adobe-standard-material).
 
 <a name="usdpreviewsurface"></a>
 
