@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/substance-compositing-graphs/inheritance-in-substance-compositing-graphs.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/inheritance-in-substance-compositing-graphs.html"
 breadcrumb-title: ""
 description: Découvrez comment fonctionne l’héritage dans les graphes de composition de Substances pour créer des hiérarchies et des variations de graphes réutilisables.
 helpx_creative_field: ""
@@ -10,25 +10,21 @@ helpx_tags: ""
 title: Héritage dans les graphes Substance
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
-source-wordcount: '1681'
-ht-degree: 0%
+source-wordcount: '1668'
+ht-degree: 1%
 ---
 
 # Héritage dans les graphes Substance
 
 Cette page décrit l&#39;application de l&#39;héritage dans les [graphes de Substance](../../compositing-graphs/substance-compositing-graphs.md) dans [Substance 3D Designer](https://www.adobe.com/fr/products/substance3d-designer.html) et son impact sur la sortie du graphe.
 
-![Méthodes d’Héritage](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.jpg "Méthodes d’Héritage"){width="1400px"}
+![Méthodes d’Héritage](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.png "Méthodes d’Héritage"){zoomable="yes"}
 
 ## Vue d’ensemble
 
 Tous les nœuds d&#39;un graphe de Substance peuvent *hériter* de la valeur de certains paramètres d&#39;une source. Héritage signifie que la modification de la valeur dans la source *effectuera cette modification* sur tous les nœuds qui en héritent. C’est l’un des concepts fondamentaux qui sous-tendent la capacité de Substance 3D Designer à générer des ressources paramétriques.
-
->[!NOTE]
->
-> Un fichier de projet annoté démontrant l&#39;héritage est disponible dans la section [Exemples de graphes de Substance](../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) de cette documentation.
 
 ### méthodes d’Héritage
 
@@ -36,7 +32,7 @@ Tous les nœuds d&#39;un graphe de Substance peuvent *hériter* de la valeur de 
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Icône pour la méthode d&#39;héritage &#39;Absolu&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "Icône pour la méthode d&#39;héritage &#39;Absolu&#39;"){width="128px"}
+![Icône pour la méthode d&#39;héritage &#39;Absolu&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "Icône pour la méthode d&#39;héritage &#39;Absolu&#39;"){width="128"}
 
 <b>Absolu</b>
 
@@ -45,7 +41,7 @@ Aucun héritage, la valeur est définie *arbitrairement et localement* pour le p
 </td>
 <td style="border: 0;" valign="top">
 
-![Icône pour la méthode d’héritage « Relative à l’entrée »](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Icône pour la méthode d’héritage « Relative à l’entrée »"){width="128px"}
+![Icône pour la méthode d’héritage « Relative à l’entrée »](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Icône pour la méthode d’héritage « Relative à l’entrée »"){width="128"}
 
 <b>Relative à l&#39;entrée</b>
 
@@ -54,7 +50,7 @@ La valeur est héritée des données connectées à l&#39;*entrée principale* d
 </td>
 <td style="border: 0;" valign="top">
 
-![Icône pour la méthode d&#39;héritage « Relatif au parent »](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Icône pour la méthode d&#39;héritage « Relatif au parent »"){width="128px"}
+![Icône pour la méthode d&#39;héritage « Relatif au parent »](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Icône pour la méthode d&#39;héritage « Relatif au parent »"){width="128"}
 
 <b>Relatif au parent</b>
 
@@ -64,7 +60,7 @@ La valeur est héritée du *parent* du nœud ou du graphe
 </tr>
 </table>
 
-![démonstration des méthodes d&#39;Héritage](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "démonstration des méthodes d&#39;Héritage")
+![démonstration des méthodes d&#39;Héritage](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "démonstration des méthodes d&#39;Héritage"){zoomable="yes"}
 
 Les méthodes d&#39;Héritage sont appliquées pour les [paramètres de base](../../compositing-graphs/graph-parameters/graph-parameters.md) d&#39;un nœud, qui sont l&#39;ensemble de paramètres communs à tous les nœuds qui contrôlent les *aspects fondamentaux* de leur comportement. Ces paramètres sont les suivants :
 
@@ -128,7 +124,7 @@ Le parent d&#39;un graphe est le *contexte* dans lequel il existe :
 >[!WARNING]
 >
 > La parenté est *appliquée telle quelle* lors de la publication d’un pack dans des fichiers de ressources Substance 3D (SBSAR). Cela signifie que la définition de tout paramètre sur la méthode d&#39;héritage *Absolue* *verrouillera* ce paramètre à sa valeur actuelle dans la ressource publiée.\
-> Bien que cela soit souhaitable pour les nœuds [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) ou à des [fins d&#39;optimisation](../../best-practices/performance-optimization/performance-optimization-guidelines.md), par exemple, nous vous recommandons *vivement* d&#39;utiliser des méthodes d&#39;héritage *relatives à...* lorsque vous travaillez dans des graphes de Substance, à moins qu&#39;il n&#39;y ait un *objectif clair et délibéré* à faire autrement.
+> Bien que cela soit souhaitable pour les nœuds [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) ou à des [fins d&#39;optimisation](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md), par exemple, nous vous recommandons *vivement* d&#39;utiliser des méthodes d&#39;héritage *relatives à...* lorsque vous travaillez dans des graphes de Substance, à moins qu&#39;il n&#39;y ait un *objectif clair et délibéré* à faire autrement.
 
 ### MODIFICATION CONTEXTUELLE
 
@@ -144,7 +140,7 @@ Lorsqu&#39;un graphe a plusieurs entrées, chaque entrée peut hériter de ses d
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Icône pour la méthode d’héritage « Relative à l’entrée »](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Icône pour la méthode d’héritage « Relative à l’entrée »"){width="128px"}
+![Icône pour la méthode d’héritage « Relative à l’entrée »](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Icône pour la méthode d’héritage « Relative à l’entrée »"){width="128"}
 
 <b>Relative à l&#39;entrée</b>
 
@@ -153,7 +149,7 @@ L’entrée hérite de ses données d’entrée distinctes, quels que soient les
 </td>
 <td style="border: 0;" valign="top">
 
-![Icône pour la méthode d&#39;héritage « Relatif au parent »](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Icône pour la méthode d&#39;héritage « Relatif au parent »"){width="128px"}
+![Icône pour la méthode d&#39;héritage « Relatif au parent »](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Icône pour la méthode d&#39;héritage « Relatif au parent »"){width="128"}
 
 <b>Relatif au parent</b>
 
@@ -172,24 +168,26 @@ L&#39;entrée hérite du graphe et les données qu&#39;elle reçoit sont adapté
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![Couleur d&#39;entrée principale/Niveaux de gris](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="48px"}
-
-</td>
-<td style="border: 0;" valign="top">
-
-![Couleur d&#39;entrée principale](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="48px"}
+![Couleur d&#39;entrée principale/Niveaux de gris](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="64"}
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![Niveaux de gris d&#39;entrée principaux](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="48px"}
+![Couleur d&#39;entrée principale](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="64"}
 
+</td>
+<td width="25%" style="border: 0;" valign="top">
+
+![Niveaux de gris d&#39;entrée principaux](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="64"}
+
+</td>
+<td width="25%" style="border: 0;" valign="top">
 </td>
 </tr>
 </table>
@@ -197,9 +195,9 @@ L&#39;entrée hérite du graphe et les données qu&#39;elle reçoit sont adapté
 L&#39;une des entrées peut être définie comme **entrée principale** du graphe en cliquant sur **RMB** sur ce nœud [Entrée](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md) et en sélectionnant l&#39;option **Définir comme entrée principale** dans le menu contextuel.
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
-![Types de connecteurs d&#39;entrée](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.jpg "Types de connecteurs d&#39;entrée")
+![Types de connecteurs d&#39;entrée](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.png "Types de connecteurs d&#39;entrée"){zoomable="yes"}
 
 </td>
 </tr>
@@ -216,51 +214,43 @@ Les autres entrées qui sont définies sur *Relatif au parent* hériteront des m
 Voici quelques exemples couvrant différents cas d&#39;héritage, et l&#39;interaction des méthodes d&#39;héritage définies dans les acteurs suivants, de haut en bas :
 
 1. Application
-1. Graphe d’hôte
-1. Instancier dans le graphe hôte
-1. Sous-graphe, c’est-à-dire le graphe référencé par l’instancier
-1. Nœuds dans le sous-graphe
+2. Graphe d’hôte
+3. Instancier dans le graphe hôte
+4. Sous-graphe, c’est-à-dire le graphe référencé par l’instancier
+5. Nœuds dans le sous-graphe
 
 La *méthode d&#39;héritage* définie pour un acteur s&#39;affiche en orange juste au-dessus. Le *flux d&#39;héritage* vers sa source s&#39;affiche avec des lignes orange.
 
 Les lettres représentent *des ensembles distincts* de paramètres de base et devraient permettre de suivre les données héritées par chaque acteur.
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
++++ Exemple A
 
-**Exemple A**
+![Diagramme d&#39;Héritage A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "Diagramme d&#39;Héritage A"){zoomable="yes" align="center" width="60%"}
 
-![Diagramme d&#39;Héritage A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "Diagramme d&#39;Héritage A"){zoomable="yes"}
++++
 
-</td>
-<td style="border: 0;" valign="top">
++++ Exemple B
 
-**Exemple B**
+![Diagramme d&#39;Héritage B](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "Diagramme d&#39;Héritage B"){zoomable="yes" align="center" width="60%"}
 
-![Diagramme d&#39;Héritage B](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "Diagramme d&#39;Héritage B"){zoomable="yes"}
++++
 
-</td>
-</tr>
-</table>
++++ Exemple C
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
+![Diagramme d&#39;Héritage C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "Diagramme d&#39;Héritage C"){zoomable="yes" align="center" width="60%"}
 
-**Exemple C**
++++
 
-![Diagramme d&#39;Héritage C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "Diagramme d&#39;Héritage C"){zoomable="yes"}
++++ Exemple D
 
-</td>
-<td style="border: 0;" valign="top">
+![Diagramme d&#39;Héritage D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "Diagramme d&#39;Héritage D"){zoomable="yes" align="center" width="60%"}
 
-**Exemple D**
++++
 
-![Diagramme d&#39;Héritage D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "Diagramme d&#39;Héritage D"){zoomable="yes"}
+## Exemple de projet
 
-</td>
-</tr>
+<table style="border: 0">
+{{sample-héritage}}
 </table>
 
 ## Résolution des problèmes d’héritage
@@ -287,12 +277,12 @@ Vous pouvez maintenant remonter la chaîne des nœuds dans le graphe et recherch
 
 Si rien ne cloche et que le nœud est un instancier, vous devez aller plus loin et ouvrir le graphe référencé par cet instancier. Répétez le processus en commençant par les nœuds de sortie du graphe et en remontant.
 
-### UN EXEMPLE COURANT
+### Un exemple courant
 
 En particulier, le concept d&#39;*entrée principale* est facilement *négligé* et peut entraîner des problèmes d&#39;héritage.
 
 Le nœud [Fusion](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) est très sensible à cela, car il est utilisé très fréquemment. Son entrée <b>Arrière-plan</b> est son entrée principale.
 
-![héritage de la taille de sortie](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.jpg "héritage de la taille de sortie"){width="512px"}
+![héritage de la taille de sortie](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.png "héritage de la taille de sortie"){width="512px" zoomable="yes"}
 
 Vous devez veiller à l’ordre dans lequel vous fusionnez les deux entrées : l’entrée dont vous souhaitez conserver la résolution et la précision au bas du graphe doit être connectée à l’entrée Arrière-plan, si le mode de fusion dont vous avez besoin le permet. Si ce n&#39;est pas le cas, vous devrez peut-être modifier les paramètres de base du nœud de Fusion et leur méthode d&#39;héritage pour compenser.

@@ -3,16 +3,16 @@ user-guide-title: Substance 3D Designer
 breadcrumb-title: Substance 3D Designer
 user-guide-description: Substance 3D Designer
 nudge: true
-source-git-commit: 3e030048b00779c5f22145a39924613d51747b83
+source-git-commit: fe331e1b99159b82d9a0acfb1690e63576a54960
 workflow-type: tm+mt
-source-wordcount: '1993'
+source-wordcount: '1926'
 ht-degree: 22%
 ---
 
 # Substance 3D Designer {#using}
 
 + [Guide de l’utilisateur](/help/home/home.md)
-+ {hide-from-toc}Formation et tutoriels{#learning-tutorials}
++ Formation et tutoriels{#learning-tutorials}
   + [Centre d’apprentissage](/help/learning-tutorials/learning-hub.md)
   + [Prise en main](/help/learning-tutorials/getting-started/getting-started.md)
   + Essentials{#essentials}
@@ -35,8 +35,7 @@ ht-degree: 22%
       + [Exportation de scènes](/help/learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
     + [Utilisation des splines](/help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)
     + [Utilisation des Fonctions SDF](/help/learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
-+ [Glossaire](/help/glossary/glossary.md)
-+ {hide-from-toc}Avant de commencer{#before-you-start}
++ Avant de commencer{#before-you-start}
   + [Avant de commencer](/help/before-you-start/before-you-start.md)
   + [Activation et licences](/help/before-you-start/activation-and-licenses/activation-and-licenses.md)
   + [Configuration requise](/help/before-you-start/system-requirements/system-requirements.md)
@@ -44,16 +43,6 @@ ht-degree: 22%
     + [Vue d’ensemble](/help/before-you-start/overview/overview.md)
     + [Qu’est-ce qu’un pack ? (fichier .sbs)](/help/before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
   + [Présentation du workflow](/help/before-you-start/workflow-overview/workflow-overview.md)
-+ Prise en main{#getting-started}
-  + [Prise en main](/help/getting-started/getting-started.md)
-  + [Activation et licences](/help/getting-started/activation-and-licenses/activation-and-licenses.md)
-  + [Configuration requise](/help/getting-started/system-requirements/system-requirements.md)
-  + Vue d’ensemble{#overview}
-    + [Vue d’ensemble](/help/getting-started/overview/overview.md)
-    + [Qu’est-ce qu’un fichier Substance 3D ?](/help/getting-started/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
-  + [Présentation du workflow](/help/getting-started/workflow-overview/workflow-overview.md)
-  + [Raccourcis](/help/getting-started/shortcuts/shortcuts.md)
-  + [apprentissage du Tutorials](/help/getting-started/tutorials-learning/tutorials-learning.md)
 + Espace de travail{#workspace}
   + [Espace de travail](/help/interface/interface.md)
   + [Personnalisation de votre espace de travail](/help/interface/customizing-your-wor/customizing-your-workspace.md)
@@ -77,7 +66,6 @@ ht-degree: 22%
       + [Cadre](/help/interface/the-graph-view/graph-items/frame/frame.md)
       + [Commentaire](/help/interface/the-graph-view/graph-items/comment/comment.md)
       + [Épingle](/help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md)
-  + {hide-from-toc}[Raccourcis clavier](/help/interface/shortcuts/shortcuts.md)
   + Bibliothèque{#library}
     + [Bibliothèque](/help/interface/the-library/the-library.md)
     + [Gestion de contenu et de filtres personnalisés](/help/interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)
@@ -97,6 +85,7 @@ ht-degree: 22%
       + [OpenGL - Nuanceurs GLSLFX](/help/interface/3d-view/glslfx-shaders/glslfx-shaders.md)
       + [OpenGL : basculement de vos shaders vers OpenGL Core Profile](/help/interface/3d-view/switching-your-shaders/switching-your-shaders-to-opengl-core-profile.md)
   + [Gestionnaire de dépendances](/help/interface/dependency-manager/dependency-manager.md)
+  + [Raccourcis clavier](/help/interface/shortcuts/shortcuts.md)
 + Ressources{#resources}
   + [Ressources](/help/resources/resources.md)
   + [Import, liaison et nouvelles ressources](/help/resources/importing-linking-and-new/importing-linking-and-new-resources.md)
@@ -107,8 +96,8 @@ ht-degree: 22%
     + [Images vectorielles - ressource SVG](/help/resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
     + [Outils d’édition vectorielle](/help/resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)
   + [Ressource de scène 3D](/help/resources/3d-scene-resource/3d-scene-resource.md)
-  + {hide-from-toc}[Importation de fichiers Photoshop](/help/resources/psd-resource/psd-resource.md)
-  + {hide-from-toc}[Importation de fichiers Illustrator](/help/resources/ai-artboard-resource/ai-artboard-resource.md)
+  + [Importation de fichiers Photoshop](/help/resources/psd-resource/psd-resource.md)
+  + [Importation de fichiers Illustrator](/help/resources/ai-artboard-resource/ai-artboard-resource.md)
   + [AxF - Format d’exchange d’aspect](/help/resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
   + [Ressource de police](/help/resources/font-resource/font-resource.md)
   + [Avertissements des dépendances](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
@@ -130,8 +119,8 @@ ht-degree: 22%
   + [Valeurs dans les graphes Substance](/help/compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md)
   + [Publication de fichiers de ressources Substance 3D - SBSAR](/help/compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
   + [Export d’images bitmap](/help/compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)
+  + [Export vers MaterialX](/help/compositing-graphs/export-materialx/export-materialx.md)
   + [Export de fichiers PSD](/help/compositing-graphs/exporting-psd-files/exporting-psd-files.md)
-  + [Exemples de graphes Substance](/help/compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)
   + [Avertissements dans les graphes Substance](/help/compositing-graphs/warnings-compositing-gra/warnings-in-substance-compositing-graphs.md)
   + Référence des nœuds pour les graphes Substance{#nodes-reference-for-substance-graphs}
     + [Référence des nœuds pour les graphes Substance](/help/compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)
@@ -575,7 +564,6 @@ ht-degree: 22%
           + [Triplanaire](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/utilities-mesh-based-gen/tri-planar/tri-planar.md)
       + Outils Tracé spline{#spline-path-tools}
         + [Outils Tracé spline](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-paths-tools.md)
-        + [Utilisation des Outils spline de tracé](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)
         + [Tracés à spline](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md)
         + Outils Path{#path-tools}
           + [Outils Path](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-tools.md)
@@ -583,7 +571,7 @@ ht-degree: 22%
           + [Tracés transforme 2D](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-2d-transform/path-2d-transform.md)
           + [Masquer sur les tracés](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md)
           + [Polygone des tracés](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)
-          + [Prévisualiser les tracés](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
+          + [Aperçu des tracés](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
           + [Déformation des tracés](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)
           + [Transforme quadruple sur le tracé](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md)
           + [Sélection de tracés](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-select/paths-select.md)
@@ -661,7 +649,6 @@ ht-degree: 22%
       + [Utilisation des nœuds Sampler](/help/function-graphs/fxmaps/using-functions-in-fxmaps/using-the-sampler-nodes/using-the-sampler-nodes.md)
       + [Utilisation des nœuds Définir/Séquence](/help/function-graphs/fxmaps/using-functions-in-fxmaps/using-the-set-sequence/using-the-set-sequence-nodes.md)
   + [Avertissements dans les graphes de fonction de Substance](/help/function-graphs/warnings-function-graphs/warnings-in-function-graphs.md)
-  + [Exemples de graphes de fonction de Substance](/help/function-graphs/sample-function-graphs/sample-function-graphs.md)
   + Référence des nœuds pour les graphes de fonction de Substance{#nodes-reference-for-substance-function-graphs}
     + [Référence des nœuds pour les graphes de fonction de Substance](/help/function-graphs/nodes-reference-for-fun/nodes-reference-for-function-graphs.md)
     + [Présentation des noeuds de fonction](/help/function-graphs/nodes-reference-for-fun/function-nodes-overview/function-nodes-overview.md)
@@ -680,7 +667,6 @@ ht-degree: 22%
     + bibliothèque Noeud de fonction{#function-node-library}
       + [bibliothèque Noeud de fonction](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-node-library.md)
       + Fonctions SDF{#sdf-functions}
-        + [Utilisation des Fonctions SDF](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md)
         + Primitives{#sdf-functions-primitives}
           + [Cône coiffé](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-cone/3d-sdf-capped-cone.md)
           + [Cône coiffé (2 points)](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-cone-2-points/3d-sdf-capped-cone-2-points.md)
@@ -736,19 +722,9 @@ ht-degree: 22%
       + Aléatoire{#random}
         + [Aléatoire](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/function-nodes-random.md)
         + [Fonctions de hachage](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
-+ Utilisation des scènes 3D{#working-with-3d-scenes}
-  + [Utilisation des scènes 3D](/help/working-with-3d-scenes/working-with-3d-scenes.md)
-  + [Remplacement des matériaux de scène](/help/working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)
-  + [Extraction des valeurs et des textures des matériaux](/help/working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md)
-  + [Exportation de scènes](/help/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
 + Bakers{#bakers}
   + [Bakers](/help/bakers/bakers.md)
   + [Interface héritée Baker](/help/bakers/bakers-legacy-interface/bakers-legacy-interface.md)
-+ Bonnes pratiques{#best-practices}
-  + [Bonnes pratiques](/help/best-practices/best-practices.md)
-  + [Consignes de réduction de la taille des fichiers](/help/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)
-  + [règles de création de graphe](/help/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
-  + [Directives d’optimisation des performances](/help/best-practices/performance-optimization/performance-optimization-guidelines.md)
 + Configuration du pipeline et du projet{#pipeline-and-project-configuration}
   + [Configuration du pipeline et du projet](/help/pipeline-and-project-con/pipeline-and-project-configuration.md)
   + [Fichiers de configuration du projet – SBSPRJ](/help/pipeline-and-project-con/project-configuration-fil/project-configuration-files-sbsprj.md)
@@ -798,7 +774,7 @@ ht-degree: 22%
 + Notes de mise à jour{#release-notes}
   + [Notes de mise à jour](/help/release-notes/release-notes.md)
   + [Toutes les modifications](/help/release-notes/all-changes/all-changes.md)
-  + {hide-from-toc}[Version 16.1](/help/release-notes/version-16-1/version-16-1.md)
+  + [Version 16.1](/help/release-notes/version-16-1/version-16-1.md)
   + [Version 16.0](/help/release-notes/version-16-0/version-16-0.md)
   + [Version 15.1](/help/release-notes/version-15-1/version-15-1.md)
   + [Version 15.0](/help/release-notes/version-15-0/version-15-0.md)

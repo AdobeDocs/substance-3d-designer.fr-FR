@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/interface/preferences-window.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/preferences-window.html"
 breadcrumb-title: ""
 description: Accédez à la fenêtre Préférences de Substance 3D Designer pour personnaliser les paramètres et le comportement de l’application.
 helpx_creative_field: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Préférences
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
-source-wordcount: '1973'
+source-wordcount: '1987'
 ht-degree: 1%
 ---
 
@@ -47,19 +47,19 @@ Nous vous recommandons de passer en revue tous ces paramètres pour mieux compre
 
 |  |  |
 | --- | --- |
-| **Choisir la langue de l&#39;application** *Par défaut : système* | Ce paramètre définit la langue utilisée dans l’interface de l’application. L&#39;option « *Système* » détecte automatiquement la langue à partir des paramètres de langue de votre système. Les langues disponibles sont répertoriées dans notre [Configuration requise](../../getting-started/system-requirements/system-requirements.md).  **Remarque :** la modification de ce paramètre ne prendra effet qu&#39;après le redémarrage de l&#39;application. |
+| **Choisir la langue de l&#39;application** *Par défaut : système* | Ce paramètre définit la langue utilisée dans l’interface de l’application. L&#39;option « *Système* » détecte automatiquement la langue à partir des paramètres de langue de votre système. Les langues disponibles sont répertoriées dans notre [Configuration requise](../../before-you-start/system-requirements/system-requirements.md).  **Remarque :** la modification de ce paramètre ne prendra effet qu&#39;après le redémarrage de l&#39;application. |
 
 ### Vues
 
 |  |  |
 | --- | --- |
-| <b>Inverser le zoom avant</b>  *Par défaut : décoché* | Si cette case est cochée, les commandes de zoom seront inversées dans les [vue 2D](../../interface/2d-view/2d-view.md), [vue 3D](../../interface/3d-view/3d-view.md) et [graphes](../../interface/the-graph-view/the-graph-view.md). |
+| <b>Inverser le zoom avant</b><br>Par défaut : décoché | Si cette case est cochée, les commandes de zoom seront inversées dans les [vue 2D](../../interface/2d-view/2d-view.md), [vue 3D](../../interface/3d-view/3d-view.md) et [graphes](../../interface/the-graph-view/the-graph-view.md). |
 
 ### Chemins
 
 |  |  |
 | --- | --- |
-| <b>Chemin d&#39;enregistrement/d&#39;exportation</b>  *Par défaut : dernier chemin* | Détermine si le chemin d&#39;enregistrement/d&#39;exportation suggéré est le dernier chemin sélectionné ou le chemin du [package SBS](../../getting-started/overview/overview.md). Le dernier chemin sélectionné est enregistré d’une session à l’autre. |
+| <b>Chemin d&#39;enregistrement/d&#39;exportation</b>  *Par défaut : dernier chemin* | Détermine si le chemin d&#39;enregistrement/d&#39;exportation suggéré est le dernier chemin sélectionné ou le chemin du [package SBS](../../before-you-start/overview/overview.md). Le dernier chemin sélectionné est enregistré d’une session à l’autre. |
 | <b>Dossier temporaire</b>  *Par défaut : chemin en fonction du système d&#39;exploitation du système* | Lorsque les données d&#39;image d&#39;un graphe dépassent le pool de mémoire alloué (voir ci-dessous <b>Mémoire > Cache d&#39;images</b>), les données de débordement sont écrites sur le disque. Ce paramètre vous permet de définir l’emplacement dans lequel les données de la mémoire cache de l’image débordante sont écrites.   Cet emplacement est également utilisé pour stocker une copie du package SBS actuellement ouvert avec les dernières modifications apportées depuis le dernier enregistrement manuel. |
 
 ### Mémoire
@@ -73,10 +73,10 @@ Vous pouvez définir la taille maximale de cache allouée aux vignettes et aux i
 
 |  |  |
 | --- | --- |
-| <b>Budget mémoire</b>  *Par défaut : automatique* | Cette allocation est calculée automatiquement à environ 75 % du pool de mémoire système total. Pour définir cette valeur manuellement, sélectionnez l&#39;option &#39;*Personnalisé*&#39; et définissez une valeur dans le champ de saisie adjacent. |
+| <b>Budget mémoire</b><br>Par défaut : automatique | Cette allocation est calculée automatiquement à environ 75 % du pool de mémoire système total. Pour définir cette valeur manuellement, sélectionnez l&#39;option &#39;*Personnalisé*&#39; et définissez une valeur dans le champ de saisie adjacent. |
 
 Notez que l&#39;écriture sur le disque est *de ordres de grandeur plus lente* que l&#39;écriture sur la mémoire système. Par conséquent, le temps de rendu du graphe va *augmenter de manière exponentielle*, car les données qui débordent doivent être écrites dans le dossier temporaire.\
-Pour éviter cela, nous vous recommandons d&#39;examiner les suggestions pour réduire l&#39;empreinte mémoire d&#39;un graphe dans la section [Directives d&#39;optimisation des performances](../../best-practices/performance-optimization/performance-optimization-guidelines.md) de la documentation.
+Pour éviter cela, nous vous recommandons d&#39;examiner les suggestions pour réduire l&#39;empreinte mémoire d&#39;un graphe dans la section [Directives d&#39;optimisation des performances](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) de la documentation.
 
 #### Planificateur de tâches
 
@@ -85,7 +85,7 @@ Ce paramètre vous permet de définir le pool de mémoire alloué pour *toutes l
 
 |  |  |
 | --- | --- |
-| <b>Budget mémoire</b>  *Par défaut : automatique* | Cette allocation est calculée automatiquement à environ 10 % du pool de mémoire système total. Pour définir cette valeur manuellement, sélectionnez l&#39;option &#39;*Personnalisé*&#39; et définissez une valeur dans le champ de saisie adjacent. |
+| <b>Budget mémoire</b><br>Par défaut : automatique | Cette allocation est calculée automatiquement à environ 10 % du pool de mémoire système total. Pour définir cette valeur manuellement, sélectionnez l&#39;option &#39;*Personnalisé*&#39; et définissez une valeur dans le champ de saisie adjacent. |
 
 ### Interface utilisateur
 
@@ -109,7 +109,7 @@ Notez également que les enregistrements automatiques doivent être ouverts *apr
 
 |  |  |
 | --- | --- |
-| <b>Enregistrez toujours le fichier .sbs lors de la publication vers .sbsar ou de l&#39;envoi vers une autre application</b>  *Par défaut : True* | Contrôle l&#39;enregistrement automatique du package SBS lors de la [publication](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md) ou de l&#39;envoi à une autre application. |
+| <b>Toujours enregistrer le fichier .sbs lors de la publication vers .sbsar ou de l&#39;envoi vers une autre application</b><br>Par défaut : True | Contrôle l&#39;enregistrement automatique du package SBS lors de la [publication](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md) ou de l&#39;envoi à une autre application. |
 
 ### Cooker
 
@@ -125,7 +125,7 @@ Notez également que les enregistrements automatiques doivent être ouverts *apr
 
 >[!NOTE]
 >
-> Nous vous recommandons d&#39;examiner les suggestions pour réduire l&#39;empreinte mémoire d&#39;un graphe dans la section [Directives d&#39;optimisation des performances](../../best-practices/performance-optimization/performance-optimization-guidelines.md) de la documentation.
+> Nous vous recommandons d&#39;examiner les suggestions pour réduire l&#39;empreinte mémoire d&#39;un graphe dans la section [Directives d&#39;optimisation des performances](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) de la documentation.
 
 ## Projets
 
@@ -137,32 +137,33 @@ Reportez-vous à la page [Paramètres des projets](../../interface/preferences-w
 
 |  |  |
 | --- | --- |
-| La touche de tabulation <b>affiche le menu du nœud</b>  *Par défaut : coché* | Si cette case est cochée, la touche Tab ouvre le menu <b>Nœud</b>, en répliquant la fonctionnalité de la touche Espace. |
-| <b>Activer la création de nœuds en faisant glisser les connecteurs</b>  *Par défaut : coché* | Si cette case est cochée, lorsque vous cliquez sur un connecteur, faites glisser le curseur et relâchez le lien créé dans l&#39;espace vide du graphe pour afficher le <b>menu Nœud</b>.   Le menu sera également *filtré* en fonction du type de connecteur sur lequel vous avez cliqué. Cela signifie que seuls les nœuds compatibles avec le connecteur cliqué seront affichés. |
-| <b>Afficher les sorties en vue 3D lors de l&#39;ouverture d&#39;un graphe</b>  *Par défaut : coché* | Si cette case est cochée, toutes les sorties du graphe sont automatiquement appliquées dans la [vue 3D](../../interface/3d-view/3d-view.md) lorsque ce graphe est ouvert.   Cela a également pour effet de rendre tous les nœuds qui font partie d&#39;un flux menant à un nœud [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
+| La touche de tabulation <b>affiche le menu du nœud</b><br>Par défaut : cochée | Si cette case est cochée, la touche Tab ouvre le menu <b>Nœud</b>, en répliquant la fonctionnalité de la touche Espace. |
+| <b>Activer la création de nœuds en faisant glisser les connecteurs</b><br>Par défaut : coché | Si cette case est cochée, lorsque vous cliquez sur un connecteur, faites glisser le curseur et relâchez le lien créé dans l&#39;espace vide du graphe pour afficher le <b>menu Nœud</b>.   Le menu sera également *filtré* en fonction du type de connecteur sur lequel vous avez cliqué. Cela signifie que seuls les nœuds compatibles avec le connecteur cliqué seront affichés. |
+| <b>Afficher les sorties en vue 3D lors de l’ouverture d’un graphe</b><br>Par défaut : coché | Si cette case est cochée, toutes les sorties du graphe sont automatiquement appliquées dans la [vue 3D](../../interface/3d-view/3d-view.md) lorsque ce graphe est ouvert.   Cela a également pour effet de rendre tous les nœuds qui font partie d&#39;un flux menant à un nœud [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
+| <b>Utiliser des couleurs aléatoires lors de la création de nouveaux cadres</b><br>Par défaut : coché | Si cette case est cochée, chaque nouveau cadre de n’importe quel graphe utilise une teinte aléatoire. Lorsque cette option est désélectionnée, une teinte bleue par défaut est utilisée. |
 
 ### Graphe de composition Substance
 
 |  |  |
 | --- | --- |
-| <b>Calculer automatiquement toutes les miniatures de nœuds lors de l&#39;ouverture d&#39;un graphe</b>  *Par défaut : coché* | Si cette case est cochée, le rendu de toutes les miniatures de nœud est automatique lors du chargement du graphe. |
-| <b>Afficher la sortie dans Vue 2D lors de l&#39;ouverture d&#39;un graphe</b>  *Par défaut : coché* | Si cette case est cochée, la première sortie du graphe s&#39;affiche automatiquement dans la [vue 2D](../../interface/2d-view/2d-view.md) lorsque ce graphe est ouvert. Cela a également pour effet de rendre tous les nœuds qui font partie d&#39;un flux menant à ce nœud [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
-| <b>Afficher automatiquement le nœud de composition nouvellement créé</b>  *Par défaut : coché* | Si cette case est cochée, la [vue 2D](../../interface/2d-view/2d-view.md) se met automatiquement à jour pour afficher la sortie d&#39;un nœud nouvellement créé. |
-| <b>Insérer automatiquement le nœud de conversion couleur/niveaux de gris</b>  *Par défaut : décoché* | Si cette case est cochée, résolvez automatiquement les incohérences de types de connexion Couleur/Niveaux de gris en *plaçant des nœuds spécifiques* pour effectuer la conversion appropriée.   Lorsqu&#39;une sortie en *niveaux de gris* (connecteur gris) est connectée à une entrée en *couleurs* (connecteur jaune), un nœud de [Map de dégradé](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) est automatiquement placé entre les deux connecteurs.   Lorsqu&#39;une sortie *couleur* (connecteur jaune) est connectée à une entrée *niveaux de gris* (connecteur gris), un nœud [Conversion en niveaux de gris](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) est automatiquement placé entre les deux connecteurs. |
-| <b>Activer la modification de graphe dans le contexte</b>  *Par défaut : décoché* | Par défaut, lors de l&#39;ouverture d&#39;un graphe référencé par un [instancier](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) avec un clic droit sur le nœud et en sélectionnant <b>Ouvrir la référence</b>, ce graphe est chargé et modifié *isolément*.   Si cette case est cochée, vous pouvez modifier les graphes référencés par les instances *à l&#39;aide des informations transmises dans l&#39;instance* par le graphe actif. Pour ce faire, cliquez avec le bouton droit de la souris sur un instancier et sélectionnez <b>Ouvrir la référence en contexte</b>, ou utilisez la touche Ctrl+E.   Cela signifie qu&#39;un graphe instancié peut être modifié dans le même graphe que le  dans lequel il est instancié. Cela est très utile pour voir les effets des modifications sur le graphe dans lequel vous travailliez. Voir l’exemple ci-dessous.  **Remarque :** les onglets <b>Aperçu</b> et <b>Paramètres prédéfinis</b> sont *désactivés* dans les [propriétés de graphe](../../compositing-graphs/graph-parameters/graph-parameters.md) lors de l&#39;utilisation de l&#39;édition contextuelle. |
+| <b>Calculer automatiquement toutes les miniatures de nœuds lors de l&#39;ouverture d&#39;un graphe</b><br>Par défaut : coché | Si cette case est cochée, le rendu de toutes les miniatures de nœud est automatique lors du chargement du graphe. |
+| <b>Afficher la sortie dans Vue 2D lors de l&#39;ouverture d&#39;un graphe</b><br>Par défaut : coché | Si cette case est cochée, la première sortie du graphe s&#39;affiche automatiquement dans la [vue 2D](../../interface/2d-view/2d-view.md) lorsque ce graphe est ouvert. Cela a également pour effet de rendre tous les nœuds qui font partie d&#39;un flux menant à ce nœud [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
+| <b>Afficher automatiquement le nœud de composition nouvellement créé</b><br>Par défaut : coché | Si cette case est cochée, la [vue 2D](../../interface/2d-view/2d-view.md) se met automatiquement à jour pour afficher la sortie d&#39;un nœud nouvellement créé. |
+| <b>Insérer automatiquement le nœud de conversion couleur/niveaux de gris</b><br>Par défaut : décoché | Si cette case est cochée, résolvez automatiquement les incohérences de types de connexion Couleur/Niveaux de gris en *plaçant des nœuds spécifiques* pour effectuer la conversion appropriée.   Lorsqu&#39;une sortie en *niveaux de gris* (connecteur gris) est connectée à une entrée en *couleurs* (connecteur jaune), un nœud de [Map de dégradé](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) est automatiquement placé entre les deux connecteurs.   Lorsqu&#39;une sortie *couleur* (connecteur jaune) est connectée à une entrée *niveaux de gris* (connecteur gris), un nœud [Conversion en niveaux de gris](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) est automatiquement placé entre les deux connecteurs. |
+| <b>Activer la modification de graphe en contexte</b><br>Par défaut : décoché | Par défaut, lors de l&#39;ouverture d&#39;un graphe référencé par un [instancier](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) avec un clic droit sur le nœud et en sélectionnant <b>Ouvrir la référence</b>, ce graphe est chargé et modifié *isolément*.   Si cette case est cochée, vous pouvez modifier les graphes référencés par les instances *à l&#39;aide des informations transmises dans l&#39;instance* par le graphe actif. Pour ce faire, cliquez avec le bouton droit de la souris sur un instancier et sélectionnez <b>Ouvrir la référence en contexte</b>, ou utilisez la touche Ctrl+E.   Cela signifie qu&#39;un graphe instancié peut être modifié dans le même graphe que le  dans lequel il est instancié. Cela est très utile pour voir les effets des modifications sur le graphe dans lequel vous travailliez. Voir l’exemple ci-dessous.  **Remarque :** les onglets <b>Aperçu</b> et <b>Paramètres prédéfinis</b> sont *désactivés* dans les [propriétés de graphe](../../compositing-graphs/graph-parameters/graph-parameters.md) lors de l&#39;utilisation de l&#39;édition contextuelle. |
 
 <table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Modification contextuelle désactivée](preferences-window.resources/substance3ddesigner_incontext_no.gif "Modification contextuelle désactivée")
+![Modification contextuelle désactivée](preferences-window.resources/in-context-editing-disabled.gif "Modification contextuelle désactivée")
 
 *Ouvrir la référence*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![La modification contextuelle a été activée](preferences-window.resources/substance3ddesigner_incontext_yes.gif "La modification contextuelle a été activée")
+![La modification contextuelle a été activée](preferences-window.resources/in-context-editing-enabled.gif "La modification contextuelle a été activée")
 
 *Ouvrir La Référence En Contexte*
 
@@ -176,8 +177,8 @@ Reportez-vous à la page [Paramètres des projets](../../interface/preferences-w
 
 |  |  |
 | --- | --- |
-| <b>Environnement masqué par défaut</b>  *Par défaut : coché* | Détermine le paramètre de visibilité par défaut de [Environnement](../../interface/3d-view/3d-view.md). Lorsque cette option est masquée, l&#39;arrière-plan de la vue 3D est remplacé par une *couleur unie*. |
-| <b>Mise à l&#39;échelle des Viewports</b>  *Par défaut : Auto* | Contrôle la mise à l’échelle de la résolution de rendu de la vue 3D lorsque le système utilise la mise à l’échelle de l’affichage.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Auto</i> : la résolution de rendu est basée sur la résolution d&#39;affichage <i>mise à l&#39;échelle</i></li> <li data-preserve-html="true"><i>Aucun</i> : la résolution de rendu est basée sur la résolution d&#39;affichage <i>native</i></li> </ul> |
+| <b>Environnement masqué par défaut</b><br>Par défaut : coché | Détermine le paramètre de visibilité par défaut de [Environnement](../../interface/3d-view/3d-view.md). Lorsque cette option est masquée, l&#39;arrière-plan de la vue 3D est remplacé par une *couleur unie*. |
+| <b>Mise à l&#39;échelle des Viewports</b><br>Par défaut : automatique | Contrôle la mise à l’échelle de la résolution de rendu de la vue 3D lorsque le système utilise la mise à l’échelle de l’affichage.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Auto</i> : la résolution de rendu est basée sur la résolution d&#39;affichage <i>mise à l&#39;échelle</i></li> <li data-preserve-html="true"><i>Aucun</i> : la résolution de rendu est basée sur la résolution d&#39;affichage <i>native</i></li> </ul> |
 
 ### OpenGL
 
@@ -189,7 +190,7 @@ Reportez-vous à la page [Paramètres des projets](../../interface/preferences-w
 
 |  |  |
 | --- | --- |
-| <b>GPU raytracing</b>  *Par défaut : coché* | Si cette case est cochée, le raytracing sera effectué sur le GPU pour les [bakers compatibles](https://experienceleague.adobe.com/fr/docs/substance-3d/bakers/features/gpu-raytracing).   Les principaux GPU raytracings suivants seront définis par défaut en fonction de l’architecture GPU NVIDIA :<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i> : Turing et plus récent</li> <li data-preserve-html="true"><i>Optix</i> : Pascal et Maxwell</li> </ul>  **Remarque :** des informations supplémentaires sur les bakers optimisés par GPU sont disponibles dans la section [GPU raytracing](https://experienceleague.adobe.com/fr/docs/substance-3d/bakers/features/gpu-raytracing) de la documentation [Substance Bakers](https://experienceleague.adobe.com/fr/docs/substance-3d/bakers/home).  **Conseil :** vous pouvez utiliser les *arguments de ligne de commande* suivants lors du démarrage de l&#39;application pour *forcer* l&#39;utilisation d&#39;un autre back-end de GPU raytracing : <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : forcer l’utilisation d’Optix sur les GPU Nvidia Turing ou plus récents</li> <li data-preserve-html="true"><code>—force-dxr</code> : forcer l’utilisation de DXR sur les GPU Nvidia Pascal</li> </ul> |
+| <b>Par GPU raytracing</b><br>Par défaut : coché | Si cette case est cochée, le raytracing sera effectué sur le GPU pour les [bakers compatibles](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing).   Les principaux GPU raytracings suivants seront définis par défaut en fonction de l’architecture GPU NVIDIA :<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i> : Turing et plus récent</li> <li data-preserve-html="true"><i>Optix</i> : Pascal et Maxwell</li> </ul>  **Remarque :** des informations supplémentaires sur les bakers optimisés par GPU sont disponibles dans la section [GPU raytracing](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing) de la documentation [Substance Bakers](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/home).  **Conseil :** vous pouvez utiliser les *arguments de ligne de commande* suivants lors du démarrage de l&#39;application pour *forcer* l&#39;utilisation d&#39;un autre back-end de GPU raytracing : <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : forcer l’utilisation d’Optix sur les GPU Nvidia Turing ou plus récents</li> <li data-preserve-html="true"><code>—force-dxr</code> : forcer l’utilisation de DXR sur les GPU Nvidia Pascal</li> </ul> |
 
 ## Bibliothèque
 
