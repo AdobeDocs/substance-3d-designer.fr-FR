@@ -1,10 +1,9 @@
 ---
-hold: true
 title: Importation de fichiers Illustrator
 description: Designer > Ressources > Importation de fichiers Illustrator
-source-git-commit: 2b17a030b82d3a96f02aa4c0c1bef76c6526df65
+source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
 workflow-type: tm+mt
-source-wordcount: '604'
+source-wordcount: '603'
 ht-degree: 0%
 ---
 
@@ -14,14 +13,14 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td width="15%" style="border: 0;" valign="top">
 
-<img src="ai-artboard-resource.resources/ai-filetype-icon.png" alt="Icône de fichier Adobe Illustrator">
+Icône de fichier ![Illustrator](ai-artboard-resource.resources/ai-filetype-icon.png){width="128"}
 
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
 Designer prend en charge l&#39;extraction des plans de travail des fichiers Adobe Illustrator (`.ai`) dans [ressources bitmap](../../resources/bitmap-resource/bitmap-resource.md).
 
-Les [plans de travail](https://helpx.adobe.com/fr/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) sont les zones de travail individuelles d’un fichier Illustrator. Chaque plan de travail est extrait dans une ressource bitmap distincte.
+Les [plans de travail](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) sont les zones de travail individuelles d’un fichier Illustrator. Chaque plan de travail est extrait dans une ressource bitmap distincte.
 
 </td>
 </tr>
