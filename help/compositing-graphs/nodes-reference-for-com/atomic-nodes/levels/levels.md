@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/levels.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/levels.html"
 breadcrumb-title: ""
 description: Utilisez le nœud Niveaux pour régler la luminosité, le contraste et la gamme de tons des textures de correction et d’amélioration des couleurs.
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: Niveaux
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '552'
+source-wordcount: '551'
 ht-degree: 3%
 ---
 
@@ -58,14 +57,14 @@ Le nœud offre deux interfaces pour ajuster ses valeurs : l’histogramme et les
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-Le bouton jaune en surbrillance active/désactive l’interface entre les curseurs de valeur de l’histogramme (en haut) (en bas)
+Le bouton encadré permet d’activer/de désactiver l’interface entre les curseurs de valeur de l’histogramme (en haut) (en bas).
 
 </td>
 <td width="66.67%" style="border: 0;" valign="top">
 
-![](levels.resources/levels-2-1.png)
+![](levels.resources/button_hist.png)
 
-![](levels.resources/levels-1-1.png)
+![](levels.resources/button_sliders.png)
 
 </td>
 </tr>
@@ -88,7 +87,7 @@ Regardez cette présentation vidéo du nœud Levels et de son éditeur d’histo
 
 Dans la barre d’en-tête « Paramètres spécifiques », vous trouverez des boutons permettant d’accéder aux fonctions pratiques de l’histogramme :
 
-![Actions rapides du nœud de niveaux](levels.resources/levels-2.png "Actions rapides du nœud de niveaux")
+![Actions rapides du nœud de niveaux](levels.resources/specific_params.png "Actions rapides du nœud de niveaux")
 
 <b>1 - Inverser :</b> permute les valeurs des paramètres « Niveau bas sortant » et « Sortie haute du niveau ».
 
@@ -100,7 +99,7 @@ Dans la barre d’en-tête « Paramètres spécifiques », vous trouverez des bo
 
 L’éditeur d’histogramme est destiné aux réglages visuels et rapides pour lesquels des valeurs précises ne sont pas vraiment nécessaires et l’expose de paramètres n’est pas importante. Il s’agit généralement du moyen le plus rapide et le plus simple de travailler avec les niveaux.
 
-![](levels.resources/levels-histo.gif)
+![](levels.resources/histogram_usage.gif)
 
 Selon le type d’entrée (Couleur ou Niveaux de gris), vous pouvez utiliser la liste déroulante au-dessus de l’histogramme pour choisir la couche que vous modifiez.
 

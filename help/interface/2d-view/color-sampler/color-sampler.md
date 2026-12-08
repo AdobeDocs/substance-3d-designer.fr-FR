@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/interface/2d-view/color-sampler.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/2d-view/color-sampler.html"
+breadcrumb-title: ""
 description: Utilisez l’outil Sampler de couleurs de la Vue 2D pour prélever des échantillons de couleurs sur des textures afin d’obtenir une correspondance exacte des couleurs.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > 2D view > Color sampler tool
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Outil Échantillonnage de couleur
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: c7bf2522b15bef308d1471ca234c6619091f95fc
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: d570940b578528008f7924aa66dc339fb468e76a
 workflow-type: tm+mt
 source-wordcount: '406'
 ht-degree: 0%
-
 ---
-
 
 # Outil Échantillonnage de couleur
 
@@ -62,7 +60,7 @@ Il est également possible de faire glisser les vignettes de couleur du panneau 
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 Les informations sont regroupées en trois types et deux formats.
 
@@ -74,7 +72,7 @@ Les informations sont regroupées en trois types et deux formats.
   Entier / Point flottant
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 ![Informations échantillonnées](color-sampler.resources/color-sampler-information.png "Informations échantillonnées"){zoomable="yes"}
 

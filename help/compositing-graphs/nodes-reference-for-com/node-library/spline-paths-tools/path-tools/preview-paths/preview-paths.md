@@ -1,24 +1,22 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/preview-paths.html"
-breadcrumb-title: ''
-description: Utilisez le nœud Chemins d’accès de prévisualisation pour visualiser les données de chemin dans la Vue 2D à des fins de débogage et de vérification.
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/preview-paths.html"
+breadcrumb-title: ""
+description: Utilisez le nœud d’aperçu Chemins pour visualiser les données de chemin dans la Vue 2D à des fins de débogage et de vérification.
 helpx_creative_field: ""
-helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Preview Paths
+helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths preview
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: Tracés d’aperçu
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+title: Aperçu des tracés
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '169'
 ht-degree: 2%
-
 ---
 
-
-# Tracés d’aperçu
+# Aperçu des tracés
 
 <table>
 <tr style="border: 0;">

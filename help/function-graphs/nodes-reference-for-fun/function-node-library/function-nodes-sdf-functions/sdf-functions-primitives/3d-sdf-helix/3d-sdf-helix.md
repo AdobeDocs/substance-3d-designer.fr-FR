@@ -1,24 +1,24 @@
 ---
 title: Hélice (environ)
 description: Designer > graphes de composition de Substance > Référence des nœuds pour les graphes de composition de Substance > Bibliothèque de nœuds > Fonction SDF > Primitive > Hélice (approx.)
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '210'
-ht-degree: 0%
+source-wordcount: '212'
+ht-degree: 1%
 ---
 
 # Hélice (environ)
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Hélice (environ) icon](./3d-sdf-helix.png "Helix (approx.)")
 
-<b>Entrée :</b> Fonction SDF > Primitive
+**Entrée :** Fonction SDF > Primitive
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -28,19 +28,17 @@ Fonction SDF pour une approximation d&#39;une hélice, qui est une forme formée
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../working-with-sdf-functions.md)
+> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entrées
 
-|  |  |
+| Nom | Description |
 | :--- | :--- |
-| <b>Rayon majeur</b> *Flottant* | Distance entre la courbe d&#39;enroulement et l&#39;axe.<br><br><i>Valeur par défaut : 0.4</i> |
-| <b>Rayon mineur</b> *Flottant* | Rayon du cercle balayé le long de la courbe pour former la surface de l&#39;hélice.<br><br><i>Valeur par défaut : 0.1</i> |
-| <b>Height</b> *Flottant* | Height Z-up de l&#39;hélice.<br><br><i>Par défaut : 0.5</i> |
-| <b>Enroulements</b> *Flottant* | Nombre de fois où la courbe s&#39;enroule complètement autour de l&#39;axe par incréments de 0,5.<br>C&#39;est-à-dire, combien de fois l&#39;hélice va tourner dans un height de 0,5.<br><br><i>Par défaut : 4</i> |
-| <b>Position centrale</b> *Flottant3* | Position espace monde du pivot de l&#39;hélice.<br><br><i>Par défaut : (0, 0, 0)</i> |
-| <b>P</b> *Flottant3* | Position espace monde transformée. Utilisez cette entrée pour appliquer des transformations supplémentaires à l&#39;aide des nœuds <b>Décalage P</b> et <b>Rotation P</b>.<br><br><i>Par défaut : position de l&#39;espace monde non transformé.</i> |
+| **Rayon majeur** *Flottant* | Distance entre la courbe d&#39;enroulement et l&#39;axe.<br><br><i>Valeur par défaut : 0.4</i> |
+| **Rayon mineur** *Flottant* | Rayon du cercle balayé le long de la courbe pour former la surface de l&#39;hélice.<br><br><i>Valeur par défaut : 0.1</i> |
+| **Height** *Flottant* | Height Z-up de l&#39;hélice.<br><br><i>Par défaut : 0.5</i> |
+| **Enroulements** *Flottant* | Nombre de fois où la courbe s&#39;enroule complètement autour de l&#39;axe par incréments de 0,5.<br>C&#39;est-à-dire, combien de fois l&#39;hélice va tourner dans un height de 0,5.<br><br><i>Par défaut : 4</i> |
+| **Position centrale** *Flottant 3* | Position espace monde du pivot de l&#39;hélice.<br><br><i>Par défaut : (0, 0, 0)</i> |
+| **P** *Flottant 3* | Position espace monde transformée. Utilisez cette entrée pour appliquer des transformations supplémentaires à l&#39;aide des nœuds <b>Décalage P</b> et <b>Rotation P</b>.<br><br><i>Par défaut : position de l&#39;espace monde non transformé.</i> |

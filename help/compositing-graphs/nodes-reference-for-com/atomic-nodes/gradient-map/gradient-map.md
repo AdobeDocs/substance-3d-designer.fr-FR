@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/gradient-map.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/gradient-map.html"
 breadcrumb-title: ""
 description: Utilisez le nœud de Map de dégradé pour mapper les valeurs de niveaux de gris aux couleurs à l’aide des dégradés de dégradé pour la colorisation et les effets.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Map de dégradé
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1160'
 ht-degree: 2%
@@ -63,19 +62,16 @@ Cette fenêtre offre des commandes permettant de modifier le dégradé de réfé
 Il peut être ouvert à partir des <b>propriétés</b> du nœud de Map de dégradé de données de l&#39;une des manières suivantes :
 
 * Cliquez sur LMB sur le bouton <b>Éditeur de dégradé</b> ;
-* Double-cliquez sur LMB sur une épingle dans la barre de dégradé. L’épingle cliquée sera alors automatiquement sélectionnée dans l’Éditeur de dégradé afin que vous puissiez modifier directement ses valeurs.
+* Double-cliquez sur LMB sur une épingle dans la barre de dégradé. L’épingle cliquée sera alors automatiquement sélectionnée dans l’éditeur de dégradé afin que vous puissiez modifier directement ses valeurs.
 
-![Éditeur de dégradé](gradient-map.resources/image2017-2-17-16-13-5.png "Éditeur de dégradé")
+![Éditeur de dégradé](gradient-map.resources/gradient_editor.png "Éditeur de dégradé")
 
 ### Modification des épingles de dégradé
 
 Les couleurs et leur position le long du dégradé sont contrôlées par des épingles placées le long de la bande de dégradé.
 
-Chaque épingle définit une couleur à sa position le long du dégradé.
-
+Chaque épingle définit une couleur à sa position le long du dégradé.\
 Les parties du dégradé avant et après la première et la dernière épingle sont définies respectivement sur les couleurs de ces épingles.
-
-![Éditeur de dégradé - Vue de dégradé](gradient-map.resources/image2017-2-17-17-27-46.png "Éditeur de dégradé - Vue de dégradé")
 
 Les commandes suivantes permettent de modifier les épingles :
 
@@ -92,7 +88,7 @@ La nouvelle épingle sera définie sur la couleur du dégradé à cette position
 </td>
 <td style="border: 0;" valign="top">
 
-![Éditeur de dégradé - Ajouter une épingle](gradient-map.resources/move-pin.gif "Éditeur de dégradé - Ajouter une épingle")
+![Éditeur de dégradé - Ajouter une épingle](gradient-map.resources/insertpin.gif "Éditeur de dégradé - Ajouter une épingle")
 
 </td>
 </tr>
@@ -108,12 +104,12 @@ Maintenez la touche LMB enfoncée et faites glisser les épingles sélectionnée
 
 Vous pouvez également définir la position d&#39;une épingle avec une valeur numérique en la sélectionnant et en utilisant le paramètre <b>Position</b>. La position est une valeur comprise dans la plage [0;1], où 0 correspond au début du dégradé et 1 à sa fin.
 
-![Éditeur de dégradé - paramètre de position d&#39;Épingle](gradient-map.resources/image2015-8-27-13-56-2.png "Éditeur de dégradé - paramètre de position d&#39;Épingle")
+![Éditeur de dégradé - paramètre de position d&#39;Épingle](gradient-map.resources/pinposition.png "Éditeur de dégradé - paramètre de position d&#39;Épingle")
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Éditeur de dégradé - Déplacer l&#39;épingle](gradient-map.resources/movepin2.gif "Éditeur de dégradé - Déplacer l&#39;épingle")
+![Éditeur de dégradé - Déplacer l&#39;épingle](gradient-map.resources/movepin.gif "Éditeur de dégradé - Déplacer l&#39;épingle")
 
 </td>
 </tr>
@@ -152,7 +148,7 @@ Permet de refléter la position des épingles sélectionnées sur le dégradé.
 </td>
 <td style="border: 0;" valign="top">
 
-![Éditeur de dégradé : inverser les positions](gradient-map.resources/invert.gif "Éditeur de dégradé : inverser les positions")
+![Éditeur de dégradé - Inverser les positions](gradient-map.resources/invert.gif "Éditeur de dégradé - Inverser les positions")
 
 </td>
 </tr>
@@ -169,7 +165,7 @@ Supprime toutes les épingles de la bande de dégradé.
 </td>
 <td style="border: 0;" valign="top">
 
-![Éditeur de dégradé - Tout effacer](gradient-map.resources/remove.gif "Éditeur de dégradé - Tout effacer")
+![Éditeur de dégradé - Tout effacer](gradient-map.resources/clearall.gif "Éditeur de dégradé - Tout effacer")
 
 </td>
 </tr>
@@ -186,6 +182,8 @@ Ce bouton désature les couleurs définies sur les épingles sélectionnées.
 ### Modes d’interpolation
 
 Une fois les épingles configurées, vous pouvez contrôler la transition des couleurs d’une épingle à l’autre à l’aide des modes d’interpolation disponibles :
+
+![Éditeur de dégradé - Modes d’interpolation](gradient-map.resources/interpolationmodes.gif "Éditeur de dégradé - Modes d’interpolation")
 
 +++Linéaire
 Mode d’interpolation par défaut : applique une interpolation linéaire simple entre chaque épingle pour que le dégradé progresse uniformément.
@@ -215,9 +213,9 @@ Il en résulte des étapes difficiles entre les couleurs, et seules les couleurs
 
 +++
 
-### sélecteur de couleurs
+### Sélecteur de couleurs
 
-![Éditeur de dégradé - Sélecteur de couleurs](gradient-map.resources/image2017-2-17-18-21-29.png "Éditeur de dégradé - Sélecteur de couleurs")
+![Éditeur de dégradé - Sélecteur de couleurs](gradient-map.resources/colorpicker.png "Éditeur de dégradé - Sélecteur de couleurs")
 
 Le sélecteur de couleurs permet de définir une couleur de plusieurs manières :
 
@@ -251,7 +249,7 @@ Le sélecteur de couleurs permet de définir une couleur de plusieurs manières 
   </td>
   <td style="border: 0;" valign="top">
 
-  ![Sélecteur de couleurs - Curseurs RGB, TSL et Alpha](gradient-map.resources/image2017-2-17-18-31-41.png "Sélecteur de couleurs - Curseurs RGB, TSL et Alpha")
+  ![Sélecteur de couleurs : curseurs RGB, TSL et Alpha](gradient-map.resources/sliders.png "Sélecteur de couleurs : curseurs RGB, TSL et Alpha")
 
   </td>
   </tr>
@@ -268,7 +266,7 @@ Le sélecteur de couleurs permet de définir une couleur de plusieurs manières 
   </td>
   <td style="border: 0;" valign="top">
 
-  ![Sélecteur de couleurs - Sélection à l&#39;écran](gradient-map.resources/pick.gif "Sélecteur de couleurs - Sélection à l&#39;écran")
+  ![Sélecteur de couleurs - Choisir à l&#39;écran](gradient-map.resources/pick.gif "Sélecteur de couleurs - Choisir à l&#39;écran")
 
   </td>
   </tr>
@@ -284,7 +282,7 @@ La moitié inférieure affiche la couleur précédemment utilisée. Double-cliqu
 </td>
 <td width="16.67%" style="border: 0;" valign="top">
 
-![Sélecteur de couleurs - Rétablir la couleur](gradient-map.resources/image2015-8-27-14-40-39.png "Sélecteur de couleurs - Rétablir la couleur")
+![Sélecteur de couleurs - Rétablir la couleur](gradient-map.resources/revertcolor.png "Sélecteur de couleurs - Rétablir la couleur")
 
 </td>
 </tr>
@@ -313,7 +311,7 @@ En outre, les fonctionnalités suivantes sont disponibles sous la vignette de co
 </td>
 <td width="25.00%" style="border: 0;" valign="top">
 
-![Sélecteur De Couleurs - Boutons](gradient-map.resources/invert2.gif "Sélecteur De Couleurs - Boutons")
+![Sélecteur de couleurs - Boutons](gradient-map.resources/colorthumb_buttons.gif "Sélecteur de couleurs - Boutons")
 
 </td>
 </tr>
@@ -323,7 +321,7 @@ En outre, les fonctionnalités suivantes sont disponibles sous la vignette de co
 
 L’outil Pipette de dégradé est l’une des fonctionnalités les plus utiles de ce nœud, car vous pouvez créer des dégradés complexes en traçant simplement une ligne sur une image de référence.
 
-![Éditeur de dégradé - Sélecteur de dégradé](gradient-map.resources/pickgradient.gif "Éditeur de dégradé - Sélecteur de dégradé")
+![Éditeur de dégradé - Sélecteur de dégradé](gradient-map.resources/gradient_eyedropper.gif "Éditeur de dégradé - Sélecteur de dégradé")
 
 Le curseur <b>Précision</b> vous aidera à ajuster le dégradé que vous venez de créer en augmentant ou en diminuant le nombre de touches : plus leurs valeurs sont faibles, plus votre dégradé correspondra précisément aux valeurs que vous avez choisies.
 

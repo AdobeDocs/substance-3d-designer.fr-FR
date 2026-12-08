@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library/function-nodes-random/hash-functions.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library/function-nodes-random/hash-functions.html"
+breadcrumb-title: ""
 description: Utilisez les fonctions de hachage dans les graphes de fonction pour générer des valeurs aléatoires déterministes en fonction des coordonnées d'entrée.
 helpx_creative_field: ""
 helpx_description: Designer > Function graphs > Nodes reference for function graphs > Function node library > Random > Hash
@@ -8,28 +8,26 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Fonctions de hachage
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 81c39001686736d41614fd59247d53e6d8438def
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '154'
-ht-degree: 1%
-
+source-wordcount: '156'
+ht-degree: 2%
 ---
-
 
 # Fonctions de hachage
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Nœud de hachage : icon](hash-functions.resources/hash-icon.png "Nœud de hachage : icon"){width="200px"}
 
 <b>Fonctions In:</b> > Aléatoire
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -45,7 +43,7 @@ Lorsqu&#39;un nœud de hachage génère une valeur de plusieurs composants, chaq
 
 Versions disponibles, avec leur type d’entrée et de sortie :
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -72,20 +70,21 @@ Versions disponibles, avec leur type d’entrée et de sortie :
 
 ## Connecteurs d’entrée
 
-|  |  |
-| --- | --- |
-| <b>Entrée</b> | Valeur utilisée comme valeur de départ pour calculer la sortie pseudo-aléatoire. |
+| Nom | Description |
+| :-- | :-- |
+| **Entrée** | Valeur utilisée comme valeur de départ pour calculer la sortie pseudo-aléatoire. |
 
 ## Exemples
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
 ![Exemple de hachage 14](hash-functions.resources/hash14-example.png "Exemple de hachage 14"){zoomable="yes"}
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
+
 
 ![Exemple de hachage 32](hash-functions.resources/hash32-example.png "Exemple de hachage 32"){zoomable="yes"}
 

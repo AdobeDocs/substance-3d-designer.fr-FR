@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/release-notes/version-12-3.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/release-notes/version-12-3.html"
+breadcrumb-title: ""
 description: Consultez les notes de mise à jour de Substance 3D Designer version 12.3 pour en savoir plus sur les nouvelles fonctionnalités, les améliorations et les correctifs de bogues.
 helpx_creative_field: ""
 helpx_description: Designer > Release Notes > Version 12.3
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Version 12.3
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: ba25885fb45039d7cbdc79af4792a1fa0f83564a
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '1098'
 ht-degree: 0%
-
 ---
-
 
 # Version 12.3
 
@@ -57,13 +55,13 @@ Grâce aux sous-graphes et aux paramètres exposés, vous pouvez créer des acti
 
   ![](version-12-3.resources/visibleif.gif){width="600px"}
 
-* <b>Nouveaux nœuds dédiés à l’édition des courbes\
-  </b>Cette version apporte de nouveaux nœuds dédiés à l&#39;édition de courbes : la <b>courbe inverse</b> échange les deux extrémités d&#39;une courbe, la <b>subdivision de courbe</b> ajoute plus de vertex sur les segments selon deux méthodes, la <b>courbe de lissage </b> lisse tous les angles sur une courbe 2D et enfin la <b>courbe de décalage</b> gonfle ou dégonfle une courbe 2D, comme indiqué ci-dessous.<b>
+* <b>Nouveaux nœuds dédiés à l’édition des courbes</b>
+Cette version apporte de nouveaux nœuds dédiés à l&#39;édition des courbes : <b>la courbe inverse</b> permute les deux extrémités d&#39;une courbe, <b>la subdivision de courbe</b> ajoute plus de vertex sur les segments selon deux méthodes, <b>la courbe de lissage </b> lisse tous les angles sur une courbe 2D et enfin la <b>courbe de décalage</b> gonfle ou dégonfle une courbe 2D, comme indiqué ci-dessous.<b>
 
-  </b>
+
 
   ![](version-12-3.resources/curve-offset-4.gif){width="600px"}
-* <b>Nouvelle fenêtre de graphe </b>\
+* <b>Nouvelle fenêtre de graphe</b>\
   La fenêtre <b>Nouveau Graphe Substance model</b> est désormais également disponible pour les Graphes Substance models. Vous pouvez ajouter vos propres modèles ou sélectionner un modèle par défaut, puis saisir directement le nom de votre graphe et sélectionner le pack auquel le graphe sera ajouté.
 
   ![](version-12-3.resources/image2022-10-5-15-25-42.png){width="600px"}

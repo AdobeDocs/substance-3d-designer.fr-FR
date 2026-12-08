@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/interface/preferences-window/project-settings.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/preferences-window/project-settings.html"
+breadcrumb-title: ""
 description: Configurez les paramètres du projet dans les préférences de Substance 3D Designer pour personnaliser le comportement par défaut du projet.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Preferences window > Project settings
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Paramètres du projet
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9297416d538a70b80b8be3b2d23a3c442a79a23b
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: d4c661f684d4f1b5e6a62a3efc712310b6943785
 workflow-type: tm+mt
-source-wordcount: '2687'
+source-wordcount: '2670'
 ht-degree: 1%
-
 ---
-
 
 # Paramètres du projet
 
@@ -70,8 +68,8 @@ Le <b>mode de compatibilité</b> mettra en surbrillance les nœuds *non* compati
 |                                |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 |--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | <b>Moteur de rendu par défaut</b> | Ce paramètre vous permet de sélectionner le [rendu 3D](../../../interface/3d-view/3d-renderers/3d-renderers.md) qui doit être utilisé par défaut lors du démarrage d&#39;une *nouvelle* [vue 3D](../../../interface/3d-view/3d-view.md).<br><br>*Par défaut : par défaut (rendu prédéfini)* |
-| <b>shader par défaut</b> | Ce paramètre vous permet de sélectionner le shader qui doit être utilisé par défaut lors du démarrage d&#39;une *nouvelle* [vue 3D &#x200B;](../../../interface/3d-view/3d-view.md)<br><br>*Configuration par défaut : open_pbr.glslfx* |
-| <b>map d&#39;environnement par défaut</b> | Ce paramètre vous permet de sélectionner la texture qui doit être appliquée par défaut à l&#39;environnement lors du démarrage d&#39;une *nouvelle* [vue 3D &#x200B;](../../../interface/3d-view/3d-view.md)<br><br>*Par défaut : panorama\_map.hdr* |
+| <b>shader par défaut</b> | Ce paramètre vous permet de sélectionner le shader qui doit être utilisé par défaut lors du démarrage d&#39;une *nouvelle* [vue 3D ](../../../interface/3d-view/3d-view.md)<br><br>*Configuration par défaut : open_pbr.glslfx* |
+| <b>map d&#39;environnement par défaut</b> | Ce paramètre vous permet de sélectionner la texture qui doit être appliquée par défaut à l&#39;environnement lors du démarrage d&#39;une *nouvelle* [vue 3D ](../../../interface/3d-view/3d-view.md)<br><br>*Par défaut : panorama\_map.hdr* |
 | <b>Fichier d&#39;état par défaut</b> | Le fichier [vue 3D](../../../interface/3d-view/3d-view.md) **État de la Scène** inclut un certain nombre de paramètres pour la vue 3D, tels que la position de la caméra, l&#39;exposition de l&#39;environnement et le maillage. Il est utilisé pour stocker l&#39;état de la vue 3D afin que vous puissiez charger rapidement une scène adaptée à vos besoins. Les fichiers d&#39;état de scène utilisent l&#39;extension **\*.sbsscn**.Ce paramètre vous permet de sélectionner le fichier d&#39;état de Scène de données vue 3D qui doit être utilisé lors du démarrage d&#39;une nouvelle vue 3D.  **Alerte :** certaines mises à jour logicielles peuvent modifier la façon dont les états de scène sont enregistrés/chargés. Si la scène de données n&#39;est *pas restaurée correctement*, il est recommandé de définir manuellement l&#39;état souhaité de la scène de données et de *réexporter* le fichier d&#39;état de Scène de données que vous utilisez par défaut. <br><br>*Par défaut : vide (dans ce cas, un état de scène prédéfini est utilisé)* |
 | <b>État d&#39;éclairage par défaut</b> | Ce paramètre vous permet de sélectionner les lumières disponibles prédéfinies qui doivent être activées lors du démarrage d&#39;une nouvelle [vue 3D](../../../interface/3d-view/3d-view.md), *si aucun fichier n&#39;est défini* dans le champ **Fichier d&#39;état par défaut**<br><br>*Par défaut : Lumière ambiante uniquement* |
 
@@ -97,8 +95,8 @@ Exemple : si une ressource *myResource* dans le dossier *myFolder* est placée �
 | <b>Nom de ressource par défaut</b> | Ce paramètre vous permet de définir un **modèle de dénomination** par défaut qui sera utilisé pour les fichiers image de sortie. Les alias disponibles dans la [fenêtre de baking](../../../bakers/bakers.md) peuvent également être utilisés ici (par exemple, *$(maillage)*, *$(bakername)*, *$(udim)*, *$(custom)*)<br><br>*Par défaut : $(maillage)\_$(bakername)* |
 | <b>Paramètre prédéfini par défaut</b> | Lors de l&#39;ouverture de la [fenêtre de baking](../../../bakers/bakers.md), vous pouvez la **configurer** avec des bakers et des paramètres spécifiques en utilisant cette option pour pointer vers un fichier *JSON* prédéfini. Ce fichier peut être exporté à partir de la fenêtre de baking une fois qu&#39;il a été configuré selon vos besoins <br><br>*Par défaut : aucun* |
 | <b>mode de filtrage de nom</b> | L&#39;objet des scènes dont le nom doit être utilisé pour correspondre aux objets des scènes à faible et à fort poly :<ul data-preserve-html="true"> <li data-preserve-html="true">Nom de la géométrie : utilisez le nom de l&#39;objet géométrique du maillage</li> <li data-preserve-html="true">Nom du parent (hérité) : utilisez le nom du parent de l’objet géométrique du maillage (identique à celui utilisé dans Designer versions 14.1 et antérieures)</li> </ul>*Par défaut : nom de la géométrie* |
-| <b>Macros de nom de ressource</b> | Au lieu de l&#39;alias *$(bakername)*, vous pouvez utiliser vos propres chaînes de caractères pour [chaque baker](https://experienceleague.adobe.com/fr/docs/substance-3d/bakers/bakers-settings/bakers-settings).  Lorsque l&#39;alias ***$(personnalisé)*** est utilisé dans le nom d&#39;image de sortie pour un baker, il est remplacé par la chaîne de caractères correspondant à ce baker dans la liste. Si une cellule de la liste correspondant à un baker reste vide, l&#39;alias *$(personnalisé)* *ne sera pas* remplacé pour ce baker. Exemple : la valeur de &#39;c-maillage affectée au baker &#39;Map curvature depuis le maillage&#39; renommera automatiquement *t\_mymesh\_&#x200B;**$(personnalisé)*** en *t\_mymesh\_&#x200B;**c-maillage*** pour la sortie du baker Courbure à partir du Maillage *uniquement *<br><br>*Par défaut : aucun* |
-| <b>Filtre Nom des sous-maillages</b> | Lorsque vous utilisez l&#39;option **Correspondance par nom** dans les [bakers](../../../bakers/bakers.md), les parties des versions basse et haute définition d&#39;un maillage sont *correspondantes* si le nom de ces parties avant les **suffixes** définis est *identique*. Ce paramètre vous permet de définir vos propres suffixes en fonction de votre workflow spécifique. La correspondance de parties de maillages peut faire que les rayons ignorent la géométrie indésirable dans les opérations de baking. Exemple : l&#39;objet *body-torso&#x200B;**\_low*** dans le maillage *body.fbx* correspondrait à l&#39;objet *body-torso&#x200B;**\_high &#x200B;*** dans *body\_high.fbx,* *si ces objets existent* dans ces maillages *.**Par défaut : \_low (Maillage low poly) / \_high (Maillage high poly)*De même,**&#x200B;les faces arrière&#x200B;**peuvent être *sélectionnées ignoré* pour les parties d&#39;un maillage dont le nom inclut le &#x200B;** suffixe&#x200B;**défini, pour [les bakers spécifiques](https://experienceleague.adobe.com/fr/docs/substance-3d/bakers/bakers-settings/bakers-settings) qui incluent l&#39;option &#x200B;** Ignorer le dos**<br><br>* Par défaut : \_ignorebf *<br><br>* Remarque :* Les suffixes Ignorer le dos et Faible/Maillage high poly peuvent être *combinés dans n&#39;importe quel ordre* (par exemple *body-torso\_low\_ignorebf*) |
+| <b>Macros de nom de ressource</b> | Au lieu de l&#39;alias *$(bakername)*, vous pouvez utiliser vos propres chaînes de caractères pour [chaque baker](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/bakers-settings/bakers-settings).  Lorsque l&#39;alias ***$(personnalisé)*** est utilisé dans le nom d&#39;image de sortie pour un baker, il est remplacé par la chaîne de caractères correspondant à ce baker dans la liste. Si une cellule de la liste correspondant à un baker reste vide, l&#39;alias *$(personnalisé)* *ne sera pas* remplacé pour ce baker. Exemple : la valeur de &#39;c-maillage affectée au baker &#39;Map curvature depuis le maillage&#39; renommera automatiquement *t\_mymesh\_**$(personnalisé)*** en *t\_mymesh\_**c-maillage*** pour la sortie du baker Courbure à partir du Maillage *uniquement *<br><br>*Par défaut : aucun* |
+| <b>Filtre Nom des sous-maillages</b> | Lorsque vous utilisez l&#39;option **Correspondance par nom** dans les [bakers](../../../bakers/bakers.md), les parties des versions basse et haute définition d&#39;un maillage sont *correspondantes* si le nom de ces parties avant les **suffixes** définis est *identique*. Ce paramètre vous permet de définir vos propres suffixes en fonction de votre workflow spécifique. La correspondance de parties de maillages peut faire que les rayons ignorent la géométrie indésirable dans les opérations de baking. Exemple : l&#39;objet *body-torso**\_low*** dans le maillage *body.fbx* correspondrait à l&#39;objet *body-torso**\_high *** dans *body\_high.fbx,* *si ces objets existent* dans ces maillages *.**Par défaut : \_low (Maillage low poly) / \_high (Maillage high poly)*De même,**les faces arrière**peuvent être *sélectionnées ignoré* pour les parties d&#39;un maillage dont le nom inclut le **suffixe**défini, pour [les bakers spécifiques](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/bakers-settings/bakers-settings) qui incluent l&#39;option **Ignorer le dos**<br><br>* Par défaut : \_ignorebf *<br><br>* Remarque :* Les suffixes Ignorer le dos et Faible/Maillage high poly peuvent être *combinés dans n&#39;importe quel ordre* (par exemple *body-torso\_low\_ignorebf*) |
 
 ### Gestion des couleurs
 
@@ -120,9 +118,15 @@ Consultez la page [Gestion des couleurs](../../../color-management/color-managem
 
 ### Bibliothèque
 
-Cette section vous permet de <b>gérer le contenu personnalisé</b> de la [bibliothèque](../../../interface/the-library/the-library.md).
+Cette section vous permet de **gérer le contenu personnalisé** de la [bibliothèque](../../../interface/the-library/the-library.md).
 
-Le contenu de tous les dossiers répertoriés dans la liste <b>Chemins ajoutés</b> sera inclus dans la bibliothèque. Toute modification apportée au contenu est répercutée dans la bibliothèque, après une période d&#39;actualisation qui peut être définie dans l&#39;[&#128279;](../../../interface/preferences-window/preferences-window.md)onglet[Bibliothèque](../../../interface/preferences-window/preferences-window.md) de la fenêtre [Préférences](../../../interface/preferences-window/preferences-window.md).
+Le contenu de tous les dossiers répertoriés dans la liste **Chemins ajoutés** sera inclus dans la bibliothèque. Toute modification apportée au contenu est répercutée dans la bibliothèque, après une période d&#39;actualisation qui peut être définie dans l&#39;[onglet[Bibliothèque](../../../interface/preferences-window/preferences-window.md)](../../../interface/preferences-window/preferences-window.md) de la fenêtre [Préférences](../../../interface/preferences-window/preferences-window.md).
+
+| Nom | Description |
+|:--|:--|
+| **Afficher les graphes dans la bibliothèque par défaut**<br>* Par défaut : coché&#x200B;* | Définissez l&#39;attribut **Afficher dans la bibliothèque** sur `Yes` par défaut pour les nouveaux graphes. |
+| **Afficher les ressources dans la bibliothèque par défaut**<br>* Par défaut : coché&#x200B;* | Définissez l&#39;attribut **Afficher dans la bibliothèque** sur `Yes` par défaut pour les ressources nouvelles ou importées. |
+| **Afficher les calques dans les documents Photoshop**<br>* Par défaut : coché&#x200B;* | Si un [document Photoshop](../../../resources/psd-resource/psd-resource.md) est inclus dans la bibliothèque, listez ses calques en tant qu&#39;éléments distincts en plus du document lui-même.<br>Cela s’applique également aux [plans de travail des fichiers Illustrator](../../../resources/ai-artboard-resource/ai-artboard-resource.md). |
 
 Dans les colonnes de la liste, vous trouverez des options vous donnant un contrôle plus précis sur la façon dont le contenu de ces dossiers est ajouté à la bibliothèque :
 
@@ -131,14 +135,6 @@ Dans les colonnes de la liste, vous trouverez des options vous donnant un contr�
 * **Exclure le modèle :** Les fichiers dont *name* correspond à l&#39;expression régulière d&#39;entrée Regex (expression régulière) sont *non* affichés dans la bibliothèque (par exemple `wip-*`). En savoir plus sur la syntaxe d&#39;expression régulière [ici](https://doc.qt.io/qt-5/qregularexpression.html#wildcardToRegularExpression)
 * **Exclure l&#39;extension :** les fichiers qui *incluent* la chaîne de texte d&#39;entrée ne sont *pas* affichés dans la bibliothèque. Les chaînes multiples doivent être séparées par `;` points-virgules. (E.g. `jpg;png;tif;fbx`)
 
-Si des packages SBS sont ajoutés à la bibliothèque, les **graphes** et les **ressources** qu&#39;elle contient peuvent être *affichés dans la bibliothèque* en tant qu&#39;entrées distinctes, si leur paramètre **Visible dans la bibliothèque** est défini sur &#39;Oui&#39;.\
-Des options sont disponibles pour définir si ce paramètre doit être défini sur &#39;Oui&#39; *par défaut* lors de la création/l&#39;ajout d&#39;un nouveau graphe ou d&#39;une nouvelle ressource dans un package.
-
-*Par défaut : coché*
-
-Si un document [Photoshop](https://www.adobe.com/fr/products/photoshop.html) (fichier\*.PSD) inclus dans la bibliothèque comporte <b>plusieurs calques</b>, une option vous permet d&#39;afficher le contenu de* chaque calque sous la forme d&#39;une entrée d&#39;image distincte* dans la bibliothèque.
-
-*Par défaut : coché*
 
 >[!NOTE]
 >

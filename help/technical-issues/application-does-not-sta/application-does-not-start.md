@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/technical-issues/application-does-not-start.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/technical-issues/application-does-not-start.html"
+breadcrumb-title: ""
 description: Résolvez les problèmes qui empêchent Substance 3D Designer de démarrer et trouvez des solutions pour lancer l’application.
 helpx_creative_field: ""
 helpx_description: Designer > Technical issues > Application does not start
@@ -8,25 +8,23 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: L’application ne démarre pas
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 734525cdd187aac666168f8a9e1f9e49f3dad03e
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '828'
 ht-degree: 1%
-
 ---
-
 
 # L’application ne démarre pas
 
 Cette page répertorie les causes courantes d’échec du démarrage de Substance 3D Designer et propose des étapes de dépannage pour chacune d’elles, regroupées par système d’exploitation :
 
-[Designer 15.0 et versions ultérieures](#version-15-0)
+[Designer 15.0 et versions ultérieures](#designer-150-and-higher)
 
-[Windows 10/11](#windows-10-11)
+[Windows 10/11](#windows-1011)
 
-[Windows 7/8/8.1](#windows-7-8)
+[Windows 7/8/8.1](#windows-7881)
 
 [Linux](#linux)
 
@@ -61,7 +59,7 @@ Vous pouvez essayer de remplacer la bibliothèque par une *version mise à jour*
 >
 > Configurations non prises en charge
 > 
-> Windows 10 n’est pas pris en charge. Pour en savoir plus, consultez la page [Configuration requise](../../getting-started/system-requirements/system-requirements.md).
+> Windows 10 n’est pas pris en charge. Pour en savoir plus, consultez la page [Configuration requise](../../before-you-start/system-requirements/system-requirements.md).
 > 
 > Les versions de Designer qui ont dépassé leur période de maintenance ne sont pas prises en charge. Ces versions peuvent ne plus fonctionner de manière fiable si des modifications importantes sont apportées au système, telles que des mises à niveau du système d’exploitation.
 
@@ -82,7 +80,7 @@ Si la mise à niveau vers Windows 10 n&#39;est pas possible, *ne mettez pas à j
 >
 > Configurations non prises en charge
 > 
-> Veuillez noter que Windows 7, Windows 8 et Windows 8.1 ne sont *pas officiellement pris en charge*. Pour en savoir plus, consultez la page [Configuration requise](../../getting-started/system-requirements/system-requirements.md).
+> Veuillez noter que Windows 7, Windows 8 et Windows 8.1 ne sont *pas officiellement pris en charge*. Pour en savoir plus, consultez la page [Configuration requise](../../before-you-start/system-requirements/system-requirements.md).
 
 ## Linux
 
@@ -210,4 +208,4 @@ N&#39;oubliez pas que `progl` peut être instable. Il convient donc de tenter ce
 
 >[!WARNING]
 >
-> Veuillez noter que les distributions basées sur Arch de Linux ne sont *pas prises en charge*. Pour en savoir plus, consultez la page [Configuration requise](../../getting-started/system-requirements/system-requirements.md).
+> Veuillez noter que les distributions basées sur Arch de Linux ne sont *pas prises en charge*. Pour en savoir plus, consultez la page [Configuration requise](../../before-you-start/system-requirements/system-requirements.md).

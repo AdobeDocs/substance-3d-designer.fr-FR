@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/interface/3d-view/camera/post-effects.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view/camera/post-effects.html"
 breadcrumb-title: ""
 description: Appliquez des effets de post-traitement à la caméra de vue 3D pour une prévisualisation et une visualisation du matériau améliorées.
 helpx_creative_field: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Effets de post-traitement
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '722'
+source-wordcount: '727'
 ht-degree: 4%
 ---
 
@@ -22,9 +22,9 @@ ht-degree: 4%
 
 Dans les propriétés de caméra, vous pouvez activer les effets de post-traitement pour améliorer les rendus ou vérifier des propriétés de matériau spécifiques.
 
-Ces effets sont développés en interne et ne sont disponibles que pour le pixelliseur et les [rendus](../../../../interface/3d-view/3d-renderers/3d-renderers.md) Pathtracer GPU.
+Ces effets sont développés en interne et ne sont disponibles que pour les [systèmes de rendu](../../../../interface/3d-view/3d-renderers/3d-renderers.md) de la pixellisation et du traceur de chemin GPU.
 
-Tout effet de post activé au moment de l&#39;enregistrement des [ressources Scène 3D](../../../../resources/3d-scene-resource/3d-scene-resource.md) ou des [fichiers d&#39;état de scène](../../../../working-with-3d-scenes/working-with-3d-scenes.md) sera enregistré comme faisant partie de l&#39;état de scène.
+Tout effet de post activé au moment de l&#39;enregistrement des [ressources Scène 3D](../../../../resources/3d-scene-resource/3d-scene-resource.md) ou des [fichiers d&#39;état de scène](../../../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) sera enregistré comme faisant partie de l&#39;état de scène.
 
 ## Mappage de tons
 

@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/interface/customizing-your-workspace.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/customizing-your-workspace.html"
+breadcrumb-title: ""
 description: Découvrez comment personnaliser votre espace de travail dans Substance 3D Designer pour optimiser vos préférences de workflow et de mise en page.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Customizing your workspace
@@ -8,27 +8,25 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Personnalisation de votre espace de travail
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9297416d538a70b80b8be3b2d23a3c442a79a23b
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '820'
 ht-degree: 0%
-
 ---
-
 
 # Personnalisation de votre espace de travail
 
 Cette page présente la façon d&#39;organiser les panneaux dans l&#39;interface utilisateur de [Adobe Substance 3D Designer](https://www.adobe.com/fr/products/substance3d-designer.html) et d&#39;utiliser leurs fonctionnalités pour améliorer vos workflows.
 
-<table>
-<tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
-
 ## menu Windows
 
 Ce menu vous permet de gérer les principaux éléments de l’interface utilisateur de Designer. Chaque option est décrite dans la section <b>Windows</b> de [cette page](../the-main-toolbar/the-main-toolbar.md) à propos de la barre d&#39;outils principale. Ici, nous allons fournir des concepts supplémentaires liés à ce menu.
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="70.00%" style="border: 0;" valign="top">
 
 ### Afficher/Masquer une vue
 
@@ -44,27 +42,31 @@ Les options <b>Nouvel Explorateur</b>, <b>Nouvelle vue 3D</b> et <b>Nouvelle vue
 * Si des docks vides ne sont *pas* disponibles, un *nouveau dock* est créé pour contenir la nouvelle vue
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
-![Menu Windows](customizing-your-workspace.resources/windows-menu-1.png "Menu Windows")
+![Menu Windows](customizing-your-workspace.resources/windows-menu-1.png "Menu Windows"){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-## Redimensionnement des docks
++++ Redimensionnement des docks
 
 Les docks peuvent être redimensionnés en déplaçant l’un de leurs bords. Les autres quais seront redimensionnés dynamiquement pour s’adapter.
 
 ![Redimensionnement des quais](customizing-your-workspace.resources/interface-customisation-resize.gif "Redimensionnement des quais")
 
-## Déplacement des docks
++++
+
++++ Déplacement des docks
 
 Tout dock peut être déplacé autour de la fenêtre principale à l&#39;aide de sa *barre de titre*. Selon l’emplacement vers lequel le dock est déplacé, les docks seront redimensionnés pour s’adapter.
 
 ![Déplacement des quais](customizing-your-workspace.resources/interface-customisation-move.gif "Déplacement des quais")
 
-## Tabulation des docks
++++
+
++++ Tabulation des docks
 
 Les docks peuvent être empilés dans des onglets. Cela est utile pour enregistrer des vues d’écran ou des vues agrégées qui sont liées les unes aux autres d’une manière ou d’une autre.
 
@@ -72,7 +74,9 @@ Vous pouvez activer la tabulation des docks en déplaçant un dock à l&#39;aide
 
 ![Tabbing docks](customizing-your-workspace.resources/interface-customisation-tab.gif "Tabbing docks")
 
-## Désancrage
++++
+
++++ Désancrage
 
 Un dock peut être désancré dans une *fenêtre flottante* qui peut être redimensionnée et déplacée hors de la fenêtre principale, y compris vers un autre écran.
 
@@ -81,9 +85,12 @@ Cela peut se faire de deux manières :
 * Déplacer le dock à l&#39;aide de sa *barre de titre* et le placer *hors de la fenêtre principale* ou sur une zone de la fenêtre principale qui n&#39;est *pas un dock*. Vous pouvez réancrer ce dock en le déplaçant sur un autre dock *dans la fenêtre principale* ou en cliquant sur le bouton <b>![](customizing-your-workspace.resources/dock-icons-redock.png) Réancrer</b> ;
 * Cliquez sur le bouton <b>![](customizing-your-workspace.resources/dock-icons-undock.png) Annuler l&#39;ancrage</b>. Un dock non ancré avec cette méthode peut *être réancré* uniquement en cliquant sur le bouton <b>![](customizing-your-workspace.resources/dock-icons-redock.png) Réancrer</b>.
 
+
 ![Désancrage](customizing-your-workspace.resources/interface-customisation-undock.gif "Désancrage")
 
-## Agrandissement des quais
++++
+
++++ Agrandissement des quais
 
 Tout dock peut être agrandi pour s&#39;adapter à la zone ou à sa *fenêtre parent* :
 
@@ -116,7 +123,9 @@ Les docks agrandis peuvent être réduits à la taille et à l&#39;emplacement q
 
 ![Agrandissement des quais](customizing-your-workspace.resources/interface-customisation-maximise.gif "Agrandissement des quais")
 
-## Épingler les docks
++++
+
++++ Épingler les docks
 
 L&#39;épinglage d&#39;un dock *empêche son remplissage* avec un autre contenu ou une vue différente.
 
@@ -134,7 +143,9 @@ L’épinglage des docks vous permet d’effectuer les opérations suivantes :
 
 ![Épingler les docks](customizing-your-workspace.resources/interface-customisation-pin.gif "Épingler les docks")
 
-## Fermeture des docks
++++
+
++++ Fermeture des docks
 
 Tout dock peut être fermé en cliquant sur son bouton ![](customizing-your-workspace.resources/dock-icons-close.png) <b>Fermer</b>.
 
@@ -145,3 +156,5 @@ L&#39;interface utilisateur entière peut être réinitialisée dans sa mise en 
 Leur état d&#39;affichage sera également réinitialisé, ce qui signifie que les docks fermés peuvent être *rouverts* (par exemple, vue 3D) et que les docks affichés peuvent être *fermés* (par exemple, Console, Gestionnaire de dépendances, docks créés par des plug-ins).
 
 ![Réinitialiser la mise en page](customizing-your-workspace.resources/interface-customisation-reset.gif "Réinitialiser la mise en page")
+
++++

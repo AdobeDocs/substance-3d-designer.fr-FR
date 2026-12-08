@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
 breadcrumb-title: ""
 description: Utilisez le nœud Courbe pour ajuster les valeurs de texture à l’aide de courbes personnalisables afin de contrôler avec précision la couleur et la luminosité.
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: Courbe
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '611'
+source-wordcount: '608'
 ht-degree: 2%
 ---
 
@@ -79,31 +78,29 @@ Afin d&#39;obtenir des résultats précis, les nœuds de courbe offrent différe
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-5-36.png)
+![](curve.resources/curvepointsmodes.gif){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-![](curve.resources/image2017-2-17-14-13-27.png) Réinitialisez le mode de point à la valeur par défaut.
+![](curve.resources/reset.png){width="20px"} Réinitialisez le mode de point à la valeur par défaut.
 
-![](curve.resources/image2017-2-17-14-12-6.png) Verrouillez/déverrouillez les 2 gestionnaires Bézier afin que l&#39;utilisateur puisse les déplacer ensemble ou indépendamment.
+![](curve.resources/lock.png){width="20px"} Verrouillez/déverrouillez les 2 gestionnaires Bézier afin que l&#39;utilisateur puisse les déplacer ensemble ou indépendamment.
 
-![](curve.resources/image2017-2-17-14-14-0.png) Les deux côtés du point sont contrôlés par un gestionnaire Bézier.
+![](curve.resources/bezier_both.png){width="20px"} Les deux côtés du point sont contrôlés par un gestionnaire Bézier.
 
-![](curve.resources/image2017-2-17-14-16-22.png) Le côté droit du point est contrôlé par un gestionnaire Bézier tandis que le côté gauche reste plat.
+![](curve.resources/bezier_r.png){width="20px"} Le côté droit du point est contrôlé par un gestionnaire Bézier tandis que le côté gauche reste plat.
 
-![](curve.resources/image2017-2-17-14-18-25.png) Le côté gauche du point est contrôlé par un gestionnaire Bézier tandis que le côté droit reste plat.
+![](curve.resources/bezier_l.png){width="20px"} Le côté gauche du point est contrôlé par un gestionnaire Bézier tandis que le côté droit reste plat.
 
-![](curve.resources/image2017-2-17-14-19-32.png) Les côtés des points restent plats
-
-![](curve.resources/curvepointsmodes.gif)
+![](curve.resources/flat.png){width="20px"} Les côtés des points restent plats
 
 ### Afficher l’histogramme d’entrée
 
-Vous pouvez afficher/masquer l&#39;histogramme de votre saisie en cliquant simplement sur ![](curve.resources/image2017-2-17-14-50-13.png)
+Vous pouvez afficher/masquer l&#39;histogramme de votre saisie en cliquant sur ![](curve.resources/histogram.png){width="20px"}.
 
-![](curve.resources/image2017-2-17-14-48-35.png)
+![](curve.resources/input_histogram.png)
 
 ### Contrôle individuel de chaque couche (entrée de couleur)
 
@@ -118,44 +115,26 @@ Sélectionnez simplement la courbe que vous souhaitez ajuster dans la liste dér
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-52-43.png)
+![](curve.resources/channels_curves.png){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-En mode Courbe RGB, vous pouvez masquer/afficher les courbes de couche individuelles en appuyant/déplaçant ![](curve.resources/image2017-2-17-14-55-0.png) :
+En mode Courbe RGB, vous pouvez basculer les courbes de canal individuelles en cliquant sur ![](curve.resources/channels.png){width="20px"}.
 
-![](curve.resources/image2017-2-17-14-55-38.png)
+
 
 ### Alignement, mise en miroir et inversion
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
 Si vous cliquez avec le bouton droit de la souris sur la vue Courbe, vous obtiendrez d&#39;autres options.
 
-<b>Aligner en haut :</b> alignez les points sélectionnés horizontalement sur le plus haut.
-
-<b>Aligner au milieu :</b> alignez les points sélectionnés horizontalement sur l&#39;height moyen de la sélection.
-
-<b>Aligner en bas :</b> alignez les points sélectionnés horizontalement sur le point le plus bas.
-
-</td>
-<td width="50.00%" style="border: 0;" valign="top">
-
-![](curve.resources/image2017-6-27-16-11-9.png)
-
-</td>
-</tr>
-</table>
-
-<b>Répartir horizontalement/verticalement :</b> répartir les points sur l&#39;axe sélectionné
-
-<b>Symétrie horizontale/verticale :</b> inversez les points sélectionnés en fonction de l&#39;axe sélectionné.
-
-<b>Symétrie horizontale/verticale :</b> reflète la totalité de la courbe, en fonction de l&#39;axe sélectionné
+* **Aligner en haut :** alignez les points sélectionnés horizontalement sur le plus haut.
+* **Aligner au milieu :** alignez les points sélectionnés horizontalement sur l&#39;height moyen de la sélection.
+* **Aligner en bas :** alignez les points sélectionnés horizontalement sur le point le plus bas.
+* **Répartir horizontalement/verticalement :** répartir les points sur l&#39;axe sélectionné
+* **Symétrie horizontale/verticale :** inversez les points sélectionnés en fonction de l&#39;axe sélectionné.
+* **Symétrie horizontale/verticale :** reflète la totalité de la courbe, en fonction de l&#39;axe sélectionné
 
 ### Raccourcis clavier
 
@@ -170,7 +149,7 @@ Tracez une zone de sélection.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/ctrl.gif)
+![](curve.resources/lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -187,7 +166,7 @@ Contraindre le mouvement sur l’axe X ou Y.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/shift.gif)
+![](curve.resources/shift_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -204,21 +183,33 @@ Rompez temporairement les poignées pour les déplacer indépendamment.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/altclick.gif)
+![](curve.resources/alt_lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
 </table>
 
+<table>
+<tr style="border: 0;">
+<td style="border: 0;" valign="top">
+
 ### Réglage du cadrage de la courbe
 
 Lors de l’ajustement des gestionnaires, vous pouvez vous trouver dans un cas où un gestionnaire passe par-dessus la vue de courbe.
 
-Dans ce cas, vous pouvez utiliser le bouton ![](curve.resources/image2017-2-20-19-11-53.png) pour adapter la taille au contenu.
+Dans ce cas, vous pouvez utiliser le bouton ![](curve.resources/fit.png){width="20px"} pour adapter la taille au contenu.
 
-Le bouton ![](curve.resources/image2017-2-20-19-12-45.png) réinitialise le niveau de zoom à 1
+Le bouton ![](curve.resources/frame.png){width="20px"} réinitialise le niveau de zoom à 1.
 
-![](curve.resources/viewzoom.gif)
+</td>
+<td style="border: 0;" valign="top">
+
+![](curve.resources/adjust_frame.gif){zoomable="yes" align="right"}
+
+</td>
+</tr>
+</table>
+
 
 ## Connecteurs d’entrée
 

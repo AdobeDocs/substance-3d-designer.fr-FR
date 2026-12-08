@@ -1,10 +1,9 @@
 ---
-hold: true
 title: Version 16.1
 description: Consultez les notes de mise à jour de Substance 3D Designer version 16.1 pour en savoir plus sur les nouvelles fonctionnalités, les améliorations et les correctifs de bogues.
-source-git-commit: 2edba2729962f6fcca089e1657a65f15931c4e51
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1737'
 ht-degree: 0%
 ---
 
@@ -12,7 +11,7 @@ ht-degree: 0%
 
 Cette version 16.1 offre un tout nouveau design de graphe pour une meilleure lisibilité, une exportation native MaterialX pour utiliser vos matériaux dans n’importe quel pipeline compatible, et l’importation de fichiers Illustrator pour réutiliser votre illustration vectorielle directement dans vos graphes. Elle introduit également de nouvelles options de redimensionnement pour les bitmaps.
 
-*Date de publication : 20 novembre*
+*Date de publication : 8 décembre 2026*
 
 <img src="./version-16-1.resources/version-16-1-banner.png" alt="Bannière Substance 3D Designer version 16.1" style="margin-top: 32px; margin-bottom: 32px">
 
@@ -185,7 +184,7 @@ Les icônes de graphe sont désormais générées avec nos nouveaux [rendus 3D](
 
 ### 16.1.0
 
-*(Publié Le 20 Novembre)*
+*(Publié Le 8 Décembre 2026)*
 
 ### Ajouté
 
@@ -194,6 +193,7 @@ Les icônes de graphe sont désormais générées avec nos nouveaux [rendus 3D](
 * [vue 3D] Renommez « Pathtracer GPU » en « GPU path tracer ».
 * [Bitmap] Ajoutez des options de redimensionnement au nœud Bitmap (mode de redimensionnement, alignement, couleur de remplissage)
 * [Bitmap] Mise à jour des descriptions des paramètres de nœud Bitmap
+* [Moteur] Mise à jour vers la version 9.7.0
 * [Export] Exporter les graphes de Substance sous MaterialX
 * [Exporter] Masquer la zone de liste déroulante Espace colorimétrique
 * [Exporter] Renommez l’onglet « Lot » en « textures par lot »
@@ -223,7 +223,7 @@ Les icônes de graphe sont désormais générées avec nos nouveaux [rendus 3D](
 * [Propriétés] Générez des icônes de graphe avec le nouveau moteur de rendu vue 3D
 * [Propriétés] Renommez l’attribut d’espace colorimétrique « NormalXYZ » en « DirectX/OpenGL ».
 * [Rechercher] Rendre les outils de recherche toujours visibles dans le graphe
-* [SVG] Ajout d’un vocabulaire de stylet de construction cosmétique et refactorisation des modificateurs de forme et de tracé
+* [SVG] Commentaires du curseur pour le widget de transformation
 * [SVG] Générateur de tracés amélioré
 * [SVG] Générateur de forme amélioré
 * [SVG] Prise en charge complète du verrouillage du rapport L/H des formes
@@ -252,6 +252,7 @@ Les icônes de graphe sont désormais générées avec nos nouveaux [rendus 3D](
 * [Importation] Les vignettes ne sont pas centrées dans la boîte de dialogue Sélectionner des images (macOS uniquement)
 * [Bibliothèque] crash aléatoire lors du calcul des vignettes de graphe
 * [PSD] Les fichiers portant l’extension .PSD (en majuscules) ne sont pas importés en tant que fichiers .psd
+* [Ressources] La liaison d’un pack en tant que ressource lie également son contenu
 * [Search] Correction des problèmes de recherche flous
 * [SVG] L’aperçu du dessin de forme et de tracé ignore les couleurs de fond et de contour actuelles
 * [UI] La boîte de dialogue « Gestionnaire de plug-ins » n’a pas de barre de titre et ne peut pas être déplacée (macOS uniquement)

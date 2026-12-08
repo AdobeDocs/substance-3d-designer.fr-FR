@@ -10,9 +10,9 @@ helpx_tags: ""
 title: vue 3D - Fenêtre contextuelle Displacement
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
-source-wordcount: '499'
+source-wordcount: '501'
 ht-degree: 2%
 ---
 
@@ -67,7 +67,7 @@ par maillage ou par matériau.
 
 ### Par maillage
 
-Lors de l&#39;utilisation du rendu [Pixelliseur](../3d-renderers/3d-renderers.md#rasterizer) ou [Pathtracer GPU](../3d-renderers/3d-renderers.md#gpu-pathtracer), chaque objet Maillage de la scène a un *séparateur*
+Lors de l&#39;utilisation du rendu [Pixelliseur](../3d-renderers/3d-renderers.md#rasterizer) ou [Traceur de chemin GPU](../3d-renderers/3d-renderers.md#gpu-path-tracer), chaque objet Maillage de la scène de données a un *séparateur*
 valeur de subdivision.
 
 La subdivision est contextuelle : elle est optimisée de sorte que seule une surface présente une *valeur d&#39;height non uniforme* ou
@@ -93,7 +93,7 @@ Valeur ou texture height.
 Vous pouvez visualiser le résultat de la tessellation en vérifiant la **structure filaire** du maillage.<br>
 Les étapes permettant d’afficher la structure filaire de chaque moteur de rendu sont décrites ci-dessous :
 
-### Pixellisation/Pathtracer GPU
+### Traceur de pixellisation/GPU
 
 Utilisez la commande <img src="../3d-view.resources/3d-view-scene-toolbar-render-settings.png" width="22" /> **Paramètres de rendu**
  , puis dans le dock Propriétés, accédez à **Paramètres de rendu > Mode diagnostic** et sélectionnez la **Structure filaire

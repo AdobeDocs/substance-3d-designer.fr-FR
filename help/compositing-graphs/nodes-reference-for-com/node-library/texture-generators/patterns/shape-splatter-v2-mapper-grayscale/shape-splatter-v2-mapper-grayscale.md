@@ -1,7 +1,7 @@
 ---
 title: Mappeur d’éclaboussures de forme v2 en niveaux de gris
 description: Designer > graphes de composition de Substance > Référence des nœuds pour les graphes de composition de Substance > Bibliothèque de nœuds > Générateur > Motif > Éclaboussure de forme v2, mappeur de niveaux de gris
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '1766'
 ht-degree: 0%
@@ -41,9 +41,9 @@ Voir aussi [Couleur du mappeur v2 des éclaboussures de forme](../shape-splatter
 
 >[!TIP]
 > 
-> L&#39;exemple de matériau [&#128279;](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md#material-sample) **&#39;Rusty bolts&#39;** est disponible pour commencer avec les nœuds Shape Splatter v2.
+> L&#39;exemple de matériau ](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md#material-sample) [**&#39;Rusty bolts&#39;** est disponible pour commencer avec les nœuds Shape Splatter v2.
 > 
-> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md)
+> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 <a name="inputs"></a>
 

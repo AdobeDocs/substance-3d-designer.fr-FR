@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: Apprenez à utiliser des tracés et des outils spline pour créer des motifs procéduraux et des formes organiques dans vos graphes.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Utilisation des Outils spline de tracé
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -34,7 +33,7 @@ Chacun peut créer des formes fermées ou ouvertes.
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### Sortie du nœud
 
@@ -43,7 +42,7 @@ Les nœuds produisent des images qui contiennent des <b>données codées</b> rep
 Par exemple, l&#39;image de droite représente l&#39;image en sortie par un nœud de type [Polygone des tracés](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md).
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Sortie du polygone des tracés](working-with-path-and-spline-tools.resources/PathsPolygon_Data.jpg "Sortie du polygone des tracés")
 
@@ -57,7 +56,7 @@ Lorsque vous travaillez avec des tracés et des splines, vous pouvez prévisuali
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### interaction vue 2D
 
@@ -66,7 +65,7 @@ Un grand nombre de nœuds dans l&#39;ensemble d&#39;outils permettent d&#39;effe
 Par exemple, les nœuds de génération de splines tels que [Spline (cubique)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md) ou [Spline (polyquadratique)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md) vous permettent de déplacer les points de contrôle des splines. Pour les tracés, le [Quad Transforme on Path](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md) comporte des commandes similaires lorsqu&#39;il est sélectionné.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Spline cubique en vue 2D](working-with-path-and-spline-tools.resources/SplineCubic-Demo.gif "Spline cubique en vue 2D")
 
@@ -108,7 +107,7 @@ Un traitement plus complexe peut être effectué sur chaque point d&#39;un trac�
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### Nœud Aperçu des tracés
 
@@ -118,7 +117,7 @@ Ce nœud n&#39;a pas de sorties. Double-cliquez sur LMB sur le nœud pour affich
 Les tracés distincts ont une couleur unique dans l’aperçu pour distinguer facilement chaque tracé.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Nœud d&#39;aperçu des chemins](working-with-path-and-spline-tools.resources/paths_preview_node.png "Nœud d&#39;aperçu des chemins")
 

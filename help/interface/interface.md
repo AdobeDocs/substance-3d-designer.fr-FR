@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/interface.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface.html"
+breadcrumb-title: ""
 description: Découvrez l’interface de l’espace de travail Substance 3D Designer, notamment les affichages, les panneaux et les options de personnalisation.
 helpx_creative_field: ""
 helpx_description: Designer > Workspace
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Espace de travail
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 65a0ec6dc38e7595406c0c531be72ad1670dfb86
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 68f4e265ed6bfff47965698b9cee1dfe444bc5b6
 workflow-type: tm+mt
-source-wordcount: '504'
+source-wordcount: '528'
 ht-degree: 1%
-
 ---
-
 
 # Espace de travail
 
@@ -24,35 +22,7 @@ L&#39;espace de travail est divisé en zones distinctes appelées <b>docks</b>, 
 
 Voici la disposition de dock par défaut de Designer :
 
-![Fenêtre principale de Substance 3D Designer](interface.resources/interface-overview.jpg "Fenêtre principale de Substance 3D Designer")
-
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
-Menu principal et barre d&#39;outils <b>1</b>
-
-explorateur <b>2</b>
-
-vue du graphe <b>3</b>
-
-</td>
-<td style="border: 0;" valign="top">
-
-Propriétés <b>4</b>
-
-vue 2D <b>5</b>
-
-</td>
-<td style="border: 0;" valign="top">
-
-vue 3D <b>6</b>
-
-Bibliothèque <b>7</b>
-
-</td>
-</tr>
-</table>
+![Fenêtre principale de Substance 3D Designer](interface.resources/interface-main-window.jpg "Fenêtre principale de Substance 3D Designer")
 
 >[!NOTE]
 >
@@ -60,7 +30,7 @@ Bibliothèque <b>7</b>
 > 
 > Designer acquiert l&#39;échelle spécifique des éléments d&#39;interface utilisateur *à partir du système d&#39;exploitation*. Par conséquent, tout réglage de la mise à l’échelle de l’interface utilisateur doit être effectué dans les paramètres d’affichage du système d’exploitation.
 > 
-> Pour vous assurer que les paramètres d&#39;affichage sont appliqués correctement dans Designer, *déconnectez-vous* de votre session utilisateur du système d&#39;exploitation et reconnectez-vous après avoir modifié ces paramètres.
+> Pour les systèmes Windows : pour vous assurer que les paramètres d&#39;affichage sont appliqués correctement dans Designer, *déconnectez-vous* de votre session utilisateur OS et reconnectez-vous après avoir modifié ces paramètres.
 
 <table>
 <tr style="border: 0;">
@@ -73,7 +43,7 @@ La barre d&#39;outils principale vous permet d&#39;accéder à des menus supplé
 </td>
 <td style="border: 0;" valign="top">
 
-![Menu principal et barre d&#39;outils](interface.resources/mainmenu-1.png "Menu principal et barre d&#39;outils")
+![Menu principal et barre d&#39;outils](interface.resources/interface-main-toolbar.png "Menu principal et barre d&#39;outils")
 
 </td>
 </tr>
@@ -85,38 +55,100 @@ La barre d&#39;outils principale vous permet d&#39;accéder à des menus supplé
 * <b>Windows :</b> vous permet de masquer ou d&#39;afficher n&#39;importe quelle fenêtre (certaines sont masquées par défaut) et de rétablir la disposition par défaut de la fenêtre.
 * <b>Aide :</b>permet d&#39;accéder à des informations supplémentaires et à des ressources en ligne, telles que Substance Academy ou ce site Web de documentation.
 
+## Menu principal et barre d’outils
+
+![Menu principal et barre d&#39;outils](interface.resources/interface-main-toolbar.png "Menu principal et barre d&#39;outils")
+
+La barre d&#39;outils principale est le point d&#39;accès à plusieurs fonctionnalités, paramètres et informations tels que les [Préférences](../interface/preferences-window/preferences-window.md).
+
+Il propose également quelques boutons pour les fonctions de base :
+* Création d’un graphe de Substance
+* Chargement d’un pack
+* Enregistrer tous les packages
+* Annulation et rétablissement d’actions à l’aide des piles de l’historique déroulant
+
+>[!NOTE]
+>
+>Sur **macOS**, le menu principal est déplacé vers la barre de menus macOS.
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
 ## Explorateur
 
-[La fenêtre de l&#39;Explorateur](the-explorer-window/the-explorer-window.md) est le principal moyen d&#39;interagir avec tout type de fichier et de ressource. Il offre plus d’options que le menu Fichier de la barre d’outils principale. C’est ici que commencent et terminent chaque session de travail.
+![Explorateur](interface.resources/interface-explorer.png "Explorateur"){zoomable="yes"}
 
-![Explorateur](interface.resources/explorer-4.png "Explorateur")
+La fenêtre de l&#39;Explorateur est le principal moyen de gérer [les packs](../before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md) et leurs [ressources](../resources/resources.md). C&#39;est ici que débutent et se terminent toutes les sessions de travail.
 
-## Vue du graphe
+[En savoir plus →](the-explorer-window/the-explorer-window.md)
 
-[Le dock de Vue du graphe](../interface/the-graph-view/the-graph-view.md) est la fenêtre la plus importante de Substance 3D Designer. Il affiche les réseaux nodaux de tout type de graphe disponible dans Designer ([graphes de Substance](../compositing-graphs/substance-compositing-graphs.md), [graphes de fonction de Substance](../function-graphs/function-graphs.md), [graphes FX-Map](../function-graphs/fxmaps/fxmaps.md)) et vous permet de les créer et de les modifier.
-
-![Vue du graphe](interface.resources/graph-6.png "Vue du graphe")
-
-## Propriétés
-
-Le [dock des propriétés](properties/properties.md) est la fenêtre la plus technique. Il est toujours contextuel et présente des curseurs, des listes déroulantes et d’autres éléments qui modifient le comportement d’une ressource ou d’un nœud sélectionné.
-
-![Propriétés](interface.resources/properties-15.jpg "Propriétés")
-
-## Vue 2D
-
-[vue 2D](../interface/2d-view/2d-view.md) est l&#39;outil de prévisualisation le plus simple. Cela fonctionne étroitement avec le Graphe : un double-clic sur n’importe quel nœud de la Vue du graphe affiche dans la vue 2D le résultat visuel.
-
-![vue 2D](interface.resources/2d-view-1.jpg "vue 2D")
-
-## Vue 3D
-
-[vue 3D](../interface/3d-view/3d-view.md) est la fenêtre d&#39;aperçu la plus interactive et la plus avancée. Contrairement à la vue 2D, elle utilise un certain nombre de cartes de sortie différentes pour effectuer le rendu d’un matériau complet. Cela signifie que toutes les couches sont représentées, comme Couleur de base, Normal et Rugosité.
-
-![vue 3D](interface.resources/3dview-3.jpg "vue 3D")
+</td>
+<td width="50%" style="border: 0;" valign="top">
 
 ## Bibliothèque
 
-[Le dock de bibliothèque](../interface/the-library/the-library.md) donne accès par défaut à tout le contenu inclus dans la bibliothèque Designer, ainsi qu&#39;à votre [contenu personnalisé](../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md).
+![Bibliothèque](interface.resources/interface-library.png "Bibliothèque"){zoomable="yes"}
 
-![Bibliothèque](interface.resources/library-3.jpg "Bibliothèque")
+Le dock Bibliothèque donne accès par défaut à tout le contenu inclus dans la bibliothèque Designer, ainsi qu&#39;à votre [contenu personnalisé](../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md).
+
+[En savoir plus →](the-library/the-library.md)
+
+</td>
+</tr>
+</table>
+
+
+## Vue du graphe
+
+Le dock de Vue du graphe est la fenêtre la plus importante de Substance 3D Designer. Il affiche les réseaux nodaux de tout type de graphe disponible dans Designer ([graphes de Substance](../compositing-graphs/substance-compositing-graphs.md), [graphes de fonction de Substance](../function-graphs/function-graphs.md), [graphes FX-Map](../function-graphs/fxmaps/fxmaps.md)) et vous permet de les créer et de les modifier.
+
+[En savoir plus →](the-graph-view/the-graph-view.md)
+
+![Vue du graphe](interface.resources/interface-graph-view.png "Vue du graphe")
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
+## Vue 2D
+
+La vue 2D est un viewport d’affichage de la sortie des nœuds et des ressources bitmap. Il propose plusieurs modes de vue et outils de contrôle.
+
+[En savoir plus →](2d-view/2d-view.md)
+
+![vue 2D](interface.resources/interface-2d-view.png "vue 2D"){zoomable="yes"}
+
+</td>
+<td width="50%" style="border: 0;" valign="top">
+
+## Vue 3D
+
+La vue 3D héberge une visualisation d’une Scène 3D pour prévisualiser les matériaux, avec des environnements interchangeables pour différentes conditions d’éclairage. Il présente nos systèmes de rendu 3D internes.
+
+[En savoir plus →](3d-view/3d-view.md)
+
+![vue 3D](interface.resources/interface-3d-view.png "vue 3D"){zoomable="yes"}
+
+</td>
+</tr>
+</table>
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="70%" style="border: 0;" valign="top">
+
+## Propriétés
+
+Le dock Propriétés est une liste contextuelle d’attributs, de paramètres réglables et de données brutes qui permet de contrôler et de modifier les propriétés du contenu dans les vues Explorateur, Vue du graphe et 3D.
+
+[En savoir plus →](properties/properties.md)
+
+</td>
+<td width="30%" style="border: 0;" valign="top">
+
+![Propriétés](interface.resources/interface-properties.png "Propriétés"){zoomable="yes"}
+
+</td>
+</tr>
+</table>

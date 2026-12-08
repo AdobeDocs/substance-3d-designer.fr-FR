@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/svg.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/svg.html"
 breadcrumb-title: ""
 description: Utilisez le nœud SVG pour importer et rendre des images vectorielles de SVG en tant que textures de création d’éléments graphiques évolutifs.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -75,7 +74,7 @@ Vous pouvez soit créer le nœud à partir de zéro, soit déposer un fichier de
 |  |  |
 | --- | --- |
 | <b>Mode colorimétrique</b> *Booléen* | Détermine le type de sortie du nœud, à retourner en couleur ou en niveaux de gris. |
-| <b>Couleur d&#39;arrière-plan</b> *Couleur/Niveaux De Gris* | Définit la couleur d’arrière-plan de l’image de sortie à utiliser sur les zones non couvertes par une forme vectorielle.   *Est remplacé par l&#39;entrée &#39;[Arrière-plan](#inputs)&#39; lorsque cette entrée est connectée.* |
+| <b>Couleur d&#39;arrière-plan</b> *Couleur/Niveaux De Gris* | Définit la couleur d’arrière-plan de l’image de sortie à utiliser sur les zones non couvertes par une forme vectorielle.   *Est remplacé par l&#39;entrée &#39;[Arrière-plan](#input-connectors)&#39; lorsque cette entrée est connectée.* |
 | <b>Chemin de ressource PKG</b> *Chaîne* | Chemin d&#39;accès à la [ressource SVG](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) référencée par le nœud.   Il est recommandé de ne pas taper manuellement, mais de copier une ressource de l&#39;explorateur et de la coller dans le champ de texte du paramètre, ou de glisser-déposer une ressource bitmap directement de l&#39;[Explorateur](../../../../interface/the-explorer-window/the-explorer-window.md) sur le nœud SVG dans le graphe. |
 
 ## Outils d’édition vectorielle

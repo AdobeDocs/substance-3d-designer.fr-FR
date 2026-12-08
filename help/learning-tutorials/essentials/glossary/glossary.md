@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/glossary.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/glossary.html"
 breadcrumb-title: ""
 description: Accédez au glossaire Substance 3D Designer pour trouver les définitions de termes, de concepts et de terminologie technique.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Glossaire
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '4579'
 ht-degree: 1%
@@ -23,7 +22,7 @@ ht-degree: 1%
 
 | | |
 |--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Scène 3D** | Collection d’objets et de données impliqués dans la représentation et l’animation d’une visualisation de l’espace 3D :<ul data-preserve-html="true"> <li data-preserve-html="true">[Maillages](#m)</li> <li data-preserve-html="true">[Matériaux](#m)</li> <li data-preserve-html="true">Caméras</li> <li data-preserve-html="true">Lumières</li> <li data-preserve-html="true">Animation</li> <li data-preserve-html="true">Simulations</li> <li data-preserve-html="true">...</li> </ul>[Les formats de fichiers les plus populaires](https://www.adobe.com/fr/products/substance3d/discover/3d-files-formats.html) pour stocker les scènes 3D incluent [USD](#u) de Pixar et FBX d&#39;Autodesk. Tous les formats de fichiers ne prennent pas en charge tous ces composants |
+| **Scène 3D** | Collection d’objets et de données impliqués dans la représentation et l’animation d’une visualisation de l’espace 3D :<ul data-preserve-html="true"> <li data-preserve-html="true">[Maillages](#m)</li> <li data-preserve-html="true">[Matériaux](#m)</li> <li data-preserve-html="true">Caméras</li> <li data-preserve-html="true">Lumières</li> <li data-preserve-html="true">Animation</li> <li data-preserve-html="true">Simulations</li> <li data-preserve-html="true">...</li> </ul>[Les formats de fichiers les plus populaires](https://www.adobe.com/products/substance3d/discover/3d-files-formats.html) pour stocker les scènes 3D incluent [USD](#u) de Pixar et FBX d&#39;Autodesk. Tous les formats de fichiers ne prennent pas en charge tous ces composants |
 
 ## A
 
@@ -41,7 +40,7 @@ ht-degree: 1%
 | | |
 |-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Baking** | Processus consistant à calculer des informations à partir d&#39;un modèle 3D et à stocker les résultats dans une [texture](#t). Les données sont placées dans la texture de données en fonction des [UV](#u) du modèle. |
-| **Base color** (Albédo) | Canal d&#39;un matériau [&#128279;](#m) défini à l&#39;aide du modèle de Métallique rugosité PBR [ombrage](#s).<br>La Base color spécifie la couleur d&#39;une surface sans aucune information d&#39;éclairage.<br><br>À ne pas confondre avec [Diffuse](#d). |
+| **Base color** (Albédo) | Canal d&#39;un matériau [](#m) défini à l&#39;aide du modèle de Métallique rugosité PBR [ombrage](#s).<br>La Base color spécifie la couleur d&#39;une surface sans aucune information d&#39;éclairage.<br><br>À ne pas confondre avec [Diffuse](#d). |
 | **Paramètre de base** | Paramètre commun à tous les nœuds d&#39;un graphe de Substance de données qui calculent un [bitmap](#b).<br><br>Il s&#39;agit notamment des aspects fondamentaux de l&#39;image bitmap, tels que sa résolution ([taille de sortie](#o)) et son [nombre de bits par pixel](#b) ([format de sortie](#o)), ou la façon dont l&#39;image bitmap est calculée, par exemple en mode [répétition](#t).<br><br>Les paramètres de base sont souvent [hérités](#i) d&#39;autres nœuds en amont ou du graphe hébergeant le nœud. |
 | **filtrage Bilinéaire** | Processus d&#39;interpolation utilisé en imagerie informatique lorsqu&#39;un [échantillon de texture](#t) n&#39;est pas effectué exactement au centre d&#39;un pixel.<br><br>Par exemple, cela peut se produire lorsqu&#39;une image est agrandie. |
 | **Nombre de bits par pixel** | Nombre de bits utilisés pour stocker la valeur d’un pixel dans une texture. Des nombres de bits par pixel plus élevés permettent de coder davantage de valeurs, ce qui produit des dégradés plus lisses.<br><br>Différents nombres de bits par pixel sont disponibles selon le type de la valeur : - Les valeurs d’Entier peuvent être codées à l’aide de 8 bits (0 à 255) ou de 16 bits (0 à 65 535). - Les Valeurs de point flottant peuvent être codées en utilisant 16 bits (+32767,9999 à -32768,0 ) ou 32 bits (-3,4E+38 à +3,4E+38)<br><br>Les images à faible plage dynamique utilisent des valeurs d’entier pour coder les étapes de 0 à 1. Les images de plage dynamique élevée utilisent des valeurs de point flottant pour coder des valeurs numériques brutes.<br><br>Dans les graphes de Substance, le nombre de bits par pixel est contrôlé par le paramètre [Format de sortie](#o). |
@@ -125,7 +124,7 @@ ht-degree: 1%
 | | |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **OpenGL** | API graphique 3D largement utilisée dans le développement de jeux vidéo et d’autres industries 3D.<br><br>OpenGL place l’origine d’une texture, c’est-à-dire sa coordonnée (0, 0), en *bas à gauche*, (Y vers le haut), tandis que l’API [DirectX](#d) la place en *haut à gauche* (Y vers le bas).<br><br>Cela signifie qu’une [map normal](#n) OpenGL a un *canal vert inversé* par rapport à la DirectX. En effet, le canal vert héberge la coordonnée Y des vecteurs normaux. |
-| **OpenPBR** | Un matériau open source [&#128279;](#m) développé par Adobe et Autodesk offrant une représentation unifiée des matériaux 3D dans toutes les applications et un aspect cohérent dans tous les moteurs de rendu 3D. [Cette page](../../../interface/3d-view/material-properties/material-properties.md) fournit plus de détails sur l&#39;implémentation dans Designer et la spécification officielle est disponible [ici](https://academysoftwarefoundation.github.io/OpenPBR/). |
+| **OpenPBR** | Un matériau open source [](#m) développé par Adobe et Autodesk offrant une représentation unifiée des matériaux 3D dans toutes les applications et un aspect cohérent dans tous les moteurs de rendu 3D. [Cette page](../../../interface/3d-view/material-properties/material-properties.md) fournit plus de détails sur l&#39;implémentation dans Designer et la spécification officielle est disponible [ici](https://academysoftwarefoundation.github.io/OpenPBR/). |
 | **OpenUSD** | Voir [USD](#u). |
 | **Format de sortie** | [Paramètre de base](#b) des nœuds dans un graphe de Substance qui décrit le [nombre de bits par pixel](#b) du nœud. |
 | **Taille de sortie** | [Paramètre de base](#b) des nœuds dans un graphe de Substance qui décrit la [résolution](#r) du nœud.<br><br>En savoir plus sur la taille de sortie dans cette [page dédiée](../../../compositing-graphs/output-size/output-size.md). |
@@ -149,8 +148,8 @@ ht-degree: 1%
 |-------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Moteur de rendu** | Programme qui traite les informations 3D telles que les lumières, les [maillages](#m) et les [matériaux](#m) pour créer des images 2D. |
 | **Rendu** (vue 3D) | Processus de calcul d&#39;une image en fonction des données d&#39;entrée, à l&#39;aide d&#39;un programme tel qu&#39;un [moteur de rendu](#r). |
-| **Résolution** | Quantité de pixels horizontalement et verticalement qui forment une [image bitmap](#b). Plus de pixels permettent de représenter des détails plus fins.<br><br>Dans les graphes de Substance, la résolution d&#39;une image bitmap calculée par un [nœud](#n) est contrôlée par le paramètre de base [Taille de sortie](#o) [&#x200B; du nœud.](#b) |
-| **Rugosité** | Canal d&#39;un matériau [&#128279;](#m) défini à l&#39;aide du modèle de Métallique rugosité PBR [ombrage](#s). La rugosité spécifie la rugosité d&#39;une surface, c&#39;est-à-dire les variations microscopiques de l&#39;height, également appelées *microfacettes*.<br><br>Une rugosité élevée donne un aspect mat, tandis qu&#39;une rugosité faible donne un aspect lisse et brillant.<br><br>C&#39;est l&#39;inverse de la [Brillance](#g). |
+| **Résolution** | Quantité de pixels horizontalement et verticalement qui forment une [image bitmap](#b). Plus de pixels permettent de représenter des détails plus fins.<br><br>Dans les graphes de Substance, la résolution d&#39;une image bitmap calculée par un [nœud](#n) est contrôlée par le paramètre de base [Taille de sortie](#o)[ du nœud.](#b) |
+| **Rugosité** | Canal d&#39;un matériau [](#m) défini à l&#39;aide du modèle de Métallique rugosité PBR [ombrage](#s). La rugosité spécifie la rugosité d&#39;une surface, c&#39;est-à-dire les variations microscopiques de l&#39;height, également appelées *microfacettes*.<br><br>Une rugosité élevée donne un aspect mat, tandis qu&#39;une rugosité faible donne un aspect lisse et brillant.<br><br>C&#39;est l&#39;inverse de la [Brillance](#g). |
 
 ## S
 

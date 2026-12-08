@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/resources/bitmap-resource/bitmap-painting-tools.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/bitmap-resource/bitmap-painting-tools.html"
+breadcrumb-title: ""
 description: Utilisez les outils de peinture bitmap de Substance 3D Designer pour effectuer des peintures directement sur les ressources bitmap à des fins d’édition de textures.
 helpx_creative_field: ""
 helpx_description: Designer > Resources > Bitmap resource > Bitmap painting tools
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Outils de peinture bitmap
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9b772dfaab124991f6c6420f451179304d2731cd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '1964'
 ht-degree: 0%
-
 ---
-
 
 # Outils de peinture bitmap
 
@@ -71,7 +69,7 @@ La fenêtre <b>Nouveau bitmap</b> s&#39;ouvre et vous permet de définir *nom*, 
 
 Les outils et options de peinture sont disposés dans les *barres d&#39;outils* du panneau [Vue 2D](../../../interface/2d-view/2d-view.md). Ces barres d&#39;outils peuvent être redéfinies l&#39;emplacement sur *n&#39;importe quel côté* du panneau ou sous forme de *barre d&#39;outils flottante*, en cliquant et en maintenant <b>LMB</b> sur leur *poignée* (affichée sous la forme d&#39;une triple ligne), puis en relâchant <b>LMB</b> à l&#39;emplacement souhaité.
 
-Deux barres d&#39;outils s&#39;affichent lorsque les outils de peinture sont activés : la [barre d&#39;outils de sélection d&#39;outils](#bitmappaintingtools-toolselectiontoolbar) et la barre d&#39;outils Options d&#39;outils, qui sont décrites ci-dessous.
+Deux barres d&#39;outils s&#39;affichent lorsque les outils de peinture sont activés : la [barre d&#39;outils de sélection d&#39;outils](#tool-selection-toolbar) et la barre d&#39;outils Options d&#39;outils, qui sont décrites ci-dessous.
 
 ## Barre d’outils de sélection d’outils
 
@@ -89,7 +87,7 @@ gomme <b>![](bitmap-painting-tools.resources/2dview-paintingtools-icon-eraser.pn
 
 ## Barre d’outils Options d’outil
 
-Les options des outils disponibles dans la [barre d&#39;outils de sélection d&#39;outils](#bitmappaintingtools-toolselectiontoolbar) se trouvent dans la barre d&#39;outils Options d&#39;outils, qui est placée par défaut *en haut* du panneau [Vue 2D](../../../interface/2d-view/2d-view.md).
+Les options des outils disponibles dans la [barre d&#39;outils de sélection d&#39;outils](#tool-selection-toolbar) se trouvent dans la barre d&#39;outils Options d&#39;outils, qui est placée par défaut *en haut* du panneau [Vue 2D](../../../interface/2d-view/2d-view.md).
 
 <table>
 <tr style="border: 0;">

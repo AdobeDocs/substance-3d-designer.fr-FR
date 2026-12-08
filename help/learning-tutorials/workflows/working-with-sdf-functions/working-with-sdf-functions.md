@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Utilisation des Fonctions SDF
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '2573'
 ht-degree: 0%
@@ -271,7 +270,7 @@ Vous pouvez ensuite coller la fonction que vous avez copiée à partir du nœud 
 Assurez-vous d&#39;ajuster la taille du cadre de délimitation **SDF** pour qu&#39;elle corresponde au [cadre de délimitation](#the-bounding-frame) que vous utilisiez dans le nœud de la visionneuse 3D, et assurez-vous que la forme est dessinée correctement.
 
 ![working-with-sdf-shape-splatter-v2.png](working-with-sdf-functions.resources/working-with-sdf-shape-splatter-v2.png)\
-*Forme éclaboussée v2 avec un **type de forme**&#x200B;défini sur `SDF function`. Notez que la taille du cadre de délimitation **SDF**&#x200B;a été ajustée pour s&#39;adapter à la forme.*
+*Forme éclaboussée v2 avec un **type de forme**défini sur `SDF function`. Notez que la taille du cadre de délimitation **SDF**a été ajustée pour s&#39;adapter à la forme.*
 
 >[!TIP]
 > 

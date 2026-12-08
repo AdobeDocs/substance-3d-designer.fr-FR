@@ -1,24 +1,24 @@
 ---
 title: Torsion (inexacte)
 description: Designer > graphes de composition de Substance > Référence des nœuds pour les graphes de composition de Substance > Bibliothèque de nœuds > Fonction SDF > Transforme > Torsion (inexact)
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '173'
-ht-degree: 1%
+source-wordcount: '175'
+ht-degree: 2%
 ---
 
 # Torsion (inexacte)
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 Icône ![Torsion (inexacte)](./3d-sdf-transform-twist.png "Torsion (inexacte)")
 
-<b>Entrée :</b> Fonction SDF > Transformer
+**Entrée :** Fonction SDF > Transformer
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -28,18 +28,16 @@ Tournez une forme SDF autour de son axe Z local entre un point de départ et un 
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../working-with-sdf-functions.md)
+> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entrées
 
-|  |  |
+| Nom | Description |
 | :--- | :--- |
-| <b>SDF</b> *Flottant* | Forme SDF d’entrée. |
-| <b>Angle</b> *Flottant* | Angle, en tours, de la rotation appliquée à la fin de la torsion. |
-| <b>Démarrer</b> *Flottant* | Position mondiale sur l’axe Z où commence la torsion. Tout le volume en dessous n’est pas tordu. |
-| <b>Fin</b> *Flottant* | Position mondiale sur l’axe Z à l’extrémité de la torsion. Tout le volume ci-dessus pivote uniformément selon l’angle spécifié. |
-| <b>P</b> *Flottant3* | Position espace monde transformée. Utilisez cette entrée pour appliquer des transformations supplémentaires à l&#39;aide des nœuds <b>Décalage P</b> et <b>Rotation P</b>.<br><br><i>Par défaut : position de l&#39;espace monde non transformé.</i> |
+| **SDF** *Flottant* | Forme SDF d’entrée. |
+| **Angle** *Flottant* | Angle, en tours, de la rotation appliquée à la fin de la torsion. |
+| **Démarrer** *Flottant* | Position mondiale sur l’axe Z où commence la torsion. Tout le volume en dessous n’est pas tordu. |
+| **Fin** *Flottant* | Position mondiale sur l’axe Z à l’extrémité de la torsion. Tout le volume ci-dessus pivote uniformément selon l’angle spécifié. |
+| **P** *Flottant 3* | Position espace monde transformée. Utilisez cette entrée pour appliquer des transformations supplémentaires à l&#39;aide des nœuds <b>Décalage P</b> et <b>Rotation P</b>.<br><br><i>Par défaut : position de l&#39;espace monde non transformé.</i> |
