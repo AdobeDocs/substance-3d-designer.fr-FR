@@ -250,7 +250,7 @@ Les lettres représentent *des ensembles distincts* de paramètres de base et de
 ## Exemple de projet
 
 <table style="border: 0">
-{{sample-héritage}}
+{{sample-inheritance}}
 </table>
 
 ## Résolution des problèmes d’héritage
