@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/interface/preferences-window/project-settings.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Configurez les paramètres du projet dans les préférences de Substance 3D Designer pour personnaliser le comportement par défaut du projet.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Preferences window > Project settings
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Paramètres du projet
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9297416d538a70b80b8be3b2d23a3c442a79a23b
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: d4c661f684d4f1b5e6a62a3efc712310b6943785
 workflow-type: tm+mt
-source-wordcount: '2687'
+source-wordcount: '2670'
 ht-degree: 1%
-
 ---
-
 
 # Paramètres du projet
 
@@ -120,9 +118,15 @@ Consultez la page [Gestion des couleurs](../../../color-management/color-managem
 
 ### Bibliothèque
 
-Cette section vous permet de <b>gérer le contenu personnalisé</b> de la [bibliothèque](../../../interface/the-library/the-library.md).
+Cette section vous permet de **gérer le contenu personnalisé** de la [bibliothèque](../../../interface/the-library/the-library.md).
 
-Le contenu de tous les dossiers répertoriés dans la liste <b>Chemins ajoutés</b> sera inclus dans la bibliothèque. Toute modification apportée au contenu est répercutée dans la bibliothèque, après une période d&#39;actualisation qui peut être définie dans l&#39;[&#128279;](../../../interface/preferences-window/preferences-window.md)onglet[Bibliothèque](../../../interface/preferences-window/preferences-window.md) de la fenêtre [Préférences](../../../interface/preferences-window/preferences-window.md).
+Le contenu de tous les dossiers répertoriés dans la liste **Chemins ajoutés** sera inclus dans la bibliothèque. Toute modification apportée au contenu est répercutée dans la bibliothèque, après une période d&#39;actualisation qui peut être définie dans l&#39;[&#128279;](../../../interface/preferences-window/preferences-window.md)onglet[Bibliothèque](../../../interface/preferences-window/preferences-window.md) de la fenêtre [Préférences](../../../interface/preferences-window/preferences-window.md).
+
+| Nom | Description |
+|:--|:--|
+| **Afficher les graphes dans la bibliothèque par défaut**<br>* Par défaut : coché&#x200B;* | Définissez l&#39;attribut **Afficher dans la bibliothèque** sur `Yes` par défaut pour les nouveaux graphes. |
+| **Afficher les ressources dans la bibliothèque par défaut**<br>* Par défaut : coché&#x200B;* | Définissez l&#39;attribut **Afficher dans la bibliothèque** sur `Yes` par défaut pour les ressources nouvelles ou importées. |
+| **Afficher les calques dans les documents Photoshop**<br>* Par défaut : coché&#x200B;* | Si un [document Photoshop](../../../resources/psd-resource/psd-resource.md) est inclus dans la bibliothèque, listez ses calques en tant qu&#39;éléments distincts en plus du document lui-même.<br>Cela s’applique également aux [plans de travail des fichiers Illustrator](../../../resources/ai-artboard-resource/ai-artboard-resource.md). |
 
 Dans les colonnes de la liste, vous trouverez des options vous donnant un contrôle plus précis sur la façon dont le contenu de ces dossiers est ajouté à la bibliothèque :
 
@@ -131,14 +135,6 @@ Dans les colonnes de la liste, vous trouverez des options vous donnant un contr�
 * **Exclure le modèle :** Les fichiers dont *name* correspond à l&#39;expression régulière d&#39;entrée Regex (expression régulière) sont *non* affichés dans la bibliothèque (par exemple `wip-*`). En savoir plus sur la syntaxe d&#39;expression régulière [ici](https://doc.qt.io/qt-5/qregularexpression.html#wildcardToRegularExpression)
 * **Exclure l&#39;extension :** les fichiers qui *incluent* la chaîne de texte d&#39;entrée ne sont *pas* affichés dans la bibliothèque. Les chaînes multiples doivent être séparées par `;` points-virgules. (E.g. `jpg;png;tif;fbx`)
 
-Si des packages SBS sont ajoutés à la bibliothèque, les **graphes** et les **ressources** qu&#39;elle contient peuvent être *affichés dans la bibliothèque* en tant qu&#39;entrées distinctes, si leur paramètre **Visible dans la bibliothèque** est défini sur &#39;Oui&#39;.\
-Des options sont disponibles pour définir si ce paramètre doit être défini sur &#39;Oui&#39; *par défaut* lors de la création/l&#39;ajout d&#39;un nouveau graphe ou d&#39;une nouvelle ressource dans un package.
-
-*Par défaut : coché*
-
-Si un document [Photoshop](https://www.adobe.com/fr/products/photoshop.html) (fichier\*.PSD) inclus dans la bibliothèque comporte <b>plusieurs calques</b>, une option vous permet d&#39;afficher le contenu de* chaque calque sous la forme d&#39;une entrée d&#39;image distincte* dans la bibliothèque.
-
-*Par défaut : coché*
 
 >[!NOTE]
 >

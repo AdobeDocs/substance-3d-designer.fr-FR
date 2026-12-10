@@ -1,24 +1,24 @@
 ---
 title: Intersection
 description: Designer > graphes de composition de Substances > Référence des nœuds pour les graphes de composition de Substances > Bibliothèque de nœuds > Fonction SDF > Opérateur > Intersection
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '75'
-ht-degree: 5%
+source-wordcount: '77'
+ht-degree: 7%
 ---
 
 # Intersection
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icône d&#39;intersection](./3d-sdf-op-intersection.png "Intersection")
 
-<b>Entrée :</b> Fonction SDF > Opérateur
+**Entrée :** Fonction SDF > Opérateur
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -28,15 +28,13 @@ Renvoie le volume commun à deux formes SDF, c&#39;est-à-dire le volume créé 
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../working-with-sdf-functions.md)
+> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entrées
 
-|  |  |
+| Nom | Description |
 | :--- | :--- |
-| <b>SDF 1</b> *Flottant* | Première forme SDF. |
-| <b>SDF 2</b> *Flottant* | Deuxième forme SDF. |
+| **SDF 1** *Flottant* | Première forme SDF. |
+| **SDF 2** *Flottant* | Deuxième forme SDF. |

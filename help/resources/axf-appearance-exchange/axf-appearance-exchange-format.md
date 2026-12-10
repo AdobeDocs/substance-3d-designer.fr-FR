@@ -10,7 +10,7 @@ helpx_tags: ""
 title: AxF (Appearance eXchange Format)
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '2140'
 ht-degree: 0%
@@ -25,7 +25,7 @@ ht-degree: 0%
 Icône [![Fichier AxF](axf-appearance-exchange-format.resources/axf-file-icon.png)](https://www.xrite.com/axf)
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75.00%" style="border: 0;" valign="top">
 
 Substance 3D Designer prend en charge le format d&#39;exchange d&#39;apparence de [X-Rite.](https://www.xrite.com/axf) Les créateurs du format le décrivent comme suit :
 
@@ -37,12 +37,12 @@ Substance 3D Designer prend en charge le format d&#39;exchange d&#39;apparence d
 
 En termes simples, les Fichiers AxF hébergent un certain nombre de textures extraites par le matériel de scanner TAC7 de X-Rite, associées à des métadonnées qui décrivent des propriétés supplémentaires du matériau. Cela signifie qu&#39;un AxF est plus que de simples données de texture : il comporte également des propriétés d&#39;ombrage.
 
-Les fichiers AxF ne sont *pas* importés en tant que package [ressource](../../resources/resources.md). Le [processus d&#39;importation](#import) implique plutôt l&#39;extraction des textures et des métadonnées du Fichier AxF, puis leur utilisation pour préparer des graphes créés à partir de [modèles dédiés](#graph-templates).
+Les fichiers AxF ne sont *pas* importés en tant que package [ressource](../../resources/resources.md). Le [processus d&#39;importation](#importing-axf-files) implique plutôt l&#39;extraction des textures et des métadonnées du Fichier AxF, puis leur utilisation pour préparer des graphes créés à partir de [modèles dédiés](#graph-templates).
 
 Les modèles disponibles s’adressent à deux workflows AxF :
 
 * <b>conversion</b> d&#39;un matériau SVBRDF dans un Fichier AxF en matériau PBR ;
-* <b>Modification</b> d&#39;un matériau SVBRDF en place et [exportation](#export) vers un Fichier AxF existant en tant que nouveau calque.
+* <b>Modification</b> d&#39;un matériau SVBRDF en place et [exportation](#exporting-axf-files) vers un Fichier AxF existant en tant que nouveau calque.
 
 >[!NOTE]
 >
@@ -211,7 +211,7 @@ La propriété <b>Taille physique</b> du graphe est utilisée pour définir l&#3
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40.00%" style="border: 0;" valign="top">
 
 ### Boîte de dialogue Exporter
 
@@ -220,9 +220,9 @@ La boîte de dialogue d&#39;exportation <b>AxF</b> est disponible dans la boîte
 Dans la barre d&#39;outils [Vue du graphe](../../interface/the-graph-view/the-graph-view.md), ouvrez le menu ![](axf-appearance-exchange-format.resources/tools.jpg) <b>Outils</b> et sélectionnez l&#39;option <b>Exporter les sorties...</b> pour afficher la boîte de dialogue, puis sélectionnez l&#39;onglet <b>AxF</b>.
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60.00%" style="border: 0;" valign="top">
 
-![Option AxF : Exporter dans la barre d&#39;outils Vue du graphe](axf-appearance-exchange-format.resources/axf_graph-export.png "Option AxF : Exporter dans la barre d&#39;outils Vue du graphe")
+![Option AxF : Exporter dans la barre d&#39;outils Vue du graphe](axf-appearance-exchange-format.resources/axf_graph-export.png "Option AxF : Exporter dans la barre d&#39;outils Vue du graphe"){zoomable="yes"}
 
 </td>
 </tr>
@@ -274,7 +274,7 @@ Le nombre de canaux est spécifié différemment selon le type de données fourn
 
 ## Affichage des Fichiers AxF dans la vue 3D
 
-La méthode de rendu des matériaux SVBRDF AxF dans la [vue 3D](../../interface/3d-view/3d-view.md) dépend de la [configuration d&#39;importation](#import).
+La méthode de rendu des matériaux SVBRDF AxF dans la [vue 3D](../../interface/3d-view/3d-view.md) dépend de la [configuration d&#39;importation](#importing-axf-files).
 
 +++Convertir en PBR
 

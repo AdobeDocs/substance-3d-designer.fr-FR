@@ -1,24 +1,24 @@
 ---
 title: Définir le matériau
 description: Définissez la base color, la rugosité et la métallisation du matériau d'une scène SDF.
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '111'
-ht-degree: 5%
+source-wordcount: '113'
+ht-degree: 7%
 ---
 
 # Définir le matériau
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icône Définir le matériau](set-material.png "Définir le matériau")
 
 <b>Entrée :</b> Fonction 3D > Matériau
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -32,13 +32,13 @@ Ces valeurs peuvent ensuite être récupérées pour toutes les formes SDF écla
 
 >[!INFO]
 > 
-> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../working-with-sdf-functions.md)
+> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entrées
 
-|                            |                                  |
+| Nom | Description |
 |----------------------------|----------------------------------|
-| <b>scène SDF</b> *Flottant* | Scène SDF d’entrée. |
-| <b>Base color</b> *Flottant3* | Valeur de base color du RGB à définir. |
-| <b>Métallique</b> *Flottant* | Valeur de métal à définir. |
-| <b>Rugosité</b> *Flottant* | Valeur de rugosité à définir. |
+| **scène SDF** *Flottant* | Scène SDF d’entrée. |
+| **Base color** *Flottant 3* | Valeur de base color du RGB à définir. |
+| **Métallique** *Flottant* | Valeur de métal à définir. |
+| **Rugosité** *Flottant* | Valeur de rugosité à définir. |

@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Version 14.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '1626'
 ht-degree: 0%
@@ -129,11 +129,11 @@ Dissociation normale
 
 ## Amélioration de la qualité de vie
 
-* <b>Les performances </b> et la <b>réactivité</b> lors de l’utilisation de projets volumineux ont été améliorées. Par exemple, la suppression de nœuds peut être jusqu’à 75 fois plus rapide. Le temps de [cuisson](../../glossary/glossary.md) a également été réduit pour les graphes faisant référence plusieurs fois à la même image bitmap.
-* <b>Paramètres hérités</b> : lorsqu&#39;un paramètre est [hérité](../../glossary/glossary.md), au lieu d&#39;afficher la valeur par défaut, nous affichons maintenant la valeur héritée afin que vous connaissiez la valeur actuellement utilisée. En savoir plus sur l&#39;héritage dans [cette page dédiée de notre documentation](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md).
+* <b>Les performances </b> et la <b>réactivité</b> lors de l’utilisation de projets volumineux ont été améliorées. Par exemple, la suppression de nœuds peut être jusqu’à 75 fois plus rapide. Le temps de [cuisson](../../learning-tutorials/essentials/glossary/glossary.md#c) a également été réduit pour les graphes faisant référence plusieurs fois à la même image bitmap.
+* <b>Paramètres hérités</b> : lorsqu&#39;un paramètre est [hérité](../../learning-tutorials/essentials/glossary/glossary.md#i), au lieu d&#39;afficher la valeur par défaut, nous affichons maintenant la valeur héritée afin que vous connaissiez la valeur actuellement utilisée. En savoir plus sur l&#39;héritage dans [cette page dédiée de notre documentation](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md).
 * La prise en charge de <b>Trackpad</b> sur MacOS a été entièrement remaniée pour être plus naturelle et conforme aux autres logiciels. Le déplacement des nœuds au-delà des limites de la [Vue du graphe](../../interface/the-graph-view/the-graph-view.md) a également été repensé afin d&#39;être plus fluide et plus cohérent entre tous les systèmes d&#39;exploitation.
 
-* <b>vue 2D :</b>lorsque l&#39;affichage en mosaïque est activé dans la [vue 2D](../../interface/2d-view/2d-view.md), vous pouvez désormais obtenir des valeurs même pour les pixels qui ne se trouvent pas sur la mosaïque d&#39;origine : il est très utile de vérifier l&#39;[échantillonnage](../../glossary/glossary.md) et les transitions de valeurs entre les mosaïques.
+* <b>vue 2D :</b>lorsque l&#39;affichage en mosaïque est activé dans la [vue 2D](../../interface/2d-view/2d-view.md), vous pouvez désormais obtenir des valeurs même pour les pixels qui ne se trouvent pas sur la mosaïque d&#39;origine : il est très utile de vérifier l&#39;[échantillonnage](../../learning-tutorials/essentials/glossary/glossary.md#t) et les transitions de valeurs entre les mosaïques.
 
 ![Vue 2d](version-14-0.resources/2dview.gif){width="320px" zoomable="yes"}
 
@@ -170,7 +170,7 @@ Chaque année, la [plateforme de référence pour les effets visuels](https://vf
 
 Notez que ces mises à jour ont deux conséquences majeures :
 
-* <b>La configuration requise pour Linux</b> a changé et Designer nécessite désormais RHEL version 8 ou 9 (CentOS n’est plus pris en charge). Tous les détails se trouvent sur la page [Configuration requise](../../getting-started/system-requirements/system-requirements.md).
+* <b>La configuration requise pour Linux</b> a changé et Designer nécessite désormais RHEL version 8 ou 9 (CentOS n’est plus pris en charge). Tous les détails se trouvent sur la page [Configuration requise](../../before-you-start/system-requirements/system-requirements.md).
 * <b>Les plug-ins pour Designer doivent être mis à jour </b>car certaines fonctions ont été déconseillées dans Qt6. Vous trouverez toutes les informations requises pour mettre à jour vos plug-ins sur le [forum de la communauté](https://community.adobe.com/t5/substance-3d-designer-discussions/plugins-required-updates-in-designer-14-0/td-p/14768559).
 
 ## Notes de mise à jour

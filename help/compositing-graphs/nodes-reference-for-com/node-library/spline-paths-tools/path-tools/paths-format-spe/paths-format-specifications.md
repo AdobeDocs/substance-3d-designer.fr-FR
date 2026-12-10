@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-format-specifications.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Découvrez les spécifications de format des tracés et la structure des données utilisées par les nœuds de tracé et de spline.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Format Specifications
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Spécifications de format des tracés
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '2491'
 ht-degree: 0%
-
 ---
-
 
 # Spécifications de format des tracés
 
@@ -273,7 +271,7 @@ Vous pouvez vérifier le `*paths\_trace*` [Fx-Map](../../../../../../compositing
 
 
 
-![Cas d’utilisation de sample_next dans les chemins d’aperçu (path_trace)](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "Cas d’utilisation de sample_next dans les chemins d’aperçu (path_trace)")
+![Cas d’utilisation de sample_next dans l’aperçu des tracés (path_trace)](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "Cas d’utilisation de sample_next dans l’aperçu des tracés (path_trace)")
 
 
 
@@ -325,7 +323,7 @@ La solution basée sur [Fx-Map](../../../../../../compositing-graphs/nodes-refer
 
 Vous devez d’abord vous familiariser avec Fx-Map. Si ce n&#39;est pas le cas, consultez la [documentation spécifique](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md).
 
-Nous vous recommandons d’examiner l’implémentation des [chemins d’aperçu](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) dans <b>*chemins\_trace.sbs*</b> et du [polygone des chemins](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) dans <b>*chemins\_polygone.sbs*</b> pour vous faire une idée de la lecture et de l’écriture (respectivement) d’un chemin à l’aide d’une Fx-Map.
+Nous vous recommandons d’examiner l’implémentation de [Prévisualisation des tracés](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) dans <b>*paths\_trace.sbs*</b> et de [Polygone des tracés](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) dans <b>*paths\_polygon.sbs*</b> pour avoir une idée de la lecture et de l’écriture (respectivement) d’un tracé à l’aide d’une Fx-Map.
 
 +++
 

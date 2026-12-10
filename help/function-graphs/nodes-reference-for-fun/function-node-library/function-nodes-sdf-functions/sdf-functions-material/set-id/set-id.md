@@ -1,24 +1,24 @@
 ---
 title: Définir l’ID de matériau
 description: Définissez l’ID de matériau d’une scène SDF.
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '88'
-ht-degree: 2%
+source-wordcount: '90'
+ht-degree: 4%
 ---
 
 # Définir l’ID de matériau
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 Icône ![Définir l&#39;ID de matériau](set-id.png "Définir l&#39;ID de matériau")
 
-<b>Entrée :</b> Fonction 3D > Matériau
+**Entrée :** Fonction 3D > Matériau
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -32,14 +32,14 @@ Cette valeur peut ensuite être récupérée pour toutes les formes SDF éclabou
 
 >[!INFO]
 > 
-> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../working-with-sdf-functions.md)
+> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entrées
 
-|                          |                        |
+| Nom | Description |
 |--------------------------|------------------------|
-| <b>scène SDF</b> *Flottant* | Scène SDF d’entrée. |
-| <b>ID</b> *Entier* | ID d&#39;entier à définir. |
+| **scène SDF** *Flottant* | Scène SDF d’entrée. |
+| **ID** *Entier* | ID d&#39;entier à définir. |
 
 
 

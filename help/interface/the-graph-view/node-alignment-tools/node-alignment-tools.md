@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/interface/the-graph-view/node-alignment-tools.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Utilisez les outils d’alignement des nœuds pour organiser et aligner les nœuds de la vue du graphe afin de rendre les graphes plus nets et plus lisibles.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > The graph view > Node alignment tools
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Outils d’alignement des nœuds
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: a43ec663c271976e3f472d62026083a04333a401
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '519'
 ht-degree: 1%
-
 ---
-
 
 # Outils d’alignement des nœuds
 
@@ -46,26 +44,23 @@ Les nœuds peuvent être alignés horizontalement et verticalement, avec trois m
 
 <b>![](node-alignment-tools.resources/node-alignment-h-right.png) Droite :</b> alignez le côté droit des nœuds sélectionnés sur le côté droit du nœud le plus à droite.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Outils d&#39;alignement de nœud : left](node-alignment-tools.resources/node-alignment-left.gif "Outils d&#39;alignement de nœud : left"){zoomable="yes"}
-
+![Outils d&#39;alignement de nœud : left](node-alignment-tools.resources/node-alignment-left.gif "Outils d&#39;alignement de nœud : left"){zoomable="yes"}\
 *À Gauche*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Outils d&#39;alignement des nœuds : centre](node-alignment-tools.resources/node-alignment-center.gif "Outils d&#39;alignement des nœuds : centre"){zoomable="yes"}
-
+![Outils d&#39;alignement des nœuds : centre](node-alignment-tools.resources/node-alignment-center.gif "Outils d&#39;alignement des nœuds : centre"){zoomable="yes"}\
 *Centrer*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Outils d&#39;alignement de nœud : right](node-alignment-tools.resources/node-alignment-right.gif "Outils d&#39;alignement de nœud : right"){zoomable="yes"}
-
+![Outils d&#39;alignement de nœud : right](node-alignment-tools.resources/node-alignment-right.gif "Outils d&#39;alignement de nœud : right"){zoomable="yes"}\
 *Droite*
 
 </td>
@@ -80,26 +75,23 @@ Les nœuds peuvent être alignés horizontalement et verticalement, avec trois m
 
 <b>![](node-alignment-tools.resources/node-alignment-v-bottom.png) Bas :</b> Alignez le bas des nœuds sélectionnés sur le bas du nœud le plus bas.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Outils d&#39;alignement des nœuds : top](node-alignment-tools.resources/node-alignment-top.gif "Outils d&#39;alignement des nœuds : top"){zoomable="yes"}
-
+![Outils d&#39;alignement des nœuds : top](node-alignment-tools.resources/node-alignment-top.gif "Outils d&#39;alignement des nœuds : top"){zoomable="yes"}\
 *Haut*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Outils d&#39;alignement de nœud : milieu](node-alignment-tools.resources/node-alignment-middle.gif "Outils d&#39;alignement de nœud : milieu"){zoomable="yes"}
-
+![Outils d&#39;alignement de nœud : milieu](node-alignment-tools.resources/node-alignment-middle.gif "Outils d&#39;alignement de nœud : milieu"){zoomable="yes"}\
 *Milieu*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Outils d&#39;alignement des nœuds : bas](node-alignment-tools.resources/node-alignment-bottom.gif "Outils d&#39;alignement des nœuds : bas"){zoomable="yes"}
-
+![Outils d&#39;alignement des nœuds : bas](node-alignment-tools.resources/node-alignment-bottom.gif "Outils d&#39;alignement des nœuds : bas"){zoomable="yes"}\
 *Bas*
 
 </td>
@@ -112,7 +104,7 @@ L&#39;option ![](node-alignment-tools.resources/node-alignment-stack.png) de <b>
 
 Lorsque cette option est activée, les nœuds sont déplacés le plus loin possible vers la position de référence jusqu&#39;à ce qu&#39;ils entrent en collision avec un autre nœud dans la sélection. Ceci les pile effectivement dans l&#39;axe sélectionné avec une marge d&#39;une cellule de grille moyenne entre chaque nœud.
 
-![Outils d&#39;alignement des nœuds : empilement](node-alignment-tools.resources/node-alignment-stacking.gif "Outils d&#39;alignement des nœuds : empilement"){zoomable="yes"}
+![Outils d&#39;alignement des nœuds : empilement](node-alignment-tools.resources/node-alignment-stacking.gif "Outils d&#39;alignement des nœuds : empilement"){width="80%" zoomable="yes"}
 
 ## Distributions
 
@@ -128,35 +120,33 @@ Lorsque plusieurs nœuds ont leurs centres parfaitement alignés sur l&#39;axe s
 
 Notez que lorsque la taille totale des nœuds sélectionnés est supérieure à l&#39;espace disponible sur l&#39;axe sélectionné, des chevauchements peuvent se produire.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="58.33%" style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-![Outils d&#39;alignement des nœuds : distribution horizontale](node-alignment-tools.resources/node-alignment-distribute-h.gif "Outils d&#39;alignement des nœuds : distribution horizontale"){zoomable="yes"}
-
+![Outils d&#39;alignement des nœuds : distribution horizontale](node-alignment-tools.resources/node-distribution-h.gif "Outils d&#39;alignement des nœuds : distribution horizontale"){zoomable="yes"}\
 *Horizontalement*
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-![Outils d&#39;alignement des nœuds : distribution verticale](node-alignment-tools.resources/node-alignment-distribute-v.gif "Outils d&#39;alignement des nœuds : distribution verticale"){zoomable="yes"}
-
+![Outils d&#39;alignement des nœuds : distribution verticale](node-alignment-tools.resources/node-distribution-v.gif "Outils d&#39;alignement des nœuds : distribution verticale"){zoomable="yes"}\
 *Verticalement*
 
 </td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="58.33%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ## contraint de grille
 
 L&#39;action <b>Contraindre (S) ![](node-alignment-tools.resources/node-alignment-snap.png)</b> déplace chaque nœud sélectionné de sorte que son coin supérieur gauche repose sur le point le plus proche sur la grille moyenne.
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Outils d&#39;alignement de nœud : contraint de grille](node-alignment-tools.resources/node-alignment-snapping.gif "Outils d&#39;alignement de nœud : contraint de grille"){zoomable="yes"}
 

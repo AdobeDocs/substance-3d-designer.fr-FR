@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/interface/the-graph-view/graph-items/frame.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Utilisez les cadres dans la vue du graphe de données Substance 3D Designer pour organiser et regrouper les nœuds afin d’obtenir une meilleure clarté visuelle.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Graph view > Graph items > Frame
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Cadre
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 01adf91721f742481a84e22a1fa0c22e5e0de887
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
-source-wordcount: '1645'
+source-wordcount: '1717'
 ht-degree: 1%
-
 ---
-
 
 # Cadre
 
@@ -24,12 +22,12 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td width="25.00%" style="border: 0;" valign="top">
 
-![Icône de Cadre](frame.resources/graphatomic-frame_1.png "Icône de Cadre")
+![Élément de Graphe : Cadre](../graph-items.resources/graphatomic_frame.png "Élément de Graphe : Cadre"){width="200px"}
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75.00%" style="border: 0;" valign="top">
 
-Un cadre facilite la lisibilité et la mise en page des graphes en regroupant visuellement les objets dans ce graphe et en vous permettant de déplacer facilement tous ces objets ensemble.
+Un cadre facilite la lisibilité et la mise en page des graphes, en regroupant visuellement les objets dans ce graphe et en vous permettant de déplacer facilement tous ces objets ensemble.
 
 Par exemple, les cadres peuvent être nommés et colorés de sorte que la structure du graphe ressorte clairement lors d&#39;une présentation, ce qui est très utile à mesure que la complexité du graphe augmente.
 
@@ -43,34 +41,31 @@ Ils peuvent également être annotés et fonctionnent ainsi comme un outil de do
 
 Selon la position du curseur de la souris ou s’il fait partie d’une sélection, un cadre se présente dans différents styles visuels pour vous indiquer si vous pouvez interagir avec lui et comment.
 
-+++Par défaut
-Par défaut, le cadre est un rectangle dont les coins arrondis sont remplis de la couleur sélectionnée dans sa propriété <b>Couleur Cadre</b>. Une teinte plus foncée de cette couleur est appliquée sur le contour du cadre.
++++ Par défaut
 
-Le titre défini dans la propriété <b>Titre</b> est gris dans le coin supérieur gauche du cadre.
+Par défaut, le cadre est un rectangle dont les coins arrondis sont remplis de la couleur sélectionnée dans sa propriété **Couleur Cadre**. Une teinte plus foncée de cette couleur est appliquée sur le contour du cadre.
 
-![Cadre (état par défaut)](frame.resources/graph-frames-default.png "Cadre (état par défaut)")
+Le titre défini dans la propriété **Titre** est gris dans le coin supérieur gauche du cadre.
 
-
+![Cadre (état par défaut)](frame.resources/graph-frames-default.png "Cadre (état par défaut)"){width="512px" align="center"}
 
 +++
 
-+++Survol de l’en-tête
++++ Survol de l’en-tête
+
 Lorsque vous survolez le haut du cadre, une barre d’en-tête s’affiche.
 
 Le cadre peut être déplacé en faisant glisser cette barre d’en-tête ou son titre.
 
-![Cadre (état de survol)](frame.resources/graph-frames-hover.png "Cadre (état de survol)")
-
-
+![Cadre (état de survol)](frame.resources/graph-frames-hover.png "Cadre (état de survol)"){width="512px" align="center"}
 
 +++
 
-+++Sélection
-Lorsque cette option est sélectionnée, le titre et le contour du cadre sont mis en évidence en blanc. Le contour s’épaissit.
++++ Sélection
 
-![Cadre (état sélectionné)](frame.resources/graph-frames-selected.png "Cadre (état sélectionné)")
+Lorsque cette option est sélectionnée, le contour du cadre est surligné en bleu. Le contour s’épaissit.
 
-
+![Cadre (état sélectionné)](frame.resources/graph-frames-selected.png "Cadre (état sélectionné)"){width="512px" align="center"}
 
 +++
 
@@ -78,30 +73,35 @@ Lorsque cette option est sélectionnée, le titre et le contour du cadre sont mi
 
 Les mots de cadre peuvent être ajoutés dans n’importe quel type de graphe, de l’une des manières suivantes :
 
-+++Menu Nœud
-Appuyez sur la <b>barre d&#39;espace</b> dans la Vue du graphe pour ouvrir le <b>menu Nœud</b>, puis sélectionnez l&#39;élément « Cadre » dans la liste.
++++ Menu Nœud
 
-Tapez « cadre » dans le champ de recherche pour faire apparaître l’élément et le retrouver plus rapidement.
+Appuyez sur la **barre d&#39;espace** dans la Vue du graphe pour ouvrir le **menu Nœud**, puis sélectionnez l&#39;élément « Cadre » dans la liste.
+
+Tapez `frame` dans le champ de recherche pour faire apparaître l&#39;élément et le trouver plus rapidement.
 
 +++
 
-+++Raccourci
++++ Raccourci
+
 Si un raccourci de clavier est associé à l&#39;élément « Cadre » dans les [Préférences](../../../../interface/preferences-window/preferences-window.md), appuyez sur ce raccourci lorsque la Vue du graphe est active.
 
 +++
 
-+++Menu contextuel
++++ Menu contextuel
+
 En Vue du graphe de compte, appuyez sur <b>RMB</b> sur n&#39;importe quel objet ou dans un espace vide et sélectionnez l&#39;option <b>Ajouter un Cadre</b>.
 
 +++
 
-+++barre d’outils graphe
++++ barre d’outils graphe
+
 Dans la barre d&#39;outils Vue du graphe, cliquez sur le bouton Cadre dans la <b>Palette de noeuds</b>.
 
 +++
 
-+++Bibliothèque
-Dans la bibliothèque, sélectionnez la catégorie <b>Éléments de Graphe</b>, puis faites glisser l&#39;élément « Cadre » dans la Vue du graphe de données.
++++ Bibliothèque
+
+Dans la bibliothèque, sélectionnez la catégorie **Éléments de Graphe**, puis faites glisser l&#39;élément « Cadre » dans la Vue du graphe de données.
 
 +++
 
@@ -111,24 +111,44 @@ Si une sélection est active dans un graphe lors de la création d’un cadre, c
 
 En gardant cela à l’esprit, la création de cadres à l’aide d’un raccourci de clavier rend encore plus rapide la cadre du contenu dans un graphe.
 
-![Cadres : méthodes de création](frame.resources/graph-frames_creation.gif "Cadres : méthodes de création"){width="480px"}
+![Cadres : cadrage des sélections](frame.resources/graph-frames_creation.gif "Cadres : cadrage des sélections"){zoomable="yes" align="center"}
 
 >[!TIP]
 >
 > Lors de la création d’un cadre, sa propriété Titre devient automatiquement active pour vous permettre de modifier immédiatement le titre du cadre.
 
+<table>
+<tr style="border: 0;">
+<td width="60%" style="border: 0;" valign="top">
+
+### Coloration aléatoire
+
+Lors de la création d’un cadre, sa couleur est définie par défaut sur une teinte aléatoire.
+
+Ce comportement peut être activé à l&#39;aide d&#39;une option dédiée dans la section **Graphe** des [Préférences](../../../../interface/preferences-window/preferences-window.md#graph) : « Utilisez des couleurs aléatoires lors de la création de nouveaux cadres.
+
+</td>
+<td width="40%" style="border: 0;" valign="top">
+
+![graphe-cadres-random-colors.gif](frame.resources/graph-frames-random-colors.gif){zoomable="yes"}
+
+</td>
+</tr>
+</table>
+
+
 ## Manipulation des cadres
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 Les cadres peuvent être <b>panoramiques</b> en faisant glisser leur barre de titre ou d&#39;en-tête et <b>redimensionnés</b> en faisant glisser l&#39;une de leurs bordures ou de leurs angles.
 
 L’illustration met en évidence les zones d’interaction pour le panoramique (bleu) et le redimensionnement (jaune).
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Cadres : zones d&#39;interaction](frame.resources/graph-frames_interaction-zones.png "Cadres : zones d&#39;interaction")
 
@@ -138,7 +158,7 @@ L’illustration met en évidence les zones d’interaction pour le panoramique 
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### contraint de grille
 
@@ -147,9 +167,9 @@ Par défaut, un cadre contraint à la grille moyenne lorsqu’il est déplacé o
 Maintenez la touche <b>Ctrl</b> (Windows) / <b>Cmd</b> (macOS) enfoncée pour déplacer ce contraint vers la petite grille pour des réglages plus fins.
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
-![Cadres : contraint des Grilles](frame.resources/graph-frames_grid-snapping.gif "Cadres : contraint des Grilles")
+![Cadres : contraint des Grilles](frame.resources/graph-frames_grid-snapping.gif "Cadres : contraint des Grilles"){zoomable="yes"}
 
 </td>
 </tr>
@@ -159,38 +179,35 @@ Maintenez la touche <b>Ctrl</b> (Windows) / <b>Cmd</b> (macOS) enfoncée pour d�
 
 Lorsqu&#39;un cadre est sélectionné, les propriétés suivantes sont disponibles dans le dock [Propriétés](../../../../interface/properties/properties.md) :
 
-+++Titre
-Le <b>Titre</b> se trouve en haut à gauche du cadre. Sa visibilité du titre peut être activée ou désactivée à l&#39;aide de la propriété <b>Titre visible</b>.
++++ Titre
 
-La taille du titre peut être verrouillée à une taille d’écran minimale afin qu’il reste lisible lors d’un zoom arrière sur le graphe. Pour ce faire, cochez l&#39;option Titres du Cadre dans la liste déroulante <b>Informations</b> de la barre d&#39;outils [Vue du graphe](../../../../interface/the-graph-view/the-graph-view.md).
+Le **Titre** se trouve en haut à gauche du cadre. Sa visibilité du titre peut être activée ou désactivée à l&#39;aide de la propriété **Titre visible**.
 
-![Cadres : Titre](frame.resources/graph_frames_title.gif "Cadres : Titre"){width="640px"}
+La taille du titre peut être verrouillée à une taille d’écran minimale afin qu’il reste lisible lors d’un zoom arrière sur le graphe. Pour ce faire, cochez l&#39;option Titres du Cadre dans la liste déroulante **Informations** de la barre d&#39;outils [Vue du graphe](../../../../interface/the-graph-view/the-graph-view.md).
 
-
+![Cadres : Titre](frame.resources/graph_frames_title.gif "Cadres : Titre"){zoomable="yes"}
 
 +++
 
-+++Description
-La <b>Description</b> est une partie de texte supplémentaire facultative qui peut être utilisée pour annoter le contenu du cadre.
++++ Description
 
-Le texte peut être mis en forme à l’aide d’étiquettes de HTML. Cette mise en forme est basculée en cliquant sur le bouton ![](frame.resources/graph-frames_html-markup-button.png) <b>Annotation de HTML</b>.
+La **Description** est une partie de texte supplémentaire facultative qui peut être utilisée pour annoter le contenu du cadre.
+
+Le texte peut être mis en forme à l’aide d’étiquettes de HTML. Cette mise en forme est basculée en cliquant sur le bouton ![](frame.resources/graph-frames_html-markup-button.png) **Annotation de HTML**.
 
 Pour en savoir plus, consultez la section Description ci-dessous.
 
-![Cadres : Description](frame.resources/graph-frames_description.gif "Cadres : Description"){width="640px"}
-
-
+![Cadres : Description](frame.resources/graph-frames_description.gif "Cadres : Description"){zoomable="yes"}
 
 +++
 
-+++Couleur
-La <b>couleur du Cadre</b> est utilisée pour remplir le cadre dans la Vue du graphe. Utilisez le sélecteur de couleurs pour sélectionner une couleur.
++++ Couleur
 
-Le canal Alpha de la couleur contrôle l&#39;*opacité* du cadre, où une valeur de 0 signifie que le cadre est entièrement transparent.
+La **couleur du Cadre** est utilisée pour remplir le cadre dans la Vue du graphe. Lors de la création du cadre, la couleur est [définie de manière aléatoire](#random-coloring) par défaut.
 
-![Cadres : Color](frame.resources/graph-frames_colour.gif "Cadres : Color"){width="640px"}
+Utilisez le sélecteur de couleurs pour modifier la couleur. Le canal Alpha de la couleur contrôle l&#39;*opacité* du cadre, où une valeur de 0 signifie que le cadre est entièrement transparent.
 
-
+![Cadres : Color](frame.resources/graph-frames_colour.gif "Cadres : Color"){zoomable="yes"}
 
 +++
 
@@ -200,7 +217,7 @@ Un cadre peut être annoté avec un texte qui sera placé dans le cadre. Le text
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### Standard
 
@@ -209,7 +226,7 @@ Le <b>Titre</b> s&#39;affiche dans une police en gras située en haut à gauche 
 Sa taille peut être verrouillée à une taille d’écran minimale afin qu’il reste lisible lors d’un zoom arrière sur le graphe. Pour ce faire, cochez l&#39;option Titres du Cadre dans la liste déroulante <b>Informations</b> de la barre d&#39;outils [Vue du graphe](../../../../interface/the-graph-view/the-graph-view.md).
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Cadre (description par défaut)](frame.resources/graph-frames-descr.png "Cadre (description par défaut)"){zoomable="yes"}
 
@@ -219,14 +236,14 @@ Sa taille peut être verrouillée à une taille d’écran minimale afin qu’il
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### formatage de HTML
 
-Le texte peut être mis en forme à l&#39;aide de balises de HTML dans la propriété <b>Description</b> du cadre. La mise en forme doit être activée à l&#39;aide du bouton ![](frame.resources/graph-frames_html-markup-button.png) <b>Annotation de HTML</b> dans cette même propriété.
+Le texte peut être mis en forme à l&#39;aide de balises de HTML dans la propriété **Description** du cadre. La mise en forme doit être activée à l&#39;aide du bouton ![](frame.resources/graph-frames_html-markup-button.png) **Annotation de HTML** dans cette même propriété.
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Cadre (description au format HTML)](frame.resources/graph-frames-descr-html.png "Cadre (description au format HTML)"){zoomable="yes"}
 
@@ -246,24 +263,23 @@ Vous pouvez copier et coller cet exemple dans la propriété Description du cadr
 <p><img src="image_filepath">  Images are also supported! <sup>How nice!</sup></p>
 ```
 
-
 Voici une liste de balises utiles pour la mise en forme du texte :
 
-+++balises de formatage de HTML
++++ balises de formatage de HTML
 
-|  |  |
-| --- | --- |
-| Gras | &lt;b>...&lt;/b> |
-| Italique | &lt;i>...&lt;/i> |
-| Couleur | &lt;font color=« #4A567C« >...&lt;/font> |
-| Paragraphe | &lt;p>...&lt;/p> |
-| Saut de ligne | &lt;br> |
-| Intitulés | &lt;h1>...&lt;/h1>, &lt;h2>...&lt;/h2>, etc. |
-| Image | &lt;img src=« {path\_to\_image}« > |
-| Exposant | &lt;sub>...&lt;/sub> |
-| Liste non triée (puces) | &lt;ul> &lt;li>...&lt;/li> &lt;li>...&lt;/li> &lt;/ul> |
-| Liste triée (numéros) | &lt;ol> &lt;li>...&lt;/li> &lt;li>...&lt;/li> &lt;/ol> |
-| Code | &lt;code>...&lt;/code> |
+|                          |                                             |
+|--------------------------|---------------------------------------------|
+| Gras | `<b>...</b>` |
+| Italique | `<i>...</i>` |
+| Couleur | `<font color="#4A567C">...</font>` |
+| Paragraphe | `<p>...</p>` |
+| Saut de ligne | `<br>` |
+| Intitulés | `<h1>...</h1>`, `<h2>...</h2>`, etc. |
+| Image | `<img src="{path_to_image}">` |
+| Exposant | `<sub>...</sub>` |
+| Liste non triée (puces) | `<ul>   <li>...</li>   <li>...</li>  </ul>` |
+| Liste triée (numéros) | `<ol>   <li>...</li>   <li>...</li>  </ol>` |
+| Code | `<code>...</code>` |
 
 
 +++
@@ -274,90 +290,135 @@ Un objet est considéré comme inclus dans un cadre s’il répond à sa règle 
 
 Le symbole jaune de chaque illustration représente le point ou la zone qui doit se trouver entièrement dans les limites d’un cadre pour qu’un objet soit inclus dans ce cadre.
 
-+++Nœuds
-Le <b>point central</b> est utilisé.
++++ Nœuds
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="75%" style="border: 0;" valign="top">
+
+Le **point central** est utilisé.
 
 Les badges, connecteurs et informations affichés sous le nœud sont tous ignorés.
 
-Les nœuds peuvent être d&#39;heights différents, selon leur nombre de connecteurs d&#39;entrée ou de sortie.
+</td>
+<td width="25%" style="border: 0;" valign="top">
 
-Lorsque des connecteurs sont affichés ou masqués, ajoutés ou supprimés, l&#39;height du nœud s&#39;ajuste à partir de son *centre*.
+![inclusion de Cadre : nodes](frame.resources/frame_inclusion_node.png "inclusion de Cadre : nodes")
 
-Par conséquent, l&#39;emplacement du point central d&#39;un nœud ne doit pas être modifié tant qu&#39;il n&#39;a pas *été délibérément déplacé*.
+</td>
+</tr>
+</table>
 
-![inclusion de Cadre : grands nœuds](frame.resources/frame_inclusion_node_tall.png "inclusion de Cadre : grands nœuds")
++++
 
++++ Nœuds connectés
 
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="60%" style="border: 0;" valign="top">
 
-Le <b>point d&#39;entrée</b><b></b> du nœud *hôte* est utilisé.
+Le **point central** du nœud *hôte* est utilisé.
 
 Le nœud hôte est le nœud auquel un nœud est ancré.
 
 Si plusieurs nœuds sont ancrés dans une chaîne, le nœud hôte du dernier nœud ancré est utilisé pour toute la chaîne.
 
-Les badges, connecteurs et informations affichés sous le nœud sont tous ignorés.
+</td>
+<td width="40%" style="border: 0;" valign="top">
 
 ![inclusion de Cadre : nœuds ancrés](frame.resources/frame_inclusion_node_docked.png "inclusion de Cadre : nœuds ancrés")
 
-
-
-![inclusion de Cadre : nodes](frame.resources/frame_inclusion_node.png "inclusion de Cadre : nodes")
-
-
+</td>
+</tr>
+</table>
 
 +++
 
-+++Nœuds point
-Le <b>point central</b> du point est utilisé.
++++ Nœuds hauts
 
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="75%" style="border: 0;" valign="top">
+
+Les nœuds peuvent être d&#39;heights différents, selon leur nombre de connecteurs d&#39;entrée ou de sortie.
+
+Lorsque des connecteurs sont affichés ou masqués, ajoutés ou supprimés, l&#39;height du nœud s&#39;ajuste à partir de son *centre*.
+
+</td>
+<td width="25%" style="border: 0;" valign="top">
+
+![inclusion de Cadre : grands nœuds](frame.resources/frame_inclusion_node_tall.png "inclusion de Cadre : grands nœuds")
+
+</td>
+</tr>
+</table>
+
++++
+
++++ Nœuds point
+
+Le **point central** du point est utilisé.\
 Les connecteurs, les icônes de portail et les noms sont tous ignorés.
 
 ![Inclusion de Cadre : nœuds de point](frame.resources/frame_inclusion_dot.png "Inclusion de Cadre : nœuds de point")
 
-
-
 +++
 
-+++Commentaires
-Le <b>point central</b> du *cadre de sélection* du commentaire (contour jaune) est utilisé.
++++ Commentaires
 
-Les commentaires parents ne suivent pas les règles d’inclusion des commentaires.
 
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
+Le **point central** du *cadre de sélection* du commentaire (contour jaune) est utilisé.
+
+Les commentaires parents ne suivent pas les règles d’inclusion des commentaires.\
 À la place, le <b>point central</b> du nœud *parent* est utilisé.
 
 Les badges, connecteurs et informations affichés sous le nœud sont tous ignorés.
 
-
-
-![inclusion de Cadre : commentaires parents](frame.resources/frame_inclusion_comment_parented.png "inclusion de Cadre : commentaires parents")
-
-
+</td>
+<td width="50%" style="border: 0;" valign="top">
 
 ![inclusion de Cadre : comments](frame.resources/frame_inclusion_comment.png "inclusion de Cadre : comments")
 
+</td>
+</tr>
+</table>
 
+![inclusion de Cadre : commentaires parents](frame.resources/frame_inclusion_comment_parented.png "inclusion de Cadre : commentaires parents"){width="256px"}
 
 +++
 
-+++Épingles
-Le <b>conseil</b> de l&#39;icône d&#39;épingle est utilisé.
++++ Épingles
+
+Le **conseil** de l&#39;icône d&#39;épingle est utilisé.
 
 ![inclusion du Cadre : épingles de navigation](frame.resources/frame_inclusion_pin.png "inclusion du Cadre : épingles de navigation")
 
-
-
 +++
 
-+++Cadre
-Le <b>cadre de sélection</b> du cadre imbriqué est utilisé.
++++ Cadre
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="60%" style="border: 0;" valign="top">
+
+Le **cadre de sélection** du cadre imbriqué est utilisé.
 
 Cela signifie qu’un cadre imbriqué doit se trouver entièrement dans les limites d’un autre cadre pour être inclus dans ce dernier.
 
 Le titre est ignoré.
 
+</td>
+<td width="40%" style="border: 0;" valign="top">
+
 ![inclusion de Cadre : cadres imbriqués](frame.resources/frame_inclusion_frame.png "inclusion de Cadre : cadres imbriqués")
 
-
+</td>
+</tr>
+</table>
 
 +++
 
@@ -367,13 +428,13 @@ Le titre est ignoré.
 
 Lorsque vous effectuez des réglages dans votre graphe, il se peut qu’un cadre ne soit plus correctement ajusté à son contenu. Dans ce cas, il est possible d&#39;ajuster automatiquement la position et la taille du cadre afin qu&#39;il s&#39;ajuste à l&#39;étendue de son contenu, avec un remplissage d&#39;une cellule de grille moyenne.
 
-Pour ce faire, cliquez sur <b>RMB</b> dans la barre de titre ou d&#39;en-tête du cadre (voir [Apparence](#appearance)) et sélectionnez l&#39;option <b>Adapter à la taille du contenu</b> dans le menu contextuel.
+Pour ce faire, cliquez sur **RMB** dans la barre de titre ou d&#39;en-tête du cadre (voir [Apparence](#appearance)) et sélectionnez l&#39;option <b>Adapter à la taille du contenu</b> dans le menu contextuel.
 
 >[!NOTE]
 >
 > L&#39;option est disponible si au moins *un* objet de graphe respecte les [règles d&#39;inclusion](../../../../interface/the-graph-view/graph-items/frame/frame.md) du cadre.
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -392,10 +453,9 @@ Si aucun objet inclus ne peut être placé dans cet espace, l&#39;height du cadr
 </tr>
 </table>
 
-+++Exemple
-![Cadres : adapter la taille au contenu (GIF)](frame.resources/graph-frames_fit-size-to-content.gif "Cadres : adapter la taille au contenu (GIF)"){width="640px"}
++++ Exemple
 
-
+![Cadres : adapter la taille au contenu (GIF)](frame.resources/graph-frames_fit-size-to-content.gif "Cadres : adapter la taille au contenu (GIF)"){width="80%" align="left" zoomable="yes"}
 
 +++
 
@@ -415,9 +475,42 @@ Si un objet n&#39;est pas entièrement entouré par les limites du cadre, mais q
 >
 > Bien que la touche <b>Maj</b> puisse être enfoncée ou relâchée à tout moment pendant le déplacement pour déclencher ou annuler le réglage automatique du cadre, elle *doit* être maintenue pendant la réalisation du déplacement pour effectuer efficacement le réglage.
 
-+++Exemple
-![Cadres : développement automatique (par GIF)](frame.resources/graph-frames_auto-expand.gif "Cadres : développement automatique (par GIF)"){width="640px"}
++++ Exemple
 
-
+![Cadres : développement automatique (par GIF)](frame.resources/graph-frames_auto-expand.gif "Cadres : développement automatique (par GIF)"){width="80%" align="left" zoomable="yes"}
 
 +++
+
+## Interaction indépendante avec les cadres et le contenu
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="60%" style="border: 0;" valign="top">
+
+Maintenez `Alt` (Windows, Linux) / `⌥` (macOS) enfoncé avant de déplacer un cadre pour le déplacer indépendamment de son contenu.
+Le contenu du cadre reste en place pendant le déplacement du cadre.
+
+</td>
+<td width="40%" style="border: 0;" valign="top">
+
+![Cadres : déplacer le cadre uniquement](frame.resources/graph-frames-move-frame-only.gif "Cadres : déplacer le cadre uniquement"){zoomable="yes"}
+
+</td>
+</tr>
+</table>
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="60%" style="border: 0;" valign="top">
+
+Maintenez la touche `Alt` (Windows, Linux) / `⌥` (macOS) enfoncée avant de tracer un rectangle de sélection pour ignorer le cadre dans la sélection.\
+Seul le contenu du cadre sera ajouté à la sélection.
+
+</td>
+<td width="40%" style="border: 0;" valign="top">
+
+![Cadres : sélection du contenu uniquement](frame.resources/graph-frames-marquee-select-content-only.gif "Cadres : sélection du contenu uniquement"){zoomable="yes"}
+
+</td>
+</tr>
+</table>

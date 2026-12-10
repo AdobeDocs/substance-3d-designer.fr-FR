@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/substance-3d-designer/mdl-graphs/substance-compositing-graphs-and-mdl-materials.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Découvrez comment les graphes et les Matériaux MDL de composition de Substances fonctionnent ensemble dans Substance 3D Designer pour la création de matériaux.
 helpx_creative_field: ""
 helpx_description: Designer > MDL graphs > Substance graphs and MDL materials
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: graphes et Matériaux MDL de Substance
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 2a6e26cc03e887569a518cadd171ae1b51ae6abd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '713'
 ht-degree: 1%
-
 ---
-
 
 # graphes et Matériaux MDL de Substance
 
@@ -52,7 +50,7 @@ Les instances de graphe de Substance peuvent être placées directement dans les
 
 
 
-Instance de *[graphe de Substance](../../compositing-graphs/substance-compositing-graphs.md) à partir de [fichier Substance 3D](../../getting-started/overview/overview.md) (SBS) dans Graphe MDL*
+Instance de *[graphe de Substance](../../compositing-graphs/substance-compositing-graphs.md) à partir de [fichier Substance 3D](../../before-you-start/overview/overview.md) (SBS) dans Graphe MDL*
 
 +++
 
@@ -61,7 +59,7 @@ Instance de *[graphe de Substance](../../compositing-graphs/substance-compositin
 
 
 
-Instance de *[graphe de Substances](../../compositing-graphs/substance-compositing-graphs.md) à partir de [ressources Substance 3D](../../getting-started/overview/overview.md) (SBSAR) dans Graphe MDL*
+Instance de *[graphe de Substances](../../compositing-graphs/substance-compositing-graphs.md) à partir de [ressources Substance 3D](../../before-you-start/overview/overview.md) (SBSAR) dans Graphe MDL*
 
 +++
 

@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Gérer les paramètres
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 674869263a4c5baf7d33a619299035e974106518
 workflow-type: tm+mt
 source-wordcount: '709'
 ht-degree: 3%
@@ -20,7 +20,7 @@ ht-degree: 3%
 
 Lorsque vous devez contrôler des paramètres autrement que directement, Designer propose plusieurs actions utiles pour :
 
-* [Copier et coller](#copy-paste-parameters) les valeurs de tous les paramètres d&#39;un nœud
+* [Copier et coller](#copy-and-paste-parameters) les valeurs de tous les paramètres d&#39;un nœud
 * Enregistrez les valeurs ou tous les paramètres d&#39;un nœud dans un [fichier de paramètres prédéfinis](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md), afin de les réutiliser ultérieurement
 * [Exposez les paramètres](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) des nœuds pour les rendre accessibles et les lier entre eux
 * [Masquer ou afficher les paramètres](../../compositing-graphs/visible-control-vis/visible-if-control-visibility-of-inputs-outputs-and-parameters.md) en fonction des valeurs des autres paramètres
@@ -53,7 +53,7 @@ Lorsque les propriétés d&#39;un nœud sont affichées dans le dock Propriété
 Les actions de ce menu auront un impact sur *tous* les paramètres répertoriés dans cette section :
 
 * <b>Paramètres d&#39;Expose :</b> ouvre la boîte de dialogue Paramètres d&#39;expose par lot. Pour chaque paramètre exposé, l’action crée une nouvelle entrée de graphe et définit automatiquement une fonction à l’aide de cette entrée de graphe. En savoir plus sur l&#39;expose des paramètres dans [cette page dédiée](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md).
-* <b>Copier les paramètres :</b> Voir la section [Copier et coller les paramètres](#copy-paste-parameters) ci-dessous.
+* <b>Copier les paramètres :</b> Voir la section [Copier et coller les paramètres](#copy-and-paste-parameters) ci-dessous.
 * <b>Coller les paramètres :</b> Voir la section [Copier et coller les paramètres](../../compositing-graphs/manage-parameters/manage-parameters.md) ci-dessous.
 * <b>Enregistrer les paramètres dans un fichier de paramètres prédéfinis :</b> Pour en savoir plus sur les paramètres prédéfinis, consultez [cette page dédiée](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md).
 * <b>Appliquer les paramètres d&#39;un fichier de paramètres prédéfinis :</b> Pour en savoir plus sur les paramètres prédéfinis, consultez [cette page dédiée](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md).
@@ -139,7 +139,7 @@ Certaines fonctionnalités ne sont pas disponibles pour certains [noeuds atomiqu
 
 Ces actions...
 
-* [Copier/coller les paramètres](#copy-paste-parameters)
+* [Copier/coller les paramètres](#copy-and-paste-parameters)
 * [Enregistrer/Appliquer le fichier de paramètres prédéfinis](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md)
 
 ...ne sont pas disponibles pour ces noeuds atomiques :

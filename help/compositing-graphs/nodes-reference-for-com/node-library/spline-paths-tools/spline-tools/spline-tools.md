@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Outils spline
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '181'
 ht-degree: 1%
@@ -26,7 +26,7 @@ Consultez ce tutoriel pour commencer :
 
 >[!TIP]
 >
-> Nous vous recommandons d&#39;en savoir plus sur l&#39;[utilisation du chemin et des Outils spline](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md) pour tirer le meilleur parti de l&#39;ensemble d&#39;outils.
+> Nous vous recommandons d&#39;en savoir plus sur l&#39;[utilisation du chemin et des Outils spline](../../../../../learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md) pour tirer le meilleur parti de l&#39;ensemble d&#39;outils.
 
 ## Liste des nœuds
 

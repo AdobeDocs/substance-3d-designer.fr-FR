@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Problèmes de vue 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '1723'
+source-wordcount: '1727'
 ht-degree: 0%
 ---
 
@@ -41,13 +41,13 @@ Par exemple, les utilisateurs disposant d&#39;un <b>dGPU Nvidia</b> peuvent effe
 
 >[!WARNING]
 >
-> Veuillez noter que les GPU intégrés (iGPU) ne sont *pas pris en charge*. Pour en savoir plus, consultez la page [Configuration requise](../../getting-started/system-requirements/system-requirements.md).
+> Veuillez noter que les GPU intégrés (iGPU) ne sont *pas pris en charge*. Pour en savoir plus, consultez la page [Configuration requise](../../before-you-start/system-requirements/system-requirements.md).
 
 ## Faible performance : Displacement sur les maillages à poly élevé
 
 ![(erreur)](3d-view-issues.resources/error.svg) **Problème**
 
-Lors de l’utilisation des nouveaux systèmes de rendu 3D (Pixellisation et Pathtracer GPU), la vue 3D peut présenter de faibles performances lors de l’utilisation du displacement sur des maillages poly élevés.
+Lors de l’utilisation des nouveaux systèmes de rendu 3D (Pixellisation et Tracé GPU), la vue 3D peut présenter de faibles performances lors de l’utilisation du displacement sur des maillages poly élevés.
 
 ![(coche)](3d-view-issues.resources/check.svg) **Étapes recommandées**
 
@@ -102,7 +102,7 @@ Versions 15.0 et ultérieures
 
 Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) a introduit nos nouveaux [rendus 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) internes, qui utilisent des technologies modernes et ne sont donc pas pris en charge par les GPU plus anciens.
 
-Les GPU pris en charge incluent la série NVIDIA RTX 20 (Turing) ou une version ultérieure, conformément à la [configuration requise](../../getting-started/system-requirements/system-requirements.md) de Designer.
+Les GPU pris en charge incluent la série NVIDIA RTX 20 (Turing) ou une version ultérieure, conformément à la [configuration requise](../../before-you-start/system-requirements/system-requirements.md) de Designer.
 
 Vous pouvez continuer à utiliser le moteur de rendu OpenGL par défaut, en utilisant la [nouvelle option dans les paramètres du projet](../../interface/preferences-window/project-settings/project-settings.md) :
 
@@ -126,13 +126,13 @@ Désormais, toutes les nouvelles vues 3D utilisent le moteur de rendu OpenGL par
 
 ![(erreur)](3d-view-issues.resources/error.svg) **Problème**
 
-Dans les versions 15.0.0 et ultérieures, le message « Rendu non pris en charge » s’affiche dans le coin inférieur droit du viewport lors de l’utilisation des nouveaux rendus 3D (Pixellisation, Tracé GPU). La Scène 3D n&#39;est pas visible.
+Dans les versions 15.0.0 et ultérieures, le message « Système de rendu non pris en charge » s’affiche dans le coin inférieur droit du viewport lors de l’utilisation des nouveaux systèmes de rendu 3D (Pixellisation, Tracé de tracé GPU). La Scène 3D n&#39;est pas visible.
 
 ![(coche)](3d-view-issues.resources/check.svg) **Étapes recommandées**
 
 Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) a introduit nos nouveaux [rendus 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) internes, qui utilisent des technologies modernes et ne sont donc pas pris en charge par les GPU plus anciens.
 
-Les GPU pris en charge incluent la série NVIDIA RTX 20 (Turing) ou une version ultérieure, conformément à la [configuration requise](../../getting-started/system-requirements/system-requirements.md) de Designer.
+Les GPU pris en charge incluent la série NVIDIA RTX 20 (Turing) ou une version ultérieure, conformément à la [configuration requise](../../before-you-start/system-requirements/system-requirements.md) de Designer.
 
 Dans les paramètres par défaut, la vue 3D revient automatiquement au moteur de rendu OpenGL, si l&#39;option « Rendu par défaut » est définie sur « Par défaut (moteur de rendu prédéfini) » dans les [paramètres du projet](../../interface/preferences-window/project-settings/project-settings.md).
 
@@ -213,13 +213,13 @@ Après la mise à niveau de Designer vers la version 15.0.0, je ne trouve plus l
 
 ![(coche)](3d-view-issues.resources/check.svg) **Étapes recommandées**
 
-Lors de l’utilisation des nouveaux systèmes de rendu (Pixellisation et Pathtracer GPU), le « facteur de Tessellation » se trouve dans les propriétés de ces systèmes de rendu. Dans vue 3D, accédez à <b>Moteur de rendu > Modifier les paramètres</b>. La propriété sera répertoriée dans le dock Propriétés.
+Lors de l’utilisation des nouveaux systèmes de rendu (pixellisation et tracé GPU), le « facteur de Tessellation » se trouve dans les propriétés de ces systèmes de rendu. Dans vue 3D, accédez à <b>Moteur de rendu > Modifier les paramètres</b>. La propriété sera répertoriée dans le dock Propriétés.
 
 >[!NOTE]
 >
 > L’étendue de la tessellation varie en fonction du moteur de rendu :
 > 
-> * Pixellisation/Pathtracer GPU : une valeur unique appliquée globalement à l’ensemble de la scène.
+> * Tracé de tracé de pixellisation/GPU : valeur unique appliquée de manière globale à l’ensemble de la scène.
 > * OpenGL : une valeur par matériau.
 > * Iray : une valeur par maillage.
 
@@ -231,7 +231,7 @@ L&#39;ombrage des objets repose sur leurs vecteurs normaux, de tangente et de bi
 
 Par exemple, une échelle de 2 et un biais de -1 adaptent la valeur x de `[0, 1]` à `[-1, 1]` de sorte que : `x * 2 - 1`.
 
-Designer n’applique pas d’échelle ni de biais normaux, sauf s’ils sont spécifiés par un Maillage 3D. Si ces informations sont manquantes, un avertissement s&#39;affiche dans la console lorsque [l&#39;un de ses matériaux](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) est remplacé :
+Designer n’applique pas d’échelle ni de biais normaux, sauf s’ils sont spécifiés par un Maillage 3D. Si ces informations sont manquantes, un avertissement s&#39;affiche dans la console lorsque [l&#39;un de ses matériaux](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) est remplacé :
 
 ```
 [SceneGraph]No 'scale' or 'bias' defined on the UsdUVTexture shader '/root/material/<materialName>' (the rendering may be incorrect)
@@ -242,7 +242,7 @@ Designer n’applique pas d’échelle ni de biais normaux, sauf s’ils sont sp
 
 Pour les scènes exportées aux formats USD il y a un certain temps : réexportez la scène en utilisant une version récente d’USD, qui comprendra les données nécessaires. Faites attention aux propriétés liées à l&#39;échelle normale et au biais s&#39;il y en a, qui dépendra du logiciel utilisé pour exporter la scène.
 
-Lorsque [remplacez un matériau](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md), Designer traite le maillage et calcule toutes les données manquantes relatives à ses normales, tangentes et binormales. Si l’échelle et le biais par défaut de Designer correspondent à ceux requis pour le maillage, le maillage semblera correct lorsqu’il sera remplacé.
+Lorsque [remplacez un matériau](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md), Designer traite le maillage et calcule toutes les données manquantes relatives à ses normales, tangentes et binormales. Si l’échelle et le biais par défaut de Designer correspondent à ceux requis pour le maillage, le maillage semblera correct lorsqu’il sera remplacé.
 
 ## Crash au démarrage de vue 3D
 
@@ -252,7 +252,7 @@ Designer effectue des crashs au moment du démarrage de vue 3D, lors de la créa
 
 ![(coche)](3d-view-issues.resources/check.svg) **Étapes recommandées**
 
-Tout d&#39;abord, assurez-vous que votre système est conforme à la [configuration requise](../../getting-started/system-requirements/system-requirements.md) de Designer.
+Tout d&#39;abord, assurez-vous que votre système est conforme à la [configuration requise](../../before-you-start/system-requirements/system-requirements.md) de Designer.
 
 Mettez ensuite à jour vos pilotes graphiques. Vous pouvez trouver les derniers pilotes pour votre GPU en suivant ces liens : [NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us)  | [AMD](https://www.amd.com/en/support)  | [Intel](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 

@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/resources/importing-linking-and-new-resources.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Découvrez comment importer, lier et créer de nouvelles ressources dans Substance 3D Designer pour vos projets matériaux.
 helpx_creative_field: ""
 helpx_description: Designer > Resources > Importing, linking and new resources
@@ -8,65 +8,83 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Import, liaison et nouvelles ressources
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9b772dfaab124991f6c6420f451179304d2731cd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 69c74526c4f4c672e998f67d950ec2a63ada08ae
 workflow-type: tm+mt
-source-wordcount: '711'
-ht-degree: 2%
-
+source-wordcount: '643'
+ht-degree: 1%
 ---
-
 
 # Import, liaison et nouvelles ressources
 
-[Substance 3D Designer](https://www.adobe.com/fr/products/substance3d-designer.html) prend en charge 3 modes d&#39;importation ou de création de nouvelles ressources à utiliser dans votre graphe. Ces ressources peuvent être de différents types, y compris, mais sans s&#39;y limiter, les [bitmaps](../../resources/bitmap-resource/bitmap-resource.md), les [images vectorielles](../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md), les [scènes 3D](../3d-scene-resource/3d-scene-resource.md) et les [polices](../../resources/font-resource/font-resource.md). Cette page explique les différentes méthodes et quand chacune est la mieux utilisée.
+Designer prend en charge 3 modes d’importation ou de création de ressources à utiliser dans vos projets.
 
-Toutes les méthodes sont accessibles en cliquant sur RMB sur un pack dans l’Explorateur.
+Toutes les méthodes sont accessibles à partir du menu contextuel d’un package ou d’un élément de dossier dans l’Explorateur.
 
-Le tableau suivant donne un aperçu rapide des différences de fonctionnalités entre les méthodes.
+[Les ressources prises en charge](../resources.md#resource-types) peuvent également être déposées dans un package pour déclencher le processus d&#39;importation.
+Si la ressource peut être importée, vous serez invité à sélectionner le mode d’importation. Si ce n’est pas le cas, la ressource sera liée.
 
-|                                                                                                                                                                         | Nouveau | Importer | Lier |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
-| Graphes ([graphes de Substance](../../compositing-graphs/substance-compositing-graphs.md), [graphes de fonction de Substance](../../function-graphs/function-graphs.md) | <div><img alt="(coche)" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="(erreur)" data-preserve-html="true" src="importing-linking-and-new-resources.resources/error.svg"/></div> | <div><img alt="(erreur)&quot; data-preserve-html=&quot;true" src="importing-linking-and-new-resources.resources/error.svg"/></div> |
-| [Bitmaps](../../resources/bitmap-resource/bitmap-resource.md),[images vectorielles (SVG)](../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) | <div><img alt="(coche)" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="(coche)" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="(coche)&quot; data-preserve-html=&quot;true" src="importing-linking-and-new-resources.resources/check.svg"/></div> |
-| scènes 3D, [polices](../../resources/font-resource/font-resource.md) | <div><img alt="(erreur)" data-preserve-html="true" src="importing-linking-and-new-resources.resources/error.svg"/></div> | <div><img alt="(erreur)" data-preserve-html="true" src="importing-linking-and-new-resources.resources/error.svg"/></div> | <div><img alt="(coche)&quot; data-preserve-html=&quot;true" src="importing-linking-and-new-resources.resources/check.svg"/></div> |
-| Est créé à côté du fichier SBS | <div><img alt="(coche)" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="(coche)" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="(erreur)&quot; data-preserve-html=&quot;true" src="importing-linking-and-new-resources.resources/error.svg"/></div> |
-| Modifiable dans Designer | <div><img alt="(coche)" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="(coche)" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="(erreur)&quot; data-preserve-html=&quot;true" src="importing-linking-and-new-resources.resources/error.svg"/></div> |
-| Les modifications externes sont automatiquement synchronisées | <div><img alt="(erreur)" data-preserve-html="true" src="importing-linking-and-new-resources.resources/error.svg"/></div> | <div><img alt="(erreur)" data-preserve-html="true" src="importing-linking-and-new-resources.resources/error.svg"/></div> | <div><img alt="(coche)&quot; data-preserve-html=&quot;true" src="importing-linking-and-new-resources.resources/check.svg"/></div> |
-| Incorporé dans le SBSAR publié | <div><img alt="(coche)" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="(coche)" data-preserve-html="true" src="importing-linking-and-new-resources.resources/check.svg"/></div> | <div><img alt="(coche)&quot; data-preserve-html=&quot;true" src="importing-linking-and-new-resources.resources/check.svg"/></div> |
+Les fichiers qui ne sont pas des ressources prises en charge ou qui ne prennent pas en charge l&#39;[extraction](#extracted-resources) sont liés en tant que [ressources génériques](../resources.md#resource-types).
+
 
 ## Nouvelles ressources
 
-La création d’une nouvelle ressource signifie qu’une ressource de votre pack sera créée à partir de zéro. Toutes les ressources Designer uniquement peuvent uniquement être créées de cette manière, telles que les graphes de Substance et le graphe de fonction de Substance.
+La création d’une nouvelle ressource signifie qu’une ressource de votre pack sera créée à partir de zéro.
 
-La création d&#39;[une image bitmap](../../resources/bitmap-resource/bitmap-resource.md)ou d&#39;[un SVG](../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) est un cas particulier : ces fichiers apparaîtront dans votre Explorateur et se comporteront comme une ressource importée, mais sans nécessiter de fichier externe. Ils peuvent être modifiés dans Designer. Les nouvelles images bitmap et les nouveaux SVG créés de cette manière sont utiles si vous n’avez pas besoin de faire appel à un éditeur externe : par exemple, si vous souhaitez simplement une forme vectorielle rapide et simple ou un simple masque d’image bitmap 2D peint.
+Il s’agit notamment des bitmaps, des images vectorielles et des ressources Scène 3D. La nouvelle ressource est créée dans votre pack et peut être modifiée dans Designer.
+
+Les bitmaps et images vectorielles créés fonctionnent de la même manière que les ressources importées. Pour les bitmaps, Designer crée un fichier dans un `<package_name>.resources` en regard du package.
+
+Les ressources scène 3D peuvent être créées à partir de vue 3D à l&#39;aide de l&#39;action `Scene > Create 3D resource from current scene`.\
+Cette scène n’existe que dans les données du package sous la forme d’une description, qui peut faire référence à des fichiers externes tels que des scènes et des textures 3D.
+
 
 ## Ressources importées
 
-L&#39;importation d&#39;une ressource signifie qu&#39;une copie du fichier de ressources sera créée à côté de votre fichier SBS (dans le dossier *Graphname*.resources), [sauf pour les fichiers SVG](../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md). Elle est parfois également appelée « incorporation » d’une ressource.
+L’importation d’une ressource signifie que le fichier source est copié à côté de votre fichier SBS dans un dossier `<package_name>.resources` (bitmaps) ou sérialisé directement dans les données du package (images vectorielles).
+La copie est ensuite utilisée comme ressource dans votre pack.
 
-Une fois placée dans le graphe, une ressource importée peut être modifiée dans Designer à l&#39;aide des [outils de peinture bitmap](../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md) ou des [outils d&#39;édition vectorielle](../../resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md) dans [Vue 2D](../../interface/2d-view/2d-view.md). Les ressources importées ne sont plus liées à leurs fichiers source d’origine : cela signifie que si vous modifiez, supprimez ou mettez à jour le fichier importé à l’origine, cela n’a aucun effet sur les ressources dans Designer.
+Un bitmap importé peut être modifié dans Designer à l&#39;aide des [outils de peinture bitmap](../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md) dans vue 2D. Il en va de même pour le fichier de SVG importé à l&#39;aide des [outils d&#39;édition vectorielle](../../resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md).
+
+Les ressources importées ne sont **plus liées** à leurs fichiers source d&#39;origine : les modifications apportées au fichier source ne sont pas reportées sur la copie importée.
 
 Dans le cas de [Fichiers AxF](../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md), le processus est un peu plus compliqué ; les graphes de Substance et les ressources bitmap sont créés à partir du package AxF. Tous ces éléments peuvent toutefois être modifiés dans leur éditeur respectif : Vue du graphe ou Vue 2D.
 
 >[!WARNING]
 >
-> Pour les nouveaux packs, les ressources importées et nouvelles ne sont pas enregistrées sur le disque tant que vous n’enregistrez pas le pack.
+> Pour les nouveaux packs, les ressources importées et nouvelles ne sont pas enregistrées sur le disque tant que vous n’enregistrez pas le pack. En attendant, tout se trouve dans un emplacement temporaire et est perdu lors de la fermeture de Designer.
+
 
 ## Ressources liées
 
-La liaison d’une ressource signifie que Designer référencera le fichier source à son emplacement d’origine sur le disque, mais le présentera toujours dans l’Explorateur comme s’il faisait partie de votre pack. Vous ne pourrez pas modifier la ressource réelle directement dans Designer, utilisez-la uniquement en tant que composant de votre graphe ou en tant que source pour les mappages de baking.
+La liaison d’une ressource signifie que Designer référencera le fichier source à son emplacement d’origine sur le disque. Ce fichier source est en **lecture seule**, ce qui est indiqué par une icône de cadenas sur la ressource.
 
-La liaison est idéale si vous savez que vous devrez utiliser un éditeur externe pour mettre à jour votre ressource pendant que vous travaillez simultanément dans Designer. Les mappages de Baking en sont un parfait exemple : vous pouvez avoir des bitmaps de référence Designer provenant d’une application de baking externe, qui rechargera et mettra à jour automatiquement votre graphe dès que ces fichiers seront modifiés. De même, les scènes 3D ne peuvent être liées qu’entre elles. Ainsi, chaque fois que vous exportez un nouveau fichier FBX depuis votre application 3D, Designer met automatiquement à jour le maillage utilisé dans la vue 3D. Si vous êtes des cartes de baking de ce maillage, vous devrez recommencer manuellement le processus de baking, idéalement en cliquant sur RMB et en sélectionnant &#39;Actualiser toutes les maps bakées&#39;.
+Les ressources liées sont **synchronisées** avec leurs fichiers source : si le fichier source est modifié, Designer recharge et met à jour automatiquement la ressource dans votre pack.
+
+Par conséquent, un bitmap en edited in Photoshop, des images vectorielles en cours de modification dans Illustrator ou une Scène 3D en cours de modification dans une application 3D peuvent être liés à votre package et seront automatiquement mis à jour dans Designer à mesure que le fichier source est enregistré.
+
+
+## Ressources extraites
+
+Certains fichiers peuvent être importés dans Designer et leur contenu extrait dans des ressources utilisables dans votre pack.
+
+Il s’agit notamment :
+
+* [Fichiers Photoshop (par PSD)](../../resources/psd-resource/psd-resource.md) : ressources bitmap à partir de calques.
+* [Fichiers Illustrator (AI)](../../resources/ai-artboard-resource/ai-artboard-resource.md) : ressources bitmap des plans de travail.
+* [Fichiers AxF](../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md) : graphe(s) de Substances et ressources bitmap à partir des données et textures de matériau.
+
 
 ## Suppression de ressources
 
-Lors de la suppression d&#39;une ressource d&#39;un package, la boîte de dialogue <b>Confirmer la suppression de l&#39;élément</b> s&#39;affiche. Si des éléments en cours de suppression sont *référencés par d&#39;autres ressources*, telles que des [instances de graphe](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) et des [ressources bitmap](../../resources/bitmap-resource/bitmap-resource.md) utilisées dans des [graphes de Substance](../../compositing-graphs/substance-compositing-graphs.md), la boîte de dialogue inclut un *avertissement et une liste* de ces éléments.
+Lors de la suppression d&#39;une ressource d&#39;un package, la boîte de dialogue **Confirmer la suppression de l&#39;élément** s&#39;affiche. Si des éléments en cours de suppression sont *référencés par d&#39;autres ressources*, telles que des [instances de graphe](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) et des [ressources bitmap](../../resources/bitmap-resource/bitmap-resource.md) utilisées dans des [graphes de Substance](../../compositing-graphs/substance-compositing-graphs.md), la boîte de dialogue inclut un *avertissement et une liste* de ces éléments.
 
->[!NOTE]
+>[!WARNING]
 >
-> Nous vous recommandons d&#39;être attentif à ces éléments et de prendre les mesures nécessaires pour *anticiper toutes les dépendances rompues* qui résulteraient de la suppression d&#39;éléments d&#39;un package.\
-> Ces actions peuvent inclure la *suppression de toutes les utilisations* de ces ressources avant la suppression.
+> Designer ne peut pas suivre les références aux ressources d&#39;autres packages *non chargés*.
+>
+> Nous vous recommandons donc de ne pas oublier la suppression de ressources et de prendre des mesures pour éviter de rompre les dépendances dans d’autres packages.
+> Ces actions incluent la *suppression de toutes les utilisations* de ces ressources avant la suppression.
 
-![&#39;Ressource supprimée en cours d&#39;utilisation&#39; avertissement](importing-linking-and-new-resources.resources/confirm-item-removal.png "&#39;Ressource supprimée en cours d&#39;utilisation&#39; avertissement"){width="512px"}
+![&#39;Ressource supprimée en cours d&#39;utilisation&#39; avertissement](importing-linking-and-new-resources.resources/confirm-item-removal.png "&#39;Ressource supprimée en cours d&#39;utilisation&#39; avertissement"){width="512px" align="center" zoomable="yes"}

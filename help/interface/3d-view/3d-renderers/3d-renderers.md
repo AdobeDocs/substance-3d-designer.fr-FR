@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/interface/3d-view/3d-renderers.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Choisissez entre les rendus pixellisé et tracé dans la vue 3D pour obtenir une qualité d’aperçu et des performances différentes.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > 3D view > 3D renderers
@@ -8,21 +8,19 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Moteurs de rendu 3D
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: c7bf2522b15bef308d1471ca234c6619091f95fc
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '1632'
+source-wordcount: '1638'
 ht-degree: 7%
-
 ---
-
 
 # Moteurs de rendu 3D
 
 La vue 3D propose quatre systèmes de rendu :
 
-* Deux versions du rendu 3D interne d’Adobe : Pixelliseur pour la visualisation en temps réel avec prise en charge des ombres et Pathtracer GPU pour un rendu précis des ombres, des reflets, des propriétés de matériau complexes et plus encore.
+* Deux versions du rendu 3D interne d’Adobe : Pixelliseur pour la visualisation en temps réel avec prise en charge des ombres et traceur de chemin GPU pour un rendu précis des ombres, des reflets, des propriétés de matériau complexes et plus encore.
 * Deux systèmes de rendu tiers obsolètes : OpenGL et Iray de NVIDIA.
 
 >[!NOTE]
@@ -33,7 +31,7 @@ La vue 3D propose quatre systèmes de rendu :
 > 
 > Vous trouverez peut-être des pilotes ici : [NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us) [AMD](https://www.amd.com/en/support) [Intel](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 
-+++ Comparaison de la pixellisation/du traceur de tracé GPU
++++ Comparaison de la pixellisation/du tracé de tracé GPU
 
 <table>
   <tr>
@@ -43,7 +41,7 @@ La vue 3D propose quatre systèmes de rendu :
     </td>
     <td>
       <img src="3d-renderers.resources/3dRendererPathtracer-2.jpg" alt="3dRendererPathtracer-2">
-      <br><i>Pathtracer GPU</i>
+      <br><i>Suivi de chemin GPU</i>
     </td>
   </tr>
 </table>
@@ -145,7 +143,7 @@ Grâce à sa dépendance à USD, il peut exploiter le [plug-in USDFileFormat](ht
 
 +++
 
-![Pathtracer GPU - Exemple 1](3d-renderers.resources/3dRendererPathtracer.jpg "Pathtracer GPU - Exemple 1"){zoomable="yes"}
+![Tracé de chemin GPU - Exemple 1](3d-renderers.resources/3dRendererPathtracer.jpg "Tracé de chemin GPU - Exemple 1"){zoomable="yes"}
 
 <a name="opengl"></a>
 

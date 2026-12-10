@@ -1,24 +1,24 @@
 ---
 title: Définir la couleur
 description: Définissez la base color du matériau d’une scène SDF.
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '89'
-ht-degree: 2%
+source-wordcount: '91'
+ht-degree: 4%
 ---
 
 # Définir la couleur
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icône Définir la couleur](set-color.png "Définir la couleur")
 
-<b>Entrée :</b> Fonctions 3D > Matériau
+**Entrée :** Fonctions 3D > Matériau
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -32,14 +32,14 @@ Cette couleur peut ensuite être récupérée pour toutes les formes SDF éclabo
 
 >[!INFO]
 > 
-> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../working-with-sdf-functions.md)
+> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entrées
 
-|                            |                                  |
+| Nom | Description |
 |----------------------------|----------------------------------|
-| <b>scène SDF</b> *Flottant* | Scène SDF d’entrée. |
-| <b>Base color</b> *Flottant3* | Valeur de base color du RGB à définir. |
+| **scène SDF** *Flottant* | Scène SDF d’entrée. |
+| **Base color** *Flottant 3* | Valeur de base color du RGB à définir. |
 
 
 

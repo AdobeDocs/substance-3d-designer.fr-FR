@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Instances de graphe et sous-graphes
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 26b8fdac084dab153d72a29e520f7ede751ddfd3
 workflow-type: tm+mt
-source-wordcount: '601'
+source-wordcount: '579'
 ht-degree: 0%
 ---
 
@@ -29,10 +29,6 @@ L’utilisation d’instances permet de rendre un graphe réutilisable plusieurs
 <b>La division des graphes en plusieurs sous-graphes</b> vous permet de travailler *beaucoup* plus efficacement<b>.</b>
 
 Chaque fois que vous dupliquez une chaîne de nœuds dans Designer, vous pouvez probablement la diviser en un sous-graphe pour faciliter sa réutilisation et sa mise à jour.
-
->[!NOTE]
->
-> Un fichier de projet illustrant la configuration simple d&#39;un sous-graphe pour un filtre *personnalisé* est disponible dans la section [Exemples de graphes de Substance](../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) de cette documentation.
 
 ### Comment créer une instance de graphe ?
 
@@ -75,3 +71,9 @@ Cliquez avec le bouton droit sur le nœud pour ouvrir son menu contextuel et sé
 > **Noeuds atomiques**
 > 
 > Les nœuds *atomiques* sont implémentés directement via le code dans le moteur de Substance de données et ne sont *pas* des instances de graphes, d&#39;où le nom atomic : ce sont les *plus petits composants* pour *tous* les autres nœuds dans [graphes de Substance de données](../../../compositing-graphs/substance-compositing-graphs.md).
+
+### Exemple de projet
+
+<table style="border: 0">
+{sample-filters}
+</table>

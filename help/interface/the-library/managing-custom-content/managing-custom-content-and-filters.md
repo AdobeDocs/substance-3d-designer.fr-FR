@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/interface/the-library/managing-custom-content-and-filters.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Découvrez comment gérer le contenu et les filtres personnalisés dans la bibliothèque Substance 3D Designer pour un accès organisé aux ressources.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > The Library > Managing custom content and filters
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Gestion de contenu et de filtres personnalisés
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 2a6e26cc03e887569a518cadd171ae1b51ae6abd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '912'
 ht-degree: 0%
-
 ---
-
 
 # Gestion de contenu et de filtres personnalisés
 
@@ -42,7 +40,7 @@ Cela signifie qu&#39;avec un ou plusieurs fichiers de projet, vous pouvez défin
 
 ## Attributs du graphe
 
-Les graphes contenus dans les fichiers [SBS](../../../getting-started/overview/overview.md) et [SBSAR](../../../getting-started/overview/overview.md) peuvent être *filtrés et recherchés* dans la bibliothèque à l&#39;aide de l&#39;ensemble de données de la section [Attributs](../../../compositing-graphs/graph-parameters/graph-parameters.md) des propriétés du graphe. Certains de ces attributs peuvent également être définis sur d&#39;autres [types de ressources](../../../resources/resources.md).
+Les graphes contenus dans les fichiers [SBS](../../../before-you-start/overview/overview.md) et [SBSAR](../../../before-you-start/overview/overview.md) peuvent être *filtrés et recherchés* dans la bibliothèque à l&#39;aide de l&#39;ensemble de données de la section [Attributs](../../../compositing-graphs/graph-parameters/graph-parameters.md) des propriétés du graphe. Certains de ces attributs peuvent également être définis sur d&#39;autres [types de ressources](../../../resources/resources.md).
 
 ## Filtres et dossiers personnalisés
 

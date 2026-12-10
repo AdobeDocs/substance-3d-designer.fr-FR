@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/fr/substance-3d-designer/substance-compositing-graphs/exporting-psd-files.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Découvrez comment exporter des graphes de composition de Substances sous forme de fichiers de PSD pour les utiliser dans Adobe Photoshop et d’autres workflows de retouche d’images.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Exporting PSD files
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Export de fichiers PSD
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 7e53313d3c368803a95ebb1f9eee712ae2a05817
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: fd0ab84ad4728e2c84c240df531fd6269e4c991e
 workflow-type: tm+mt
 source-wordcount: '471'
 ht-degree: 1%
-
 ---
-
 
 # Export de fichiers PSD
 
@@ -32,7 +30,7 @@ La boîte de dialogue d’exportation par PSD ne peut être ouverte que par une 
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Interface utilisateur Exporteuse PSD](exporting-psd-files.resources/psd-dialog.png "Interface utilisateur Exporteuse PSD")
+![Interface utilisateur Exporteuse PSD](exporting-psd-files.resources/psd-dialog.png "Interface utilisateur Exporteuse PSD"){zoomable="yes"}
 
 </td>
 <td style="border: 0;" valign="top">

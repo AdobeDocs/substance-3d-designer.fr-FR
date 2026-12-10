@@ -2,10 +2,10 @@
 name: write-experience-league-markdown
 description: |
   Règles de syntaxe, extensions personnalisées et pièges pour l’écriture de contenu Markdown publié sur Adobe Experience League. Utilisez cette compétence lors de la création ou de la modification d’une page sous help/ dans ce référentiel (ou tout autre référentiel de contenu Experience League) : en-têtes, liens, images, tableaux, blocs de notes/d’alertes, balises UICONTROL/DNL, incorporations vidéo, ancres et pièges de rendu connus. Source : https://experienceleague.adobe.com/fr/docs/contributor/contributor-guide/writing-essentials/markdown
-source-git-commit: ed17c57a1aa9669a602d4523bdef20cd7d82db75
+source-git-commit: e704973ca22166966ce2b9036f60f7770be4dbed
 workflow-type: tm+mt
-source-wordcount: '1263'
-ht-degree: 4%
+source-wordcount: '1265'
+ht-degree: 5%
 ---
 
 # Rédaction de l’Experience League Markdown
@@ -49,10 +49,9 @@ style de puce plutôt que d’en introduire un autre.
 fichier `.md` cible : `[Overview](../../overview.md)`.
 * Les références externes doivent être des URL **absolues**.
 * Ancrages dans les en-têtes/plages d’une autre page : ajoutez `#anchor-id`, par exemple.
-  `[Mesh](../../glossary/glossary.md#mesh)`.
+  `[loading 3D scenes](../../working-with-3d-scenes/working-with-3d-scenes.md#loading-a-scene)`.
 * Les ancrages dans la page sont déclarés sous la forme d’un en-tête (signature automatique) ou d’un
-expliciter `<span id="anchor-id"></span>` (HTML) / `{: #anchor-id}` (Markdown) immédiatement avant le terme —
-voir `help/glossary/glossary.md` pour le modèle utilisé dans ce référentiel.
+expliciter `<span id="anchor-id"></span>` (HTML) / `{: #anchor-id}` (Markdown) immédiatement avant le terme.
 * Les ancrages de section `TOC.md` utilisent la syntaxe `{#section-id}` après un en-tête/une liste
 libellé, par exemple `Getting started{#getting-started}`.
 

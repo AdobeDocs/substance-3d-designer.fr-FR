@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Outils de tracé
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '135'
 ht-degree: 1%
@@ -26,7 +26,7 @@ Consultez ce tutoriel pour commencer :
 
 >[!TIP]
 >
-> Nous vous recommandons d&#39;en savoir plus sur l&#39;[utilisation du chemin et des Outils spline](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md) pour tirer le meilleur parti de l&#39;ensemble d&#39;outils.
+> Nous vous recommandons d&#39;en savoir plus sur l&#39;[utilisation du chemin et des Outils spline](../../../../../learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md) pour tirer le meilleur parti de l&#39;ensemble d&#39;outils.
 > 
 > Pour les utilisateurs avancés, la [spécification de format des chemins](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-format-spe/paths-format-specifications.md) explique comment les données des chemins sont codées dans des images couleur et fournit des conseils pour manipuler ces données directement.
 
@@ -40,7 +40,7 @@ Consultez ce tutoriel pour commencer :
 
 [Polygone des tracés](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)
 
-[Tracés d’aperçu](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
+[Aperçu des tracés](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
 
 [Déformation des tracés](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)
 

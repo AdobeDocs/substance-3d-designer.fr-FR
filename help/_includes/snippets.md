@@ -1,5 +1,5 @@
 ---
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '813'
 ht-degree: 1%
@@ -63,7 +63,7 @@ ht-degree: 1%
     </td>
     <td style="border: 0">
         <h3>Tissu orné</h3>
-        <p>Ce projet, utilisé dans notre série de tutoriels </a> de prise en main <a href="../getting-started/getting-started.md">, explique comment créer un matériau de tissu avec un motif orné à l'aide de diverses techniques.<br>Le motif est construit dans un <a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">sous-graphe</a>.</p>
+        <p>Ce projet, utilisé dans notre série de tutoriels </a> de prise en main <a href="/help/learning-tutorials/getting-started/getting-started.md">, explique comment créer un matériau de tissu avec un motif orné à l'aide de diverses techniques.<br>Le motif est construit dans un <a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">sous-graphe</a>.</p>
         <p><i>Version minimale : 13.0.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="92">

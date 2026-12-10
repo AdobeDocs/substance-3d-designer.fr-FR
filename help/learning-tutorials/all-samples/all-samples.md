@@ -1,8 +1,7 @@
 ---
 title: Tous les échantillons
 description: Retrouvez tous les exemples de projets et de graphes produits par l’équipe Substance 3D Designer, y compris les fichiers d’exemple utilisés dans les tutoriels.
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '90'
 ht-degree: 0%

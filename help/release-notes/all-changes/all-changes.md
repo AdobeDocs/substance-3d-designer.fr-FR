@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Toutes les modifications
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 323708f930162cdc9f1a8df90f191e447e888797
+source-git-commit: 16afd1130a180f5332750922621e8efa87981a4e
 workflow-type: tm+mt
-source-wordcount: '32210'
+source-wordcount: '32856'
 ht-degree: 0%
 ---
 
@@ -20,9 +20,86 @@ ht-degree: 0%
 
 ## Version 16
 
+### 16.1.0
+
+*(Publié Le 8 Décembre 2026)*
+
+**Ajouté :**
+
+* [vue 3D] Maintenez la scène sous le curseur de la souris lorsque vous faites un panoramique avec la caméra
+* [vue 3D] Chargement des fichiers de scène avec des OpenPBR au lieu d’ASM
+* [vue 3D] Renommez « Pathtracer GPU » en « GPU path tracer ».
+* [Bitmap] Ajoutez des options de redimensionnement au nœud Bitmap (mode de redimensionnement, alignement, couleur de remplissage)
+* [Bitmap] Mise à jour des descriptions des paramètres de nœud Bitmap
+* [Moteur] Mise à jour vers la version 9.7.0
+* [Export] Exporter les graphes de Substance sous MaterialX
+* [Exporter] Masquer la zone de liste déroulante Espace colorimétrique
+* [Exporter] Renommez l’onglet « Lot » en « textures par lot »
+* [Exporter] Renommez l’onglet « Du graphe » en « Textures »
+* [Graphe] Modernisation de l’aspect et des interactions des graphes
+* [Graphe] Mettre à jour l’aspect du graphe de Substance
+* [Graphe] Mettre à jour l&#39;aspect du graphe de fonction
+* [Graphe] Mise à jour de l’aspect du graphe FX-Map
+* [Graphe] Ajout de nœuds à l’emplacement du curseur lors de l’utilisation des raccourcis
+* [Graphe] Permet d’utiliser une couleur aléatoire (teinte) lors de la création de cadres
+* [Graphe] Afficher la couleur de l’état complet de l’élément lors du zoom arrière
+* [Graphe] Afficher les nœuds survolés au-dessus des autres
+* [Graphe] N’incluez pas les cadres dans les zones de sélection lorsque vous maintenez la touche Alt enfoncée
+* [Graphe] Mise en surbrillance des éléments au survol
+* [Graphe] Ignorer les connexions sélectionnées lors du cadrage d’objets avec la touche F
+* [Graphe] Barre de recherche toujours visible en haut à droite
+* [Graphe] Activez l’option « Afficher les noms de connecteur » des informations de graphe pour les graphes FX-Map
+* [Importer] Importez des fichiers .ai Illustrator et pixellisez les plans de travail dans les nœuds Bitmap
+* [Importer] Utiliser le format de nœud lors du rendu d’un plan de travail Illustrator
+* [Importer] Rendre les ressources bitmap de liaison cohérentes dans l’interface utilisateur
+* [Importation] Étendez le paramètre « Afficher les calques dans les documents Photoshop » aux plans de travail Illustrator
+* [Importer] Améliorez la mise en page des Explorateurs pour les ressources parent/enfant (calques Photoshop, plans de travail Illustrator).
+* [Importer] Rechargez automatiquement les ressources du plan de travail Illustrator et du calque Photoshop lorsque le fichier source change
+* [Paramètres] Autoriser les boutons côte à côte pour les paramètres enum
+* [Player] Prise en charge des ressources Illustrator
+* [Propriétés] Ajouter une info-bulle à l’icône de graphe pour un aperçu plus grand
+* [Propriétés] Générez des icônes de graphe avec le nouveau moteur de rendu vue 3D
+* [Propriétés] Renommez l’attribut d’espace colorimétrique « NormalXYZ » en « DirectX/OpenGL ».
+* [Rechercher] Rendre les outils de recherche toujours visibles dans le graphe
+* [SVG] Commentaires du curseur pour le widget de transformation
+* [SVG] Générateur de tracés amélioré
+* [SVG] Générateur de forme amélioré
+* [SVG] Prise en charge complète du verrouillage du rapport L/H des formes
+* [Tiers] Mise à jour vers Qt 6.8.9
+* [USD Export] Utilisez l’origine des textures pour nommer les textures exportées au lieu d’un nom générique
+
+**Fixe :**
+
+* [vue 2D] L’option « Conserver le zoom » n’est pas correctement restaurée
+* [vue 2D] Crash lors du changement d’UDIM pour un jeu de bitmaps indisponible
+* [vue 3D] Les valeurs 0 et 1 du champ Affiner le niveau produisent des résultats identiques
+* [vue 3D] Crash lors de la fermeture de Designer
+* [vue 3D] Les scènes GLB/GLTF exportées ne fonctionnent pas
+* [vue 3D] Les ressources créées à partir de « Créer une ressource 3D à partir de la scène courante » ne sont pas placées dans « &lt;pkg>/Resources »
+* Dans un cas spécifique, le Viewport [vue 3D] est dessiné avec une mémoire corrompue lors de l’initialisation
+* [Accessibilité] Message d’état non annoncé automatiquement dans la boîte de dialogue Exporter les sorties (Windows uniquement)
+* [Accessibilité] Il manque un libellé au bouton de menu à côté de « Motif » dans la boîte de dialogue Exporter les sorties (Windows uniquement)
+* [Contenu] Height Extrude : le paramètre « Format normal » a un type d&#39;éditeur incorrect
+* [Crash] crash de démarrage lors de l’importation de modules intégrés Python (Windows uniquement)
+* [Moteur] Nœud de Fusion : le masque HDR est bloqué sur les moteurs GPU avec la zone de recadrage modifiée
+* [Explorateur] L’option « Nouveau &lt;ressource> » permet de créer la ressource dans « Ressources », quel que soit le dossier sélectionné
+* [Export] La boîte de dialogue « Exporter les sorties » affiche le message « Échec du chargement » lorsqu’elle est ouverte
+* [Graphe] Résultat incorrect sur le nœud Bitmap avec la puissance de deux ressources lorsque la méthode resize est &#39;Nearest&#39;
+* [Graphe] L’annulation du changement de nom peut déclencher la boîte de dialogue de chemin de mise à jour sur l’instance de fantôme
+* [I/O] Aucune vignette pour les fichiers .webp et .surface dans la boîte de dialogue Sélectionner des images
+* [Importation] Les vignettes ne sont pas centrées dans la boîte de dialogue Sélectionner des images (macOS uniquement)
+* [Bibliothèque] crash aléatoire lors du calcul des vignettes de graphe
+* [PSD] Les fichiers portant l’extension .PSD (en majuscules) ne sont pas importés en tant que fichiers .psd
+* [Ressources] La liaison d’un pack en tant que ressource lie également son contenu
+* [Search] Correction des problèmes de recherche flous
+* [SVG] L’aperçu du dessin de forme et de tracé ignore les couleurs de fond et de contour actuelles
+* [UI] La boîte de dialogue « Gestionnaire de plug-ins » n’a pas de barre de titre et ne peut pas être déplacée (macOS uniquement)
+* [UI] Les touches de courbes sont bloquées lors de l’édition en contexte
+
+
 ### 16.0.7
 
-*(Publié le 8 octobre 2026)*
+*(Publié Le 8 Octobre 2026)*
 
 **Ajouté :**
 
@@ -41,7 +118,7 @@ ht-degree: 0%
 
 ### 16.0.6
 
-*(Publié le 4 septembre 2026)*
+*(Publié Le 4 Septembre 2026)*
 
 **Fixe :**
 
@@ -53,7 +130,7 @@ ht-degree: 0%
 
 ### 16.0.5
 
-*(Publié le 26 août 2026)*
+*(Publié Le 26 Août 2026)*
 
 **Ajouté :**
 
@@ -86,7 +163,7 @@ ht-degree: 0%
 
 ### 16.0.4
 
-*(Publié le 2 juillet 2026)*
+*(Publié Le 2 Juillet 2026)*
 
 **Ajouté :**
 
@@ -127,7 +204,7 @@ ht-degree: 0%
 
 **Fixe :**
 
-* [vue 3D] Fuite de VRAM dans le traceur de chemin GPU lorsque le displacement est activé
+* [vue 3D] Fuite de VRAM dans le Pathtracer GPU lorsque le displacement est activé
 * [vue 3D] Le thread principal reste occupé lorsque la vue 3D existe
 * [vue 3D]&#x200B;[OpenPBR] OpenGL : les widgets de poids semblent être bridés, mais acceptent des valeurs hors plage
 * [Crash] Crash lors du déplacement d’une entrée référencée à plusieurs endroits à la fois
@@ -3849,7 +3926,7 @@ ht-degree: 0%
 * [Explorateur] Le package est marqué comme étant enregistré juste après son ouverture
 * [vue 3D] Le reflet IBL est trop fort
 * [vue 3D] Crash lors du glisser&amp;déposer d’une image 8 bits d’explorateur vers vue 3D
-* Crashs de candidature depuis 2016 1er janvier
+* Crashs de demande depuis 2016 1er janvier
 
 ### 5.3.3
 

@@ -1,24 +1,24 @@
 ---
 title: Torus coiffé
 description: Designer > graphes de composition de Substance > Référence des nœuds pour les graphes de composition de Substance > Bibliothèque de nœuds > Fonction SDF > Primitive > Tore coiffé
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '234'
-ht-degree: 0%
+source-wordcount: '236'
+ht-degree: 1%
 ---
 
 # Torus coiffé
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icône de tore coiffé](./3d-sdf-capped-torus.png "Tore coiffé")
 
-<b>Entrée :</b> Fonction SDF > Primitive
+**Entrée :** Fonction SDF > Primitive
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -28,20 +28,18 @@ Une Fonction SDF pour un tore coiffé, où le balayage du petit cercle le long d
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../working-with-sdf-functions.md)
+> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entrées
 
-|  |  |
+| Nom | Description |
 | :--- | :--- |
-| <b>Rayon majeur</b> *Flottant* | Rayon du cercle principal le long duquel le cercle secondaire est balayé pour former la surface du tore.<br><br><i>Valeur par défaut : 0.5</i> |
-| <b>Rayon mineur</b> *Flottant* | Rayon du petit cercle balayé le long du grand cercle pour former la surface du tore.<br><br><i>Valeur par défaut : 0.2</i> |
-| <b>Angle</b> *Flottant* | Angle central, à tour de rôle, définissant l&#39;arc de rognage du cercle principal le long duquel le cercle secondaire ne sera pas balayé.<br><br><i>Par défaut : 0.75</i> |
-| <b>Décalage de l&#39;angle</b> *Flottant* | Décalage, le long du rayon principal, de l&#39;arc de raccord le long duquel le cercle secondaire ne sera pas balayé.<br><br><i>Valeur par défaut : 0</i> |
-| <b>Symétrique</b> *Booléen* | Détermine si l&#39;arc de raccord doit être dessiné dans une ou deux directions.<br><br><i>Valeur par défaut : True</i> |
-| <b>Position centrale</b> *Flottant3* | Position espace monde du pivot du tore coiffé.<br><br><i>Valeur par défaut : (0, 0, 0.5)</i> |
-| <b>P</b> *Flottant3* | Position espace monde transformée. Utilisez cette entrée pour appliquer des transformations supplémentaires à l&#39;aide des nœuds <b>Décalage P</b> et <b>Rotation P</b>.<br><br><i>Par défaut : position de l&#39;espace monde non transformé.</i> |
+| **Rayon majeur** *Flottant* | Rayon du cercle principal le long duquel le cercle secondaire est balayé pour former la surface du tore.<br><br><i>Valeur par défaut : 0.5</i> |
+| **Rayon mineur** *Flottant* | Rayon du petit cercle balayé le long du grand cercle pour former la surface du tore.<br><br><i>Valeur par défaut : 0.2</i> |
+| **Angle** *Flottant* | Angle central, à tour de rôle, définissant l&#39;arc de rognage du cercle principal le long duquel le cercle secondaire ne sera pas balayé.<br><br><i>Par défaut : 0.75</i> |
+| **Décalage de l&#39;angle** *Flottant* | Décalage, le long du rayon principal, de l&#39;arc de raccord le long duquel le cercle secondaire ne sera pas balayé.<br><br><i>Valeur par défaut : 0</i> |
+| **Symétrique** *Booléen* | Détermine si l&#39;arc de raccord doit être dessiné dans une ou deux directions.<br><br><i>Valeur par défaut : True</i> |
+| **Position centrale** *Flottant 3* | Position espace monde du pivot du tore coiffé.<br><br><i>Valeur par défaut : (0, 0, 0.5)</i> |
+| **P** *Flottant 3* | Position espace monde transformée. Utilisez cette entrée pour appliquer des transformations supplémentaires à l&#39;aide des nœuds <b>Décalage P</b> et <b>Rotation P</b>.<br><br><i>Par défaut : position de l&#39;espace monde non transformé.</i> |

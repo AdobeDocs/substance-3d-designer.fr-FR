@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Version 13.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '1671'
 ht-degree: 2%
@@ -35,7 +35,7 @@ Cette version 13.0 apporte beaucoup de nouveau contenu. Vous y trouverez princip
 * Les [Outils spline](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-tools.md) sont une collection de nœuds permettant de générer et d&#39;ajuster des splines, ainsi que de les utiliser pour le mappage, la diffusion ou la déformation d&#39;images.
 * Les [outils de tracé](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-tools.md) sont un autre ensemble de nœuds à extraire, sous la forme d&#39;une liste de segments, des contours d&#39;un masque, puis à les modifier et à les améliorer.
 
-Tous ces nœuds offriront beaucoup de possibilités et ils auront certainement beaucoup d&#39;applications créatives. Consultez la section sur l&#39;[utilisation des tracés et des Outils spline](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md) pour découvrir les concepts importants à prendre en compte afin de vous familiariser avec cet ensemble d&#39;outils.
+Tous ces nœuds offriront beaucoup de possibilités et ils auront certainement beaucoup d&#39;applications créatives. Consultez la section sur l&#39;[utilisation des tracés et des Outils spline](../../learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md) pour découvrir les concepts importants à prendre en compte afin de vous familiariser avec cet ensemble d&#39;outils.
 
 ![Matériau à l&#39;aide de splines](version-13-0.resources/Splines.png "Matériau à l&#39;aide de splines")
 

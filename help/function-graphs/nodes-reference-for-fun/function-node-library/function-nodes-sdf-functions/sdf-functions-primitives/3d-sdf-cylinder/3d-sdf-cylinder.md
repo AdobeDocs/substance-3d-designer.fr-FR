@@ -1,24 +1,24 @@
 ---
 title: Cylindre
 description: Designer > graphes de composition de Substance > Référence des nœuds pour les graphes de composition de Substance > Bibliothèque de nœuds > Fonction SDF > Primitive > Cylindre
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '177'
-ht-degree: 2%
+source-wordcount: '179'
+ht-degree: 3%
 ---
 
 # Cylindre
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icône de cylindre](./3d-sdf-cylinder.png "Cylindre")
 
-<b>Entrée :</b> Fonction SDF > Primitive
+**Entrée :** Fonction SDF > Primitive
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -28,19 +28,17 @@ Fonction SDF pour une bouteille à height, rayon et arrondi réglables.
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../working-with-sdf-functions.md)
+> Pour en savoir plus sur les concepts et les workflows impliquant des Fonctions SDF, consultez la page dédiée : [Utilisation des Fonctions SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entrées
 
-|  |  |
+| Nom | Description |
 | :--- | :--- |
-| <b>Height</b> *Flottant* | Height Z-up du cylindre par rapport à sa base.<br><br><i>Valeur par défaut : 1</i> |
-| <b>Rayon</b> *Flottant* | Rayon du cylindre.<br><br><i>Valeur par défaut : 0.5</i> |
-| <b>Arrondi</b> *Flottant* | Rayon des arcs arrondis appliqués aux bords du cylindre.<br><br><i>Remarque :</i> les arêtes dures peuvent apparaître à l&#39;intersection des rayons d&#39;arrondi.<br><br><i>Valeur par défaut : 0</i> |
-| <b>Position de pivot (locale)</b> *Flottant3* | Position espace monde du pivot local du cylindre, où (0, 0, 0) place le pivot au centre du cylindre.<br><br><i>Par défaut : (0, 0, -0.5)</i> |
-| <b>Position centrale</b> *Flottant3* | Position espace monde du pivot du vérin.<br><br><i>Par défaut : (0, 0, 0)</i> |
-| <b>P</b> *Flottant3* | Position espace monde transformée. Utilisez cette entrée pour appliquer des transformations supplémentaires à l&#39;aide des nœuds <b>Décalage P</b> et <b>Rotation P</b>.<br><br><i>Par défaut : position de l&#39;espace monde non transformé.</i> |
+| **Height** *Flottant* | Height Z-up du cylindre par rapport à sa base.<br><br><i>Valeur par défaut : 1</i> |
+| **Rayon** *Flottant* | Rayon du cylindre.<br><br><i>Valeur par défaut : 0.5</i> |
+| **Arrondi** *Flottant* | Rayon des arcs arrondis appliqués aux bords du cylindre.<br><br><i>Remarque :</i> les arêtes dures peuvent apparaître à l&#39;intersection des rayons d&#39;arrondi.<br><br><i>Valeur par défaut : 0</i> |
+| **Position de pivot (locale)** *Flottant 3* | Position espace monde du pivot local du cylindre, où (0, 0, 0) place le pivot au centre du cylindre.<br><br><i>Par défaut : (0, 0, -0.5)</i> |
+| **Position centrale** *Flottant 3* | Position espace monde du pivot du vérin.<br><br><i>Par défaut : (0, 0, 0)</i> |
+| **P** *Flottant 3* | Position espace monde transformée. Utilisez cette entrée pour appliquer des transformations supplémentaires à l&#39;aide des nœuds <b>Décalage P</b> et <b>Rotation P</b>.<br><br><i>Par défaut : position de l&#39;espace monde non transformé.</i> |
